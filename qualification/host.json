@@ -1,0 +1,47 @@
+{
+  "cut_adapted_help": [
+    24,
+    24
+  ],
+  "cut_adapted_old": [
+    1992,
+    1998
+  ],
+  "cut_initial": [
+    1998,
+    1998
+  ],
+  "darwin": "macOS 27.2.1 ARM64",
+  "io": {
+    "od-close-faults": {
+      "failed": 0,
+      "observations": 6,
+      "report_sha256": "e1e3bffb797ceb8c51afd5840dd83fca292f458adfa3e47449d66dd69cf1101a",
+      "unscored": 0
+    },
+    "od-io": {
+      "failed": 1,
+      "observations": 114,
+      "report_sha256": "ef0b1a919e19741e9a2b2673f4b7b7514b0a7586f1f0107a09d7b956dcab41d9",
+      "unscored": 0
+    },
+    "od-options": {
+      "failed": 0,
+      "observations": 114,
+      "report_sha256": "939a2a371e22ee528abcaf22422bc142dce92bb42b80c6f65ce6287d64923f2e",
+      "unscored": 0
+    },
+    "od-read-faults": {
+      "failed": 0,
+      "observations": 3,
+      "report_sha256": "a341af6b920bec531265c7ec18b3080d880e07573417aaf8d7e6c8f63a1eb30c",
+      "unscored": 0
+    },
+    "od-regressions": {
+      "failed": 2,
+      "observations": 86,
+      "report_sha256": "a8573135af3b723492bc1568d6d06e6fd8254297ef816cd3e8afe1a83319dcf4",
+      "unscored": 0
+    }
+  }
+}

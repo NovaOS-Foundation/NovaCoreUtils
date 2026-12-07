@@ -1,0 +1,212 @@
+{
+  "lab/cut-main": {
+    "original": "e13e51375bcefc0087fc3c4ce2d5f9cb3c6596d9",
+    "projection": "d6f459e64b48bb3dfc6ef068b39308d23c481cfc",
+    "retained_elsewhere": 0,
+    "selected": 45,
+    "source": "main"
+  },
+  "main": {
+    "original": "e13e51375bcefc0087fc3c4ce2d5f9cb3c6596d9",
+    "projection": "84d5a40cc1d1e9d6f95db747abbd17a595a83af2",
+    "retained_elsewhere": 0,
+    "selected": 33,
+    "source": "main"
+  },
+  "sources/awk": {
+    "original": "b151a390920d0d5979ce850ff32fd80ad4b18891",
+    "projection": "6cf7ad5bee12bbcf34ee2c1fd0495560370e686c",
+    "retained_elsewhere": 68,
+    "selected": 92,
+    "source": "codex/awk-natif-0240"
+  },
+  "sources/basename": {
+    "original": "84d848cac440dd3d350145d3df8e5f9f234e9c49",
+    "projection": "66d371b5aa30ba2bf926c7b673415d0c74269b02",
+    "retained_elsewhere": 12,
+    "selected": 61,
+    "source": "codex/basename-natif-0240"
+  },
+  "sources/cmp": {
+    "original": "cf259fbd53cdc8f60ae96cdd1d9c255862c2aa81",
+    "projection": "65139b30c1ff0d7f204048a48bce213f478ad636",
+    "retained_elsewhere": 35,
+    "selected": 86,
+    "source": "codex/cmp-natif-0240"
+  },
+  "sources/cmp-verification-seuil": {
+    "original": "328ac2aefc6051c94c76345299f1b6b652b8a5f9",
+    "projection": "566bfc3d687f90d4a248f26729094d7744ef799f",
+    "retained_elsewhere": 42,
+    "selected": 101,
+    "source": "codex/cmp-verification-seuil"
+  },
+  "sources/cut": {
+    "original": "008d62b82d5d7c7ffb601bb15a0bdee09af1b6c1",
+    "projection": "029dd7f4a12c10af37a8ce00543956b1dccb5055",
+    "retained_elsewhere": 39,
+    "selected": 77,
+    "source": "codex/cut-natif-0240"
+  },
+  "sources/cut-bancs-v0300": {
+    "original": "472c2f2f5e48c27f4c503f9014bcefe7c11d7ca1",
+    "projection": "1bbeece0becae722535d6a168cdb7efdf9c34b77",
+    "retained_elsewhere": 74,
+    "selected": 108,
+    "source": "codex/cut-bancs-v0300"
+  },
+  "sources/date": {
+    "original": "5674fd894e12e2e8392a4a9cb0a218841f9c18ea",
+    "projection": "f93bbaba3140177d5f15e80e87d327d3abc11b3e",
+    "retained_elsewhere": 46,
+    "selected": 94,
+    "source": "codex/date-natif-0240"
+  },
+  "sources/dd": {
+    "original": "4afc0229f3eaeec8fac4a8bde44cc1f5972c2b5b",
+    "projection": "26a3fc4089304224de1971828da8a46a73a91eb6",
+    "retained_elsewhere": 9,
+    "selected": 83,
+    "source": "codex/dd-natif-0240"
+  },
+  "sources/diff": {
+    "original": "52097614320e34e633ab0e6b9c3d6c0e8ba12b5e",
+    "projection": "19867a7029e154eeee62525c2c0f4e71ef084742",
+    "retained_elsewhere": 55,
+    "selected": 180,
+    "source": "codex/diff-natif-0240"
+  },
+  "sources/dirname": {
+    "original": "8b35a611377a8007f7414fd80199ff7895cac7d3",
+    "projection": "19c1e27605afe5a8322c3db4b3c9fb738ef0c239",
+    "retained_elsewhere": 8,
+    "selected": 60,
+    "source": "codex/dirname-natif-0240"
+  },
+  "sources/env": {
+    "original": "376a550fb9d39499fa8c8f4485c0ffe7292933dd",
+    "projection": "165aa093a75390c510c1c78c773146b4ac5b6693",
+    "retained_elsewhere": 18,
+    "selected": 70,
+    "source": "codex/env-natif-0240"
+  },
+  "sources/grep": {
+    "original": "5856c0cb515cacb4604fa89175b999d520a60dbd",
+    "projection": "ff1f6a411476295a24bfe168529b630e5c572030",
+    "retained_elsewhere": 8,
+    "selected": 66,
+    "source": "codex/grep-natif-0240"
+  },
+  "sources/mktemp": {
+    "original": "d96c1d91790c886cbf8f0d282fda9c1c59f2c106",
+    "projection": "38cbced054ae9efa91d8d5246dca3e16bfd93dce",
+    "retained_elsewhere": 17,
+    "selected": 75,
+    "source": "codex/mktemp-natif-0240"
+  },
+  "sources/od": {
+    "original": "dd1591fe696f7f68246691c384fd21c1930c29ca",
+    "projection": "3f484d98567e0466c4550fdbcb35bca45952f158",
+    "retained_elsewhere": 145,
+    "selected": 81,
+    "source": "codex/od-natif-0240"
+  },
+  "sources/printf": {
+    "original": "ec54a8c6464c8248dca5256a2ae653f6d1709e93",
+    "projection": "33398102785b25dce6f4c6e503ba54742c06f700",
+    "retained_elsewhere": 16,
+    "selected": 87,
+    "source": "codex/printf-natif-0240"
+  },
+  "sources/readlink": {
+    "original": "bf23c03b7449fb5728e5d7bb5b58007282df4a9e",
+    "projection": "437a4718edf51abf15daa5ac99bd8dea81da5f68",
+    "retained_elsewhere": 10,
+    "selected": 69,
+    "source": "codex/readlink-natif-0240"
+  },
+  "sources/realpath": {
+    "original": "7f07fbb2cdfec82ed9be0668b9d4b76ebf7b7ca7",
+    "projection": "16f50cfd5d7eaed92b1a2a5a2bb0209509c660d6",
+    "retained_elsewhere": 34,
+    "selected": 80,
+    "source": "codex/realpath-natif-0240"
+  },
+  "sources/sed": {
+    "original": "ab0090f9c702c2e88b6c0b0287ddb745bdaed315",
+    "projection": "37805cbe5e0182247e2e381104c0797ad0aa2461",
+    "retained_elsewhere": 23,
+    "selected": 97,
+    "source": "codex/sed-natif-0240"
+  },
+  "sources/seq": {
+    "original": "aaabed435bf76dcbe70c138561833a06aab5f0fd",
+    "projection": "d7bab9aa1daa23fa320fd6fa0a989566230a1727",
+    "retained_elsewhere": 42,
+    "selected": 66,
+    "source": "codex/seq-natif-0240"
+  },
+  "sources/sha256sum": {
+    "original": "1fdce0e4d684ed26e91a43d0d180045388dddcf2",
+    "projection": "a28f3acd9b6820b2823ec30c9082fa678b89a027",
+    "retained_elsewhere": 3,
+    "selected": 62,
+    "source": "codex/sha256sum-natif-0240"
+  },
+  "sources/sleep": {
+    "original": "7c173186da04b86c7575a91778f827a391a85547",
+    "projection": "8cc51181fbf88aeee83fcbfb8323e0430f03638d",
+    "retained_elsewhere": 38,
+    "selected": 69,
+    "source": "codex/sleep-natif-0240"
+  },
+  "sources/sort": {
+    "original": "59f79edbf30140173aa8fee9f4bfbdb1d1a51ae0",
+    "projection": "2c4657e739a332b60ea3aa3413720eaa82631579",
+    "retained_elsewhere": 123,
+    "selected": 135,
+    "source": "codex/sort-natif-0240"
+  },
+  "sources/stat": {
+    "original": "26cd74b80c089cd61068e0f88b1d5d4b0749cdb0",
+    "projection": "abb07597d99cf2dfe54e3719982ce15e5f0db0ac",
+    "retained_elsewhere": 45,
+    "selected": 73,
+    "source": "codex/stat-natif-0240"
+  },
+  "sources/tee": {
+    "original": "603220cb82c15924c6fad097212b95c5eece30bc",
+    "projection": "f61858dd53e7de97a3f0bd257f3bb5ae68044ebd",
+    "retained_elsewhere": 32,
+    "selected": 84,
+    "source": "codex/tee-natif-0240"
+  },
+  "sources/tr": {
+    "original": "61c8211ac31ee77638a8e864e793b9729d8472f4",
+    "projection": "7e7a0e29e6074935024c4ad2df202565f7500cc7",
+    "retained_elsewhere": 18,
+    "selected": 73,
+    "source": "codex/tr-natif-0240"
+  },
+  "sources/tr-bancs-0300": {
+    "original": "758a6a871b9d53ddba6abab4f793471904b8b712",
+    "projection": "d307a7702ee7bb25c62a018ea634018ffa561f40",
+    "retained_elsewhere": 26,
+    "selected": 91,
+    "source": "codex/tr-bancs-0300"
+  },
+  "sources/uname": {
+    "original": "5fde8819911b3f294eda89702bfc09be1c1381e5",
+    "projection": "5c2661d69857b84edff1cec67009801a7b124ade",
+    "retained_elsewhere": 53,
+    "selected": 76,
+    "source": "codex/uname-natif-0240"
+  },
+  "sources/uniq": {
+    "original": "0539455d3d32c865d5b3deafc943fffe4bf13402",
+    "projection": "a4b089bf1660619ff3cbc9a95759d3c24ea6ec90",
+    "retained_elsewhere": 64,
+    "selected": 77,
+    "source": "codex/uniq-natif-0240"
+  }
+}

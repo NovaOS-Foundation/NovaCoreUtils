@@ -1,0 +1,100 @@
+[package]
+name = "nova-coreutils"
+version = "0.20.0"
+edition = "2024"
+license = "MIT"
+publish = false
+autobins = false
+
+[workspace]
+exclude = ["bridge", "bridge/components", "bridge/novaOS/libs/nova-system"]
+
+[dependencies]
+nova-cli = { path = "bridge/components" }
+unicode-width = { version = "=0.2.2", default-features = false }
+
+[profile.release]
+panic = "abort"
+overflow-checks = true
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+[[bin]]
+name = "pwd"
+path = "components/coreutils/pwd.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "ls"
+path = "components/coreutils/ls.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "cat"
+path = "components/coreutils/cat.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "head"
+path = "components/coreutils/head.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "mkdir"
+path = "components/coreutils/mkdir.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "rm"
+path = "components/coreutils/rm.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "rmdir"
+path = "components/coreutils/rmdir.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "cp"
+path = "components/coreutils/cp.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "mv"
+path = "components/coreutils/mv.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "touch"
+path = "components/coreutils/touch.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "more"
+path = "components/coreutils/more.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "wc"
+path = "components/coreutils/wc.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "tail"
+path = "components/coreutils/tail.rs"
+test = false
+bench = false

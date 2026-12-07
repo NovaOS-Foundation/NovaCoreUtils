@@ -1,0 +1,3929 @@
+{
+  "baseline": {
+    "control": {
+      "aarch64": {
+        "boots": [
+          {
+            "after": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "96ae212443a2a3a26b9a7a0103bd785349e1e56678f7d24bcec0b2a84809c61a"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f"
+            },
+            "ok": true,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "8e07cb73b70cb138572f1d8b1713d1ba57149d0a1e37f31e2f41d1c44a83bc81"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "96ae212443a2a3a26b9a7a0103bd785349e1e56678f7d24bcec0b2a84809c61a"
+            },
+            "ok": true,
+            "sector": 4096
+          }
+        ],
+        "final": [
+          "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f",
+          "47765fe344818cbc464b1c14ae658fb4b854f5c2ceffa982411731eb4865594d"
+        ],
+        "initial": {
+          "bases": {
+            "KEK": "absent",
+            "PK": "absent",
+            "db": "absent",
+            "dbx": "absent"
+          },
+          "exceptions": {},
+          "sha256": "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f"
+        },
+        "original": [
+          "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f",
+          "47765fe344818cbc464b1c14ae658fb4b854f5c2ceffa982411731eb4865594d"
+        ],
+        "removed": true
+      },
+      "acquisition": "2026-12-07T23:27:16.959772+00:00",
+      "attente_s": 5339.870863709017,
+      "debut_attente": "2026-12-07T21:58:17.061284+00:00",
+      "liberation": "2026-12-07T23:27:36.326706+00:00",
+      "x86_64": {
+        "boots": [
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "ea53ad146a6284d25949070f136dc665a7b4e41afcb8e0cd0e6d70952969fe5b"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {},
+              "sha256": "8c09b326b45951f539619b4d0f33e5e8fdbafa1cca9b173468f9df7e4a7725e0"
+            },
+            "ok": true,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "54b6ce7204b547d205a7eb17acc5919ecbb7eb77cb615bc50b9ec215cda73a52"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "ea53ad146a6284d25949070f136dc665a7b4e41afcb8e0cd0e6d70952969fe5b"
+            },
+            "ok": true,
+            "sector": 4096
+          }
+        ],
+        "final": [
+          "89a08e1980ebd69c2e55f8cc7aa6d6e123b1a8ce927f7dc6fbfc37f44daf3a8c",
+          "32807682a9e5c0e2d192ecb6077941d4be8bcfa6b9cd6e60830c3a9f48c0555a"
+        ],
+        "initial": {
+          "bases": {
+            "CustomMode": {
+              "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+              "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+            },
+            "KEK": {
+              "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+              "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+            },
+            "PK": {
+              "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+              "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+            },
+            "SecureBootEnable": {
+              "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+              "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+            },
+            "db": {
+              "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+              "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+            },
+            "dbx": {
+              "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+              "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+            }
+          },
+          "exceptions": {},
+          "sha256": "8c09b326b45951f539619b4d0f33e5e8fdbafa1cca9b173468f9df7e4a7725e0"
+        },
+        "original": [
+          "89a08e1980ebd69c2e55f8cc7aa6d6e123b1a8ce927f7dc6fbfc37f44daf3a8c",
+          "32807682a9e5c0e2d192ecb6077941d4be8bcfa6b9cd6e60830c3a9f48c0555a"
+        ],
+        "removed": true
+      }
+    },
+    "profiles": [
+      {
+        "after": 160,
+        "arch": "x86_64",
+        "before": 40,
+        "boot_ms": 2032.34,
+        "kernel": "eb3e355fc9e68f6caf62bc322028be3119815323a7f2259d9669d99c52c36f67",
+        "ms": {
+          "cat documents/exemple.txt #0": 37.5,
+          "cat dossier/b #0": 30.334,
+          "cp documents/exemple.txt dossier/a #0": 47.414,
+          "cut --version; echo retour=$? #None": 4.006,
+          "head -n 1 documents/exemple.txt #0": 40.315,
+          "ls #0": 74.912,
+          "mkdir dossier #0": 42.385,
+          "mkdir dossier #27": 27.402,
+          "more documents/exemple.txt #0": 39.2,
+          "mv dossier/a dossier/b #0": 34.267,
+          "od --version; echo retour=$? #None": 3.104,
+          "pwd #0": 35.268,
+          "rm dossier/b #0": 51.732,
+          "rm dossier/vide #0": 35.15,
+          "rmdir dossier #0": 36.985,
+          "tail -n 1 documents/exemple.txt #0": 33.42,
+          "touch dossier/vide #0": 21.973,
+          "wc -c documents/exemple.txt #0": 39.64
+        },
+        "qemu_rss_kib": 243152,
+        "sector": 512,
+        "serial_sha256": "ebc698a99f3e3ac388013c90bc8dcd3458996d597d98e01d4cdda8bcce1b19fb",
+        "sum_success_ms": 600.495,
+        "template": "a1c73f04bb931fd0adb1f84390c8edc4d837fcac6e18fe67a55f0c73e692ee81"
+      },
+      {
+        "after": 161,
+        "arch": "x86_64",
+        "before": 40,
+        "boot_ms": 1768.77,
+        "kernel": "eb3e355fc9e68f6caf62bc322028be3119815323a7f2259d9669d99c52c36f67",
+        "ms": {
+          "cat documents/exemple.txt #0": 36.406,
+          "cat dossier/b #0": 32.715,
+          "cp documents/exemple.txt dossier/a #0": 44.457,
+          "cut --version; echo retour=$? #None": 2.546,
+          "head -n 1 documents/exemple.txt #0": 33.507,
+          "ls #0": 67.454,
+          "mkdir dossier #0": 49.144,
+          "mkdir dossier #27": 29.099,
+          "more documents/exemple.txt #0": 37.63,
+          "mv dossier/a dossier/b #0": 34.14,
+          "od --version; echo retour=$? #None": 3.113,
+          "pwd #0": 34.776,
+          "rm dossier/b #0": 52.494,
+          "rm dossier/vide #0": 36.292,
+          "rmdir dossier #0": 37.377,
+          "tail -n 1 documents/exemple.txt #0": 32.89,
+          "touch dossier/vide #0": 21.034,
+          "wc -c documents/exemple.txt #0": 33.161
+        },
+        "qemu_rss_kib": 244320,
+        "sector": 4096,
+        "serial_sha256": "d1d9981e54ea70465c86d52d67c285247278995ad45aef271bdaac6d23b78f4a",
+        "sum_success_ms": 583.477,
+        "template": "62f022e739bca2c3c5070f94197ab72ad939aad27ce8a1ec63431c05838be8f9"
+      },
+      {
+        "after": 161,
+        "arch": "aarch64",
+        "before": 40,
+        "boot_ms": 5756.43,
+        "kernel": "805b49c2bcdf0ac241d8bfe6f66a31d174dca8cc2563ca66a98ce19dd598bc85",
+        "ms": {
+          "cat documents/exemple.txt #0": 38.56,
+          "cat dossier/b #0": 35.041,
+          "cp documents/exemple.txt dossier/a #0": 48.05,
+          "cut --version; echo retour=$? #None": 5.66,
+          "head -n 1 documents/exemple.txt #0": 36.386,
+          "ls #0": 69.461,
+          "mkdir dossier #0": 53.158,
+          "mkdir dossier #27": 29.27,
+          "more documents/exemple.txt #0": 35.126,
+          "mv dossier/a dossier/b #0": 35.898,
+          "od --version; echo retour=$? #None": 6.291,
+          "pwd #0": 32.609,
+          "rm dossier/b #0": 55.121,
+          "rm dossier/vide #0": 37.19,
+          "rmdir dossier #0": 37.192,
+          "tail -n 1 documents/exemple.txt #0": 40.005,
+          "touch dossier/vide #0": 20.768,
+          "wc -c documents/exemple.txt #0": 35.457
+        },
+        "qemu_rss_kib": 360048,
+        "sector": 512,
+        "serial_sha256": "004adcb454825652aa30bdbdab71a86c51278587111f19ea98247ee2cc1d4fd1",
+        "sum_success_ms": 610.022,
+        "template": "c4e471a5b594f35e4f80d8a376a083de9365e0bf7292a7b5cd670bb0961e9d52"
+      },
+      {
+        "after": 160,
+        "arch": "aarch64",
+        "before": 40,
+        "boot_ms": 5729.89,
+        "kernel": "805b49c2bcdf0ac241d8bfe6f66a31d174dca8cc2563ca66a98ce19dd598bc85",
+        "ms": {
+          "cat documents/exemple.txt #0": 41.163,
+          "cat dossier/b #0": 32.717,
+          "cp documents/exemple.txt dossier/a #0": 49.154,
+          "cut --version; echo retour=$? #None": 5.619,
+          "head -n 1 documents/exemple.txt #0": 37.368,
+          "ls #0": 72.091,
+          "mkdir dossier #0": 51.425,
+          "mkdir dossier #27": 38.439,
+          "more documents/exemple.txt #0": 36.471,
+          "mv dossier/a dossier/b #0": 36.129,
+          "od --version; echo retour=$? #None": 1.903,
+          "pwd #0": 33.517,
+          "rm dossier/b #0": 55.152,
+          "rm dossier/vide #0": 37.852,
+          "rmdir dossier #0": 38.046,
+          "tail -n 1 documents/exemple.txt #0": 41.147,
+          "touch dossier/vide #0": 19.839,
+          "wc -c documents/exemple.txt #0": 36.87
+        },
+        "qemu_rss_kib": 325504,
+        "sector": 4096,
+        "serial_sha256": "108c36107aa0dd6b6fa7ad1fad0af37434ef889cab7ab643d29859ec960dd7d6",
+        "sum_success_ms": 618.941,
+        "template": "52ec20750aefabb37a1e793471745590ffce5d8ea8f8564cda4f7ed189aedc91"
+      }
+    ]
+  },
+  "host": {
+    "cut": "3937046f15397064d02f762c65ba5b6caeaac3f878b0080e9e0b800177620fb9",
+    "cut_status": 1,
+    "cut_test": "38ac110865863fffe773a44ce9d64e232b22803ea882399d2aecfa14b7160d14",
+    "od": "772db7131973a58051d5d2f1148a960878b8ed707d65b5764b5eb40e63301bd6",
+    "od_differential": {
+      "cases": 1621,
+      "negative_seed": 2700241,
+      "oracle_sha256": "d2a6fc516ec0745eded51099914c5ed51fd006c9251a086b90bf914611ace71d",
+      "seed": 2700240
+    },
+    "od_status": 0,
+    "od_test": "1e1915f653b62678a911a25ba38bf2c3f9830f93d5b75562df735c8ceeba150a"
+  },
+  "od": {
+    "control": {
+      "aarch64": {
+        "boots": [
+          {
+            "after": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "1c0b1d39c415cb03072cc27644641217008d59fdcc85b7a726111c10a8e6ad6b"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f"
+            },
+            "ok": true,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "bd6c05fa57789e4a52ba0629a29ac9867ae53076ece0646862ca38a684341268"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "1c0b1d39c415cb03072cc27644641217008d59fdcc85b7a726111c10a8e6ad6b"
+            },
+            "ok": true,
+            "sector": 4096
+          }
+        ],
+        "final": [
+          "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f",
+          "47765fe344818cbc464b1c14ae658fb4b854f5c2ceffa982411731eb4865594d"
+        ],
+        "initial": {
+          "bases": {
+            "KEK": "absent",
+            "PK": "absent",
+            "db": "absent",
+            "dbx": "absent"
+          },
+          "exceptions": {},
+          "sha256": "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f"
+        },
+        "original": [
+          "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f",
+          "47765fe344818cbc464b1c14ae658fb4b854f5c2ceffa982411731eb4865594d"
+        ],
+        "removed": true
+      },
+      "acquisition": "2026-12-07T21:45:30.387859+00:00",
+      "attente_s": 0.000386208004783839,
+      "debut_attente": "2026-12-07T21:45:30.387477+00:00",
+      "liberation": "2026-12-07T23:27:11.776164+00:00",
+      "x86_64": {
+        "boots": [
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "ea53ad146a6284d25949070f136dc665a7b4e41afcb8e0cd0e6d70952969fe5b"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {},
+              "sha256": "8c09b326b45951f539619b4d0f33e5e8fdbafa1cca9b173468f9df7e4a7725e0"
+            },
+            "ok": true,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "54b6ce7204b547d205a7eb17acc5919ecbb7eb77cb615bc50b9ec215cda73a52"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "ea53ad146a6284d25949070f136dc665a7b4e41afcb8e0cd0e6d70952969fe5b"
+            },
+            "ok": true,
+            "sector": 4096
+          }
+        ],
+        "final": [
+          "89a08e1980ebd69c2e55f8cc7aa6d6e123b1a8ce927f7dc6fbfc37f44daf3a8c",
+          "32807682a9e5c0e2d192ecb6077941d4be8bcfa6b9cd6e60830c3a9f48c0555a"
+        ],
+        "initial": {
+          "bases": {
+            "CustomMode": {
+              "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+              "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+            },
+            "KEK": {
+              "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+              "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+            },
+            "PK": {
+              "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+              "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+            },
+            "SecureBootEnable": {
+              "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+              "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+            },
+            "db": {
+              "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+              "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+            },
+            "dbx": {
+              "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+              "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+            }
+          },
+          "exceptions": {},
+          "sha256": "8c09b326b45951f539619b4d0f33e5e8fdbafa1cca9b173468f9df7e4a7725e0"
+        },
+        "original": [
+          "89a08e1980ebd69c2e55f8cc7aa6d6e123b1a8ce927f7dc6fbfc37f44daf3a8c",
+          "32807682a9e5c0e2d192ecb6077941d4be8bcfa6b9cd6e60830c3a9f48c0555a"
+        ],
+        "removed": true
+      }
+    },
+    "profiles": [
+      {
+        "after": [
+          "f55c24b792cb3398c7ece40de25178dff7eb402f75ccbbf507fc44feccecbff0",
+          "290fe1876661b82066f246c2f7154dd09fed4ba85aaa2c8eeaa76eb57ee80145"
+        ],
+        "arch": "x86_64",
+        "before": [
+          "838bf872e0508c136fefd377be59abf84093fbdf1100646c57669ed6df2a0605",
+          "290fe1876661b82066f246c2f7154dd09fed4ba85aaa2c8eeaa76eb57ee80145"
+        ],
+        "iso": "bbab2cabed1ce25224fa185774e636c30d44da94ca4f2ad7358b1d90a3316ae3",
+        "kernel": "c752b7d2011ee66cd3e4c35bdb9489c565bce63b8b577c638dc37ea096d30cf8",
+        "median_ms_including_reauth": 19736.399,
+        "packet": "4587e6f55534ebc5bf217acebe908cb3edd8fb2445822cf3373897ef84142edf",
+        "sector": 512,
+        "success": true,
+        "tests": [
+          {
+            "command": "od -An -tx1 -N12 donnees.tsv",
+            "ms": 18956.661,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "od -An -tfD -N8 donnees.tsv",
+            "ms": 19556.895,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020342e3937323032353836333435333837652d3236340a"
+          },
+          {
+            "command": "od -An -tfH -N4 donnees.tsv",
+            "ms": 19720.201,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e3030303136303333363520202020302e303030313630343535370a"
+          },
+          {
+            "command": "od -An -tfB -N4 donnees.tsv",
+            "ms": 19688.468,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020322e333233313533652d33332020202020322e3333353139652d33330a"
+          },
+          {
+            "command": "od --endian=big -An -tu2 -N4 donnees.tsv",
+            "ms": 19715.764,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2031363634392031363930350a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N12",
+            "ms": 28527.218,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N4",
+            "ms": 29325.11,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a"
+          },
+          {
+            "command": "od -An -tc -N4 donnees.tsv",
+            "ms": 20891.685,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020204120205c742020204220205c740a"
+          },
+          {
+            "command": "od -N0 donnees.tsv",
+            "ms": 20393.554,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030300a"
+          },
+          {
+            "command": "od -An -S1 -N2 donnees.tsv",
+            "ms": 20455.921,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -v -w4 -tx1 -N12 donnees.tsv",
+            "ms": 19378.12,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a2034332030612034342030390a2034352030392034362030610a"
+          },
+          {
+            "command": "od -j999 donnees.tsv",
+            "ms": 21078.879,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a2063616e6e6f7420736b6970207061737420656e64206f6620636f6d62696e656420696e7075740a",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -N2 -ta donnees.tsv",
+            "ms": 19800.929,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202041202068740a"
+          },
+          {
+            "command": "od -An -N2 -tc donnees.tsv",
+            "ms": 19707.617,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020204120205c740a"
+          },
+          {
+            "command": "od -An -N2 -td1 donnees.tsv",
+            "ms": 20101.954,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020363520202020390a"
+          },
+          {
+            "command": "od -An -N2 -td2 donnees.tsv",
+            "ms": 20228.894,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -td4 donnees.tsv",
+            "ms": 20414.291,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -td8 donnees.tsv",
+            "ms": 20705.552,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdC donnees.tsv",
+            "ms": 19745.723,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020363520202020390a"
+          },
+          {
+            "command": "od -An -N2 -tdS donnees.tsv",
+            "ms": 20198.7,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdI donnees.tsv",
+            "ms": 19825.206,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdL donnees.tsv",
+            "ms": 19983.905,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -to1 donnees.tsv",
+            "ms": 20245.695,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20313031203031310a"
+          },
+          {
+            "command": "od -An -N2 -to2 donnees.tsv",
+            "ms": 20223.98,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203030343530310a"
+          },
+          {
+            "command": "od -An -N2 -to4 donnees.tsv",
+            "ms": 21096.128,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -to8 donnees.tsv",
+            "ms": 20567.561,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toC donnees.tsv",
+            "ms": 19867.871,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20313031203031310a"
+          },
+          {
+            "command": "od -An -N2 -toS donnees.tsv",
+            "ms": 20450.36,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toI donnees.tsv",
+            "ms": 20142.936,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toL donnees.tsv",
+            "ms": 20078.153,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -tu1 donnees.tsv",
+            "ms": 20041.499,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20203635202020390a"
+          },
+          {
+            "command": "od -An -N2 -tu2 donnees.tsv",
+            "ms": 19967.31,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tu4 donnees.tsv",
+            "ms": 20110.857,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tu8 donnees.tsv",
+            "ms": 19993.116,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuC donnees.tsv",
+            "ms": 19762.997,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20203635202020390a"
+          },
+          {
+            "command": "od -An -N2 -tuS donnees.tsv",
+            "ms": 20020.479,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuI donnees.tsv",
+            "ms": 20168.68,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuL donnees.tsv",
+            "ms": 20240.184,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tx1 donnees.tsv",
+            "ms": 20051.534,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030390a"
+          },
+          {
+            "command": "od -An -N2 -tx2 donnees.tsv",
+            "ms": 19588.188,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303934310a"
+          },
+          {
+            "command": "od -An -N2 -tx4 donnees.tsv",
+            "ms": 19598.646,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -tx8 donnees.tsv",
+            "ms": 19615.201,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -txC donnees.tsv",
+            "ms": 19614.267,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030390a"
+          },
+          {
+            "command": "od -An -N2 -txS donnees.tsv",
+            "ms": 19550.1,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303934310a"
+          },
+          {
+            "command": "od -An -N2 -txI donnees.tsv",
+            "ms": 20684.312,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -txL donnees.tsv",
+            "ms": 20224.367,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -tf donnees.tsv",
+            "ms": 20237.16,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tf2 donnees.tsv",
+            "ms": 20107.565,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e303030313630333336350a"
+          },
+          {
+            "command": "od -An -N2 -tf4 donnees.tsv",
+            "ms": 20180.869,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020332e3332652d34320a"
+          },
+          {
+            "command": "od -An -N2 -tf8 donnees.tsv",
+            "ms": 19475.561,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tfH donnees.tsv",
+            "ms": 19816.803,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e303030313630333336350a"
+          },
+          {
+            "command": "od -An -N2 -tfB donnees.tsv",
+            "ms": 20299.599,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020322e333233313533652d33330a"
+          },
+          {
+            "command": "od -An -N2 -tfF donnees.tsv",
+            "ms": 19486.465,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020332e3332652d34320a"
+          },
+          {
+            "command": "od -An -N2 -tfD donnees.tsv",
+            "ms": 19354.317,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tfL donnees.tsv",
+            "ms": 19790.398,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -N2 -a donnees.tsv",
+            "ms": 19804.745,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020202041202068740a303030303030320a"
+          },
+          {
+            "command": "od -N2 -b donnees.tsv",
+            "ms": 19650.356,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020313031203031310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -c donnees.tsv",
+            "ms": 19531.303,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020204120205c740a303030303030320a"
+          },
+          {
+            "command": "od -N2 -d donnees.tsv",
+            "ms": 19634.13,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -i donnees.tsv",
+            "ms": 19694.253,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -e donnees.tsv",
+            "ms": 19661.073,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020312e31373034652d3332300a303030303030320a"
+          },
+          {
+            "command": "od -N2 -f donnees.tsv",
+            "ms": 19640.876,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020332e3332652d34320a303030303030320a"
+          },
+          {
+            "command": "od -N2 -l donnees.tsv",
+            "ms": 19459.746,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -o donnees.tsv",
+            "ms": 19587.32,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030203030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -s donnees.tsv",
+            "ms": 19701.524,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -x donnees.tsv",
+            "ms": 19657.671,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -D donnees.tsv",
+            "ms": 19641.624,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -F donnees.tsv",
+            "ms": 19559.285,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020312e31373034652d3332300a303030303030320a"
+          },
+          {
+            "command": "od -N2 -H donnees.tsv",
+            "ms": 19650.911,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -I donnees.tsv",
+            "ms": 19657.108,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -L donnees.tsv",
+            "ms": 19632.198,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -O donnees.tsv",
+            "ms": 19622.638,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -X donnees.tsv",
+            "ms": 19515.638,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -B donnees.tsv",
+            "ms": 19612.761,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030203030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -h donnees.tsv",
+            "ms": 19553.634,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020303934310a303030303030320a"
+          },
+          {
+            "command": "od --address-radix=x --skip-bytes=1 --read-bytes=2 --format=x1 --width=8 --output-duplicates donnees.tsv",
+            "ms": 20670.792,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030312030392034320a3030303030330a"
+          },
+          {
+            "command": "od --strings=1 --read-bytes=2 donnees.tsv",
+            "ms": 19685.002,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "od --traditional -An -N1 -tx1 -tc donnees.tsv +0 +20",
+            "ms": 19821.838,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "283030303030303029202034310a20202020202020202020410a2830303030303031290a"
+          },
+          {
+            "command": "od -An -j107 -N2 -tx1 donnees.tsv donnees.tsv",
+            "ms": 23970.452,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2066662034310a"
+          },
+          {
+            "command": "od -Nbad donnees.tsv",
+            "ms": 15719.161,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c69642073756666697820696e202d4e20617267756d656e742027626164270a",
+            "stdout": ""
+          },
+          {
+            "command": "od -w0 donnees.tsv",
+            "ms": 15757.041,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c6964202d7720617267756d656e74202730270a",
+            "stdout": ""
+          },
+          {
+            "command": "od --version donnees.tsv",
+            "ms": 15596.193,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "6f6420284e6f76614f532920302e32342e300a4d4954204c6963656e73652e205772697474656e206279204e6f76614f5320636f6e7472696275746f72732e0a"
+          },
+          {
+            "command": "od -An -j12 -N8 -tfD donnees.tsv",
+            "ms": 19386.043,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j20 -N8 -tfD donnees.tsv",
+            "ms": 19335.432,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j28 -N8 -tfD donnees.tsv",
+            "ms": 19429.088,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j36 -N8 -tfD donnees.tsv",
+            "ms": 19409.387,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j44 -N8 -tfD donnees.tsv",
+            "ms": 19438.957,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j52 -N8 -tfD donnees.tsv",
+            "ms": 19294.563,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020202035652d3332340a"
+          },
+          {
+            "command": "od -An -j60 -N8 -tfD donnees.tsv",
+            "ms": 19333.869,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020312e37393736393331333438363233313537652b3330380a"
+          },
+          {
+            "command": "od -An -j68 -N8 -tfD donnees.tsv",
+            "ms": 19410.264,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j76 -N2 -tfH donnees.tsv",
+            "ms": 19490.112,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j78 -N2 -tfH donnees.tsv",
+            "ms": 20315.618,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j80 -N2 -tfH donnees.tsv",
+            "ms": 19651.851,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j82 -N2 -tfH donnees.tsv",
+            "ms": 19553.266,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j84 -N2 -tfH donnees.tsv",
+            "ms": 19727.076,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j86 -N2 -tfH donnees.tsv",
+            "ms": 19639.707,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020352e39363034363435652d30380a"
+          },
+          {
+            "command": "od -An -j88 -N2 -tfH donnees.tsv",
+            "ms": 20613.775,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202036353530340a"
+          },
+          {
+            "command": "od -An -j90 -N2 -tfH donnees.tsv",
+            "ms": 20616.093,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j92 -N2 -tfB donnees.tsv",
+            "ms": 20650.854,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j94 -N2 -tfB donnees.tsv",
+            "ms": 20675.79,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j96 -N2 -tfB donnees.tsv",
+            "ms": 20617.515,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j98 -N2 -tfB donnees.tsv",
+            "ms": 20613.353,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j100 -N2 -tfB donnees.tsv",
+            "ms": 20623.213,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j102 -N2 -tfB donnees.tsv",
+            "ms": 20651.196,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020392e31383335652d34310a"
+          },
+          {
+            "command": "od -An -j104 -N2 -tfB donnees.tsv",
+            "ms": 20625.583,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020332e33383935333134652b33380a"
+          },
+          {
+            "command": "od -An -j106 -N2 -tfB donnees.tsv",
+            "ms": 20622.977,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j68 -N8 -td8 donnees.tsv",
+            "ms": 19640.524,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202d310a"
+          },
+          {
+            "command": "od -An -j68 -N8 -tu8 donnees.tsv",
+            "ms": 19589.507,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2031383434363734343037333730393535313631350a"
+          },
+          {
+            "command": "od -An -j68 -N8 -td1 donnees.tsv",
+            "ms": 19461.154,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202d312020202d312020202d312020202d312020202d312020202d312020202d312020202d310a"
+          },
+          {
+            "command": "od -An -j68 -N4 -tc donnees.tsv",
+            "ms": 19614.155,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203337372033373720333737203337370a"
+          }
+        ],
+        "trace": "549cee1590512e5d3febf49cf558e15e531838558c382fa4567397668daade48"
+      },
+      {
+        "after": [
+          "f13ca347f9beaaa730350e901b900377078eaa011d200796ea0ba8ffacb916d2",
+          "b11e63e053a8cac23d2f364b2764b5e78fe75c82f962d2686d33c7dcebc0aa34"
+        ],
+        "arch": "x86_64",
+        "before": [
+          "767af94652f3e715471d0831e240d956c7443a46acbf7e722b1ce38bfcec5642",
+          "b11e63e053a8cac23d2f364b2764b5e78fe75c82f962d2686d33c7dcebc0aa34"
+        ],
+        "iso": "bbab2cabed1ce25224fa185774e636c30d44da94ca4f2ad7358b1d90a3316ae3",
+        "kernel": "c752b7d2011ee66cd3e4c35bdb9489c565bce63b8b577c638dc37ea096d30cf8",
+        "median_ms_including_reauth": 13869.203,
+        "packet": "4587e6f55534ebc5bf217acebe908cb3edd8fb2445822cf3373897ef84142edf",
+        "sector": 4096,
+        "success": true,
+        "tests": [
+          {
+            "command": "od -An -tx1 -N12 donnees.tsv",
+            "ms": 13131.473,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "od -An -tfD -N8 donnees.tsv",
+            "ms": 13851.137,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020342e3937323032353836333435333837652d3236340a"
+          },
+          {
+            "command": "od -An -tfH -N4 donnees.tsv",
+            "ms": 13851.485,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e3030303136303333363520202020302e303030313630343535370a"
+          },
+          {
+            "command": "od -An -tfB -N4 donnees.tsv",
+            "ms": 13883.598,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020322e333233313533652d33332020202020322e3333353139652d33330a"
+          },
+          {
+            "command": "od --endian=big -An -tu2 -N4 donnees.tsv",
+            "ms": 13794.265,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2031363634392031363930350a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N12",
+            "ms": 19904.606,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N4",
+            "ms": 19917.781,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a"
+          },
+          {
+            "command": "od -An -tc -N4 donnees.tsv",
+            "ms": 13817.65,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020204120205c742020204220205c740a"
+          },
+          {
+            "command": "od -N0 donnees.tsv",
+            "ms": 13337.44,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030300a"
+          },
+          {
+            "command": "od -An -S1 -N2 donnees.tsv",
+            "ms": 14037.527,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -v -w4 -tx1 -N12 donnees.tsv",
+            "ms": 13918.803,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a2034332030612034342030390a2034352030392034362030610a"
+          },
+          {
+            "command": "od -j999 donnees.tsv",
+            "ms": 14534.135,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a2063616e6e6f7420736b6970207061737420656e64206f6620636f6d62696e656420696e7075740a",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -N2 -ta donnees.tsv",
+            "ms": 13852.348,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202041202068740a"
+          },
+          {
+            "command": "od -An -N2 -tc donnees.tsv",
+            "ms": 13850.854,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020204120205c740a"
+          },
+          {
+            "command": "od -An -N2 -td1 donnees.tsv",
+            "ms": 13870.038,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020363520202020390a"
+          },
+          {
+            "command": "od -An -N2 -td2 donnees.tsv",
+            "ms": 13876.586,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -td4 donnees.tsv",
+            "ms": 13888.492,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -td8 donnees.tsv",
+            "ms": 13896.041,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdC donnees.tsv",
+            "ms": 13838.825,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020363520202020390a"
+          },
+          {
+            "command": "od -An -N2 -tdS donnees.tsv",
+            "ms": 13809.914,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdI donnees.tsv",
+            "ms": 13890.142,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdL donnees.tsv",
+            "ms": 13886.112,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -to1 donnees.tsv",
+            "ms": 13889.201,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20313031203031310a"
+          },
+          {
+            "command": "od -An -N2 -to2 donnees.tsv",
+            "ms": 13852.166,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203030343530310a"
+          },
+          {
+            "command": "od -An -N2 -to4 donnees.tsv",
+            "ms": 13869.592,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -to8 donnees.tsv",
+            "ms": 13891.225,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toC donnees.tsv",
+            "ms": 13882.81,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20313031203031310a"
+          },
+          {
+            "command": "od -An -N2 -toS donnees.tsv",
+            "ms": 13888.518,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toI donnees.tsv",
+            "ms": 13882.361,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toL donnees.tsv",
+            "ms": 13870.852,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -tu1 donnees.tsv",
+            "ms": 13876.43,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20203635202020390a"
+          },
+          {
+            "command": "od -An -N2 -tu2 donnees.tsv",
+            "ms": 13834.723,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tu4 donnees.tsv",
+            "ms": 13867.436,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tu8 donnees.tsv",
+            "ms": 13907.691,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuC donnees.tsv",
+            "ms": 13874.268,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20203635202020390a"
+          },
+          {
+            "command": "od -An -N2 -tuS donnees.tsv",
+            "ms": 13855.068,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuI donnees.tsv",
+            "ms": 13857.374,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuL donnees.tsv",
+            "ms": 13838.567,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tx1 donnees.tsv",
+            "ms": 13806.753,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030390a"
+          },
+          {
+            "command": "od -An -N2 -tx2 donnees.tsv",
+            "ms": 13829.788,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303934310a"
+          },
+          {
+            "command": "od -An -N2 -tx4 donnees.tsv",
+            "ms": 13868.814,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -tx8 donnees.tsv",
+            "ms": 13849.374,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -txC donnees.tsv",
+            "ms": 13850.065,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030390a"
+          },
+          {
+            "command": "od -An -N2 -txS donnees.tsv",
+            "ms": 13821.484,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303934310a"
+          },
+          {
+            "command": "od -An -N2 -txI donnees.tsv",
+            "ms": 13720.716,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -txL donnees.tsv",
+            "ms": 13745.318,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -tf donnees.tsv",
+            "ms": 13842.908,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tf2 donnees.tsv",
+            "ms": 13854.027,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e303030313630333336350a"
+          },
+          {
+            "command": "od -An -N2 -tf4 donnees.tsv",
+            "ms": 13814.807,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020332e3332652d34320a"
+          },
+          {
+            "command": "od -An -N2 -tf8 donnees.tsv",
+            "ms": 13835.168,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tfH donnees.tsv",
+            "ms": 13840.386,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e303030313630333336350a"
+          },
+          {
+            "command": "od -An -N2 -tfB donnees.tsv",
+            "ms": 13848.07,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020322e333233313533652d33330a"
+          },
+          {
+            "command": "od -An -N2 -tfF donnees.tsv",
+            "ms": 13845.138,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020332e3332652d34320a"
+          },
+          {
+            "command": "od -An -N2 -tfD donnees.tsv",
+            "ms": 13854.368,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tfL donnees.tsv",
+            "ms": 13831.597,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -N2 -a donnees.tsv",
+            "ms": 13819.586,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020202041202068740a303030303030320a"
+          },
+          {
+            "command": "od -N2 -b donnees.tsv",
+            "ms": 13844.385,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020313031203031310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -c donnees.tsv",
+            "ms": 13837.822,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020204120205c740a303030303030320a"
+          },
+          {
+            "command": "od -N2 -d donnees.tsv",
+            "ms": 13866.621,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -i donnees.tsv",
+            "ms": 13885.91,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -e donnees.tsv",
+            "ms": 13829.898,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020312e31373034652d3332300a303030303030320a"
+          },
+          {
+            "command": "od -N2 -f donnees.tsv",
+            "ms": 13846.646,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020332e3332652d34320a303030303030320a"
+          },
+          {
+            "command": "od -N2 -l donnees.tsv",
+            "ms": 13828.65,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -o donnees.tsv",
+            "ms": 13817.294,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030203030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -s donnees.tsv",
+            "ms": 13832.206,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -x donnees.tsv",
+            "ms": 13878.305,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -D donnees.tsv",
+            "ms": 13844.335,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -F donnees.tsv",
+            "ms": 13850.629,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020312e31373034652d3332300a303030303030320a"
+          },
+          {
+            "command": "od -N2 -H donnees.tsv",
+            "ms": 13840.265,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -I donnees.tsv",
+            "ms": 13814.16,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -L donnees.tsv",
+            "ms": 13864.735,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -O donnees.tsv",
+            "ms": 14099.134,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -X donnees.tsv",
+            "ms": 13936.758,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -B donnees.tsv",
+            "ms": 14171.838,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030203030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -h donnees.tsv",
+            "ms": 14081.626,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020303934310a303030303030320a"
+          },
+          {
+            "command": "od --address-radix=x --skip-bytes=1 --read-bytes=2 --format=x1 --width=8 --output-duplicates donnees.tsv",
+            "ms": 14615.69,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030312030392034320a3030303030330a"
+          },
+          {
+            "command": "od --strings=1 --read-bytes=2 donnees.tsv",
+            "ms": 13717.264,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "od --traditional -An -N1 -tx1 -tc donnees.tsv +0 +20",
+            "ms": 13910.332,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "283030303030303029202034310a20202020202020202020410a2830303030303031290a"
+          },
+          {
+            "command": "od -An -j107 -N2 -tx1 donnees.tsv donnees.tsv",
+            "ms": 17102.613,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2066662034310a"
+          },
+          {
+            "command": "od -Nbad donnees.tsv",
+            "ms": 11181.636,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c69642073756666697820696e202d4e20617267756d656e742027626164270a",
+            "stdout": ""
+          },
+          {
+            "command": "od -w0 donnees.tsv",
+            "ms": 11102.121,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c6964202d7720617267756d656e74202730270a",
+            "stdout": ""
+          },
+          {
+            "command": "od --version donnees.tsv",
+            "ms": 11007.788,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "6f6420284e6f76614f532920302e32342e300a4d4954204c6963656e73652e205772697474656e206279204e6f76614f5320636f6e7472696275746f72732e0a"
+          },
+          {
+            "command": "od -An -j12 -N8 -tfD donnees.tsv",
+            "ms": 13871.29,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j20 -N8 -tfD donnees.tsv",
+            "ms": 14151.76,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j28 -N8 -tfD donnees.tsv",
+            "ms": 14028.857,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j36 -N8 -tfD donnees.tsv",
+            "ms": 13985.338,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j44 -N8 -tfD donnees.tsv",
+            "ms": 13731.701,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j52 -N8 -tfD donnees.tsv",
+            "ms": 13999.725,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020202035652d3332340a"
+          },
+          {
+            "command": "od -An -j60 -N8 -tfD donnees.tsv",
+            "ms": 13904.257,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020312e37393736393331333438363233313537652b3330380a"
+          },
+          {
+            "command": "od -An -j68 -N8 -tfD donnees.tsv",
+            "ms": 13977.756,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j76 -N2 -tfH donnees.tsv",
+            "ms": 14133.564,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j78 -N2 -tfH donnees.tsv",
+            "ms": 14034.615,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j80 -N2 -tfH donnees.tsv",
+            "ms": 13734.201,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j82 -N2 -tfH donnees.tsv",
+            "ms": 13856.222,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j84 -N2 -tfH donnees.tsv",
+            "ms": 13873.967,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j86 -N2 -tfH donnees.tsv",
+            "ms": 13875.951,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020352e39363034363435652d30380a"
+          },
+          {
+            "command": "od -An -j88 -N2 -tfH donnees.tsv",
+            "ms": 14485.391,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202036353530340a"
+          },
+          {
+            "command": "od -An -j90 -N2 -tfH donnees.tsv",
+            "ms": 14608.957,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j92 -N2 -tfB donnees.tsv",
+            "ms": 14465.583,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j94 -N2 -tfB donnees.tsv",
+            "ms": 14822.969,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j96 -N2 -tfB donnees.tsv",
+            "ms": 14635.466,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j98 -N2 -tfB donnees.tsv",
+            "ms": 14599.01,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j100 -N2 -tfB donnees.tsv",
+            "ms": 14544.446,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j102 -N2 -tfB donnees.tsv",
+            "ms": 14682.329,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020392e31383335652d34310a"
+          },
+          {
+            "command": "od -An -j104 -N2 -tfB donnees.tsv",
+            "ms": 14719.77,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020332e33383935333134652b33380a"
+          },
+          {
+            "command": "od -An -j106 -N2 -tfB donnees.tsv",
+            "ms": 14395.593,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j68 -N8 -td8 donnees.tsv",
+            "ms": 13986.711,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202d310a"
+          },
+          {
+            "command": "od -An -j68 -N8 -tu8 donnees.tsv",
+            "ms": 13917.487,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2031383434363734343037333730393535313631350a"
+          },
+          {
+            "command": "od -An -j68 -N8 -td1 donnees.tsv",
+            "ms": 13873.377,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202d312020202d312020202d312020202d312020202d312020202d312020202d312020202d310a"
+          },
+          {
+            "command": "od -An -j68 -N4 -tc donnees.tsv",
+            "ms": 13822.909,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203337372033373720333737203337370a"
+          }
+        ],
+        "trace": "ab2b73338162a6cc3f1c49a3934b285433f041a5f8781a4283fd55f3ecc82215"
+      },
+      {
+        "after": [
+          "6fa24bfa84f942da5afe5f655a2051aa28caeeab98e9c26865b45baacb736cfb",
+          "b9e604c7fb86c85c4b8190271386fd410c405961ac7e582bf5ad2b46ac551676"
+        ],
+        "arch": "aarch64",
+        "before": [
+          "35d5d73ba0d64ff3b2170180f6472c4a50f39d806d56ad1940bb0a4dc348ec0a",
+          "b9e604c7fb86c85c4b8190271386fd410c405961ac7e582bf5ad2b46ac551676"
+        ],
+        "iso": "e284547cd17fbc6e48a9273e01b57830e8a13fa16bc74f79a4f85d2a25f941ce",
+        "kernel": "6d62b3d7274391a651fce11e42c3e0ec63ae8778c62cdc02b46881b9430364d9",
+        "median_ms_including_reauth": 19840.742,
+        "packet": "3b5463649e9e388de07a4b31af6b2a21f18da0e76109a61ac4a0c7f775c32d35",
+        "sector": 512,
+        "success": true,
+        "tests": [
+          {
+            "command": "od -An -tx1 -N12 donnees.tsv",
+            "ms": 19120.669,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "od -An -tfD -N8 donnees.tsv",
+            "ms": 19889.184,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020342e3937323032353836333435333837652d3236340a"
+          },
+          {
+            "command": "od -An -tfH -N4 donnees.tsv",
+            "ms": 19787.546,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e3030303136303333363520202020302e303030313630343535370a"
+          },
+          {
+            "command": "od -An -tfB -N4 donnees.tsv",
+            "ms": 19853.614,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020322e333233313533652d33332020202020322e3333353139652d33330a"
+          },
+          {
+            "command": "od --endian=big -An -tu2 -N4 donnees.tsv",
+            "ms": 19768.495,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2031363634392031363930350a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N12",
+            "ms": 28594.397,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N4",
+            "ms": 28548.785,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a"
+          },
+          {
+            "command": "od -An -tc -N4 donnees.tsv",
+            "ms": 19843.82,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020204120205c742020204220205c740a"
+          },
+          {
+            "command": "od -N0 donnees.tsv",
+            "ms": 18816.886,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030300a"
+          },
+          {
+            "command": "od -An -S1 -N2 donnees.tsv",
+            "ms": 19807.201,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -v -w4 -tx1 -N12 donnees.tsv",
+            "ms": 19962.171,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a2034332030612034342030390a2034352030392034362030610a"
+          },
+          {
+            "command": "od -j999 donnees.tsv",
+            "ms": 20453.375,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a2063616e6e6f7420736b6970207061737420656e64206f6620636f6d62696e656420696e7075740a",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -N2 -ta donnees.tsv",
+            "ms": 19471.5,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202041202068740a"
+          },
+          {
+            "command": "od -An -N2 -tc donnees.tsv",
+            "ms": 19523.581,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020204120205c740a"
+          },
+          {
+            "command": "od -An -N2 -td1 donnees.tsv",
+            "ms": 19516.236,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020363520202020390a"
+          },
+          {
+            "command": "od -An -N2 -td2 donnees.tsv",
+            "ms": 19573.384,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -td4 donnees.tsv",
+            "ms": 19590.944,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -td8 donnees.tsv",
+            "ms": 19576.361,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdC donnees.tsv",
+            "ms": 19506.778,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020363520202020390a"
+          },
+          {
+            "command": "od -An -N2 -tdS donnees.tsv",
+            "ms": 19545.608,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdI donnees.tsv",
+            "ms": 19548.837,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tdL donnees.tsv",
+            "ms": 19577.408,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -to1 donnees.tsv",
+            "ms": 19483.883,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20313031203031310a"
+          },
+          {
+            "command": "od -An -N2 -to2 donnees.tsv",
+            "ms": 19487.795,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203030343530310a"
+          },
+          {
+            "command": "od -An -N2 -to4 donnees.tsv",
+            "ms": 19718.08,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -to8 donnees.tsv",
+            "ms": 19635.474,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toC donnees.tsv",
+            "ms": 19417.189,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20313031203031310a"
+          },
+          {
+            "command": "od -An -N2 -toS donnees.tsv",
+            "ms": 19529.545,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toI donnees.tsv",
+            "ms": 19817.504,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -toL donnees.tsv",
+            "ms": 20097.314,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303030303030343530310a"
+          },
+          {
+            "command": "od -An -N2 -tu1 donnees.tsv",
+            "ms": 19891.602,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20203635202020390a"
+          },
+          {
+            "command": "od -An -N2 -tu2 donnees.tsv",
+            "ms": 19829.661,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tu4 donnees.tsv",
+            "ms": 19819.695,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tu8 donnees.tsv",
+            "ms": 19773.243,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuC donnees.tsv",
+            "ms": 19758.368,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20203635202020390a"
+          },
+          {
+            "command": "od -An -N2 -tuS donnees.tsv",
+            "ms": 19772.367,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuI donnees.tsv",
+            "ms": 19746.379,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tuL donnees.tsv",
+            "ms": 19903.241,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020323336390a"
+          },
+          {
+            "command": "od -An -N2 -tx1 donnees.tsv",
+            "ms": 19735.741,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030390a"
+          },
+          {
+            "command": "od -An -N2 -tx2 donnees.tsv",
+            "ms": 19810.201,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303934310a"
+          },
+          {
+            "command": "od -An -N2 -tx4 donnees.tsv",
+            "ms": 19769.01,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -tx8 donnees.tsv",
+            "ms": 19875.192,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -txC donnees.tsv",
+            "ms": 19771.261,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030390a"
+          },
+          {
+            "command": "od -An -N2 -txS donnees.tsv",
+            "ms": 19803.173,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303934310a"
+          },
+          {
+            "command": "od -An -N2 -txI donnees.tsv",
+            "ms": 19747.077,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -txL donnees.tsv",
+            "ms": 19958.377,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20303030303030303030303030303934310a"
+          },
+          {
+            "command": "od -An -N2 -tf donnees.tsv",
+            "ms": 19849.491,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tf2 donnees.tsv",
+            "ms": 19897.752,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e303030313630333336350a"
+          },
+          {
+            "command": "od -An -N2 -tf4 donnees.tsv",
+            "ms": 19855.663,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020332e3332652d34320a"
+          },
+          {
+            "command": "od -An -N2 -tf8 donnees.tsv",
+            "ms": 19895.646,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tfH donnees.tsv",
+            "ms": 19832.732,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020302e303030313630333336350a"
+          },
+          {
+            "command": "od -An -N2 -tfB donnees.tsv",
+            "ms": 19887.974,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020322e333233313533652d33330a"
+          },
+          {
+            "command": "od -An -N2 -tfF donnees.tsv",
+            "ms": 19871.316,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020332e3332652d34320a"
+          },
+          {
+            "command": "od -An -N2 -tfD donnees.tsv",
+            "ms": 19996.195,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -An -N2 -tfL donnees.tsv",
+            "ms": 19837.664,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020312e31373034652d3332300a"
+          },
+          {
+            "command": "od -N2 -a donnees.tsv",
+            "ms": 19943.53,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020202041202068740a303030303030320a"
+          },
+          {
+            "command": "od -N2 -b donnees.tsv",
+            "ms": 19832.483,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020313031203031310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -c donnees.tsv",
+            "ms": 19830.07,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020204120205c740a303030303030320a"
+          },
+          {
+            "command": "od -N2 -d donnees.tsv",
+            "ms": 19513.911,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -i donnees.tsv",
+            "ms": 19846.704,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -e donnees.tsv",
+            "ms": 19873.442,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020312e31373034652d3332300a303030303030320a"
+          },
+          {
+            "command": "od -N2 -f donnees.tsv",
+            "ms": 19789.437,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020332e3332652d34320a303030303030320a"
+          },
+          {
+            "command": "od -N2 -l donnees.tsv",
+            "ms": 19680.118,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -o donnees.tsv",
+            "ms": 19805.031,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030203030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -s donnees.tsv",
+            "ms": 19934.421,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -x donnees.tsv",
+            "ms": 20094.807,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -D donnees.tsv",
+            "ms": 19855.248,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -F donnees.tsv",
+            "ms": 19737.65,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020312e31373034652d3332300a303030303030320a"
+          },
+          {
+            "command": "od -N2 -H donnees.tsv",
+            "ms": 19535.169,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -I donnees.tsv",
+            "ms": 19805.355,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -L donnees.tsv",
+            "ms": 19898.896,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302020202020202020202020202020202020323336390a303030303030320a"
+          },
+          {
+            "command": "od -N2 -O donnees.tsv",
+            "ms": 19915.821,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -X donnees.tsv",
+            "ms": 19578.344,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030302030303030303934310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -B donnees.tsv",
+            "ms": 19576.409,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "30303030303030203030343530310a303030303030320a"
+          },
+          {
+            "command": "od -N2 -h donnees.tsv",
+            "ms": 19644.332,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030303020303934310a303030303030320a"
+          },
+          {
+            "command": "od --address-radix=x --skip-bytes=1 --read-bytes=2 --format=x1 --width=8 --output-duplicates donnees.tsv",
+            "ms": 20794.274,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "3030303030312030392034320a3030303030330a"
+          },
+          {
+            "command": "od --strings=1 --read-bytes=2 donnees.tsv",
+            "ms": 19750.652,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "od --traditional -An -N1 -tx1 -tc donnees.tsv +0 +20",
+            "ms": 19915.579,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "283030303030303029202034310a20202020202020202020410a2830303030303031290a"
+          },
+          {
+            "command": "od -An -j107 -N2 -tx1 donnees.tsv donnees.tsv",
+            "ms": 24352.356,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2066662034310a"
+          },
+          {
+            "command": "od -Nbad donnees.tsv",
+            "ms": 16122.461,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c69642073756666697820696e202d4e20617267756d656e742027626164270a",
+            "stdout": ""
+          },
+          {
+            "command": "od -w0 donnees.tsv",
+            "ms": 16095.468,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c6964202d7720617267756d656e74202730270a",
+            "stdout": ""
+          },
+          {
+            "command": "od --version donnees.tsv",
+            "ms": 16068.791,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "6f6420284e6f76614f532920302e32342e300a4d4954204c6963656e73652e205772697474656e206279204e6f76614f5320636f6e7472696275746f72732e0a"
+          },
+          {
+            "command": "od -An -j12 -N8 -tfD donnees.tsv",
+            "ms": 19965.517,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j20 -N8 -tfD donnees.tsv",
+            "ms": 20180.604,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j28 -N8 -tfD donnees.tsv",
+            "ms": 19855.431,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j36 -N8 -tfD donnees.tsv",
+            "ms": 20003.257,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j44 -N8 -tfD donnees.tsv",
+            "ms": 19865.053,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j52 -N8 -tfD donnees.tsv",
+            "ms": 20207.42,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202020202020202035652d3332340a"
+          },
+          {
+            "command": "od -An -j60 -N8 -tfD donnees.tsv",
+            "ms": 19859.244,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020312e37393736393331333438363233313537652b3330380a"
+          },
+          {
+            "command": "od -An -j68 -N8 -tfD donnees.tsv",
+            "ms": 19902.468,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j76 -N2 -tfH donnees.tsv",
+            "ms": 19846.686,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j78 -N2 -tfH donnees.tsv",
+            "ms": 19892.967,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j80 -N2 -tfH donnees.tsv",
+            "ms": 19815.13,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j82 -N2 -tfH donnees.tsv",
+            "ms": 19854.311,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j84 -N2 -tfH donnees.tsv",
+            "ms": 19780.363,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j86 -N2 -tfH donnees.tsv",
+            "ms": 19880.633,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020352e39363034363435652d30380a"
+          },
+          {
+            "command": "od -An -j88 -N2 -tfH donnees.tsv",
+            "ms": 20677.052,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202036353530340a"
+          },
+          {
+            "command": "od -An -j90 -N2 -tfH donnees.tsv",
+            "ms": 20821.02,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j92 -N2 -tfB donnees.tsv",
+            "ms": 20659.402,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020300a"
+          },
+          {
+            "command": "od -An -j94 -N2 -tfB donnees.tsv",
+            "ms": 20711.95,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020202d300a"
+          },
+          {
+            "command": "od -An -j96 -N2 -tfB donnees.tsv",
+            "ms": 20744.442,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "20202020202020202020202020696e660a"
+          },
+          {
+            "command": "od -An -j98 -N2 -tfB donnees.tsv",
+            "ms": 20716.73,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202020202020202020202d696e660a"
+          },
+          {
+            "command": "od -An -j100 -N2 -tfB donnees.tsv",
+            "ms": 20778.235,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j102 -N2 -tfB donnees.tsv",
+            "ms": 20758.791,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020392e31383335652d34310a"
+          },
+          {
+            "command": "od -An -j104 -N2 -tfB donnees.tsv",
+            "ms": 20859.572,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020332e33383935333134652b33380a"
+          },
+          {
+            "command": "od -An -j106 -N2 -tfB donnees.tsv",
+            "ms": 20893.07,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020206e616e0a"
+          },
+          {
+            "command": "od -An -j68 -N8 -td8 donnees.tsv",
+            "ms": 19850.868,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "202020202020202020202020202020202020202d310a"
+          },
+          {
+            "command": "od -An -j68 -N8 -tu8 donnees.tsv",
+            "ms": 19912.086,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2031383434363734343037333730393535313631350a"
+          },
+          {
+            "command": "od -An -j68 -N8 -td1 donnees.tsv",
+            "ms": 19809.455,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2020202d312020202d312020202d312020202d312020202d312020202d312020202d312020202d310a"
+          },
+          {
+            "command": "od -An -j68 -N4 -tc donnees.tsv",
+            "ms": 19969.48,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "203337372033373720333737203337370a"
+          }
+        ],
+        "trace": "876d474d9128c4fb3ffbb99d4733b13bb537108b55ee23b4418062a7ceee7b98"
+      },
+      {
+        "after": [
+          "b5bc984bd49167253d8643e9fc5f229f3040304ba0c41cee135b867b259160a4",
+          "1ff34468f93dc517315f105fda678e988a1c6c1195bfbf234e6281203273c2ee"
+        ],
+        "arch": "aarch64",
+        "before": [
+          "9102237d97ed91b977925ff5c7dc84908c1be9bbac2e671676aeb4691915f16b",
+          "1ff34468f93dc517315f105fda678e988a1c6c1195bfbf234e6281203273c2ee"
+        ],
+        "iso": "e284547cd17fbc6e48a9273e01b57830e8a13fa16bc74f79a4f85d2a25f941ce",
+        "kernel": "6d62b3d7274391a651fce11e42c3e0ec63ae8778c62cdc02b46881b9430364d9",
+        "median_ms_including_reauth": 13718.389,
+        "packet": "3b5463649e9e388de07a4b31af6b2a21f18da0e76109a61ac4a0c7f775c32d35",
+        "sector": 4096,
+        "success": true,
+        "tests": [
+          {
+            "command": "od -An -tx1 -N12 donnees.tsv",
+            "ms": 13376.672,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "cat donnees.tsv | od -An -tx1 -N12",
+            "ms": 20154.263,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030392034332030612034342030392034352030392034362030610a"
+          },
+          {
+            "command": "od -N0 donnees.tsv",
+            "ms": 13399.449,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "303030303030300a"
+          },
+          {
+            "command": "od -An -v -w4 -tx1 -N12 donnees.tsv",
+            "ms": 14037.328,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2034312030392034322030390a2034332030612034342030390a2034352030392034362030610a"
+          },
+          {
+            "command": "od -j999 donnees.tsv",
+            "ms": 14737.169,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a2063616e6e6f7420736b6970207061737420656e64206f6620636f6d62696e656420696e7075740a",
+            "stdout": ""
+          },
+          {
+            "command": "od -An -j107 -N2 -tx1 donnees.tsv donnees.tsv",
+            "ms": 17321.232,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "2066662034310a"
+          },
+          {
+            "command": "od -Nbad donnees.tsv",
+            "ms": 11448.55,
+            "ok": true,
+            "status": 1,
+            "stderr": "6f643a20696e76616c69642073756666697820696e202d4e20617267756d656e742027626164270a",
+            "stdout": ""
+          },
+          {
+            "command": "od --version donnees.tsv",
+            "ms": 11446.039,
+            "ok": true,
+            "status": 0,
+            "stderr": "",
+            "stdout": "6f6420284e6f76614f532920302e32342e300a4d4954204c6963656e73652e205772697474656e206279204e6f76614f5320636f6e7472696275746f72732e0a"
+          }
+        ],
+        "trace": "fb8f8006178b9eb9faef7de9c2c1ff8ff0e5a07ac1d5ec1cc7a46ba576994ec7"
+      }
+    ]
+  },
+  "ordinary": {
+    "control": {
+      "aarch64": {
+        "boots": [
+          {
+            "after": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "96ae212443a2a3a26b9a7a0103bd785349e1e56678f7d24bcec0b2a84809c61a"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f"
+            },
+            "ok": true,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "8e07cb73b70cb138572f1d8b1713d1ba57149d0a1e37f31e2f41d1c44a83bc81"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "KEK": "absent",
+                "PK": "absent",
+                "db": "absent",
+                "dbx": "absent"
+              },
+              "exceptions": {},
+              "sha256": "96ae212443a2a3a26b9a7a0103bd785349e1e56678f7d24bcec0b2a84809c61a"
+            },
+            "ok": true,
+            "sector": 4096
+          }
+        ],
+        "final": [
+          "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f",
+          "47765fe344818cbc464b1c14ae658fb4b854f5c2ceffa982411731eb4865594d"
+        ],
+        "initial": {
+          "bases": {
+            "KEK": "absent",
+            "PK": "absent",
+            "db": "absent",
+            "dbx": "absent"
+          },
+          "exceptions": {},
+          "sha256": "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f"
+        },
+        "original": [
+          "b3b855c5a80310168051164986855692d1bdb06e67619856177965cd87c6774f",
+          "47765fe344818cbc464b1c14ae658fb4b854f5c2ceffa982411731eb4865594d"
+        ],
+        "removed": true
+      },
+      "acquisition": "2026-12-07T21:41:05.058610+00:00",
+      "attente_s": 0.0003707919968292117,
+      "debut_attente": "2026-12-07T21:41:05.058243+00:00",
+      "liberation": "2026-12-07T21:41:51.633551+00:00",
+      "x86_64": {
+        "boots": [
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "ea53ad146a6284d25949070f136dc665a7b4e41afcb8e0cd0e6d70952969fe5b"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {},
+              "sha256": "8c09b326b45951f539619b4d0f33e5e8fdbafa1cca9b173468f9df7e4a7725e0"
+            },
+            "ok": false,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "54b6ce7204b547d205a7eb17acc5919ecbb7eb77cb615bc50b9ec215cda73a52"
+            },
+            "attempt": 2,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "ea53ad146a6284d25949070f136dc665a7b4e41afcb8e0cd0e6d70952969fe5b"
+            },
+            "ok": true,
+            "sector": 512
+          },
+          {
+            "after": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "e4a927c3f0cf547faadd33f245fc1b33fc562dfa34e0f09704b5069ea3577839"
+            },
+            "attempt": 1,
+            "before": {
+              "bases": {
+                "CustomMode": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+                },
+                "KEK": {
+                  "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+                  "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+                },
+                "PK": {
+                  "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+                  "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+                },
+                "SecureBootEnable": {
+                  "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+                  "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+                },
+                "db": {
+                  "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+                  "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+                },
+                "dbx": {
+                  "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+                  "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+                }
+              },
+              "exceptions": {
+                "VendorKeysNv": "01",
+                "certdb": "04000000"
+              },
+              "sha256": "54b6ce7204b547d205a7eb17acc5919ecbb7eb77cb615bc50b9ec215cda73a52"
+            },
+            "ok": true,
+            "sector": 4096
+          }
+        ],
+        "final": [
+          "89a08e1980ebd69c2e55f8cc7aa6d6e123b1a8ce927f7dc6fbfc37f44daf3a8c",
+          "32807682a9e5c0e2d192ecb6077941d4be8bcfa6b9cd6e60830c3a9f48c0555a"
+        ],
+        "initial": {
+          "bases": {
+            "CustomMode": {
+              "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+              "metadonnees": "7efde6b4c79948d341109d1e0eda4fdd813511e0efa0b5cbcf9ccc561994294c"
+            },
+            "KEK": {
+              "donnees": "f7b69ebd6b7ea5e08747a80187e97bebc6a6aceb5e82999b637fd6b8b707d5b3",
+              "metadonnees": "a072fdf2f1d48279c96f55ec17ee76135a4677ea7f64605de4c12dd1ec3677b2"
+            },
+            "PK": {
+              "donnees": "469735e2a7d596eef588ccf67214e12fe606d2691571d3e525d77cbe1db056dd",
+              "metadonnees": "9a660fcdcd7bff84c8a9296a978fbc0c289b65d4c20479bb2a43f3704a2b3aeb"
+            },
+            "SecureBootEnable": {
+              "donnees": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+              "metadonnees": "4dea9df1030cf9e3c5458ae7231ccdb363758a08bbd1b4af6521a3e1cd3f773d"
+            },
+            "db": {
+              "donnees": "aae9caa1cc6862699cd06fae9bcd11d8e987e86dd190888bf9eca9b72c1460cb",
+              "metadonnees": "958ff5f12017c30f0c52aac9bd6961444f1d8da0ebd7026e4c1310240a799b3e"
+            },
+            "dbx": {
+              "donnees": "857a88a42c81314554bbc397ec3ce5f6249db5e27c887d3d476635e12443260f",
+              "metadonnees": "92856a78a514cfd1c485a8025951f3736bd47fd67ed866d21f445c0eb27dae9f"
+            }
+          },
+          "exceptions": {},
+          "sha256": "8c09b326b45951f539619b4d0f33e5e8fdbafa1cca9b173468f9df7e4a7725e0"
+        },
+        "original": [
+          "89a08e1980ebd69c2e55f8cc7aa6d6e123b1a8ce927f7dc6fbfc37f44daf3a8c",
+          "32807682a9e5c0e2d192ecb6077941d4be8bcfa6b9cd6e60830c3a9f48c0555a"
+        ],
+        "removed": true
+      }
+    },
+    "profiles": [
+      {
+        "after": 161,
+        "arch": "x86_64",
+        "before": 40,
+        "boot_ms": 1741.67,
+        "kernel": "3c0bed8ba7e94609a72551f0d6ae265e96b01b0088e97510ab3c03cbc755001e",
+        "ms": {
+          "cat documents/exemple.txt #0": 35.403,
+          "cat dossier/b #0": 30.912,
+          "cp documents/exemple.txt dossier/a #0": 43.967,
+          "cut --version; echo retour=$? #None": 3.369,
+          "head -n 1 documents/exemple.txt #0": 32.916,
+          "ls #0": 64.448,
+          "mkdir dossier #0": 48.417,
+          "mkdir dossier #27": 32.799,
+          "more documents/exemple.txt #0": 31.971,
+          "mv dossier/a dossier/b #0": 32.585,
+          "od --version; echo retour=$? #None": 1.471,
+          "pwd #0": 32.277,
+          "rm dossier/b #0": 50.273,
+          "rm dossier/vide #0": 34.076,
+          "rmdir dossier #0": 32.433,
+          "tail -n 1 documents/exemple.txt #0": 32.318,
+          "touch dossier/vide #0": 15.919,
+          "wc -c documents/exemple.txt #0": 31.746
+        },
+        "qemu_rss_kib": 246128,
+        "sector": 512,
+        "serial_sha256": "0f37a2d41d1eb8db1587d9b22ab51b1b8d4d090b49de089e66425832f654de8a",
+        "sum_success_ms": 549.661,
+        "template": "a1c73f04bb931fd0adb1f84390c8edc4d837fcac6e18fe67a55f0c73e692ee81"
+      },
+      {
+        "after": 161,
+        "arch": "x86_64",
+        "before": 40,
+        "boot_ms": 1743.45,
+        "kernel": "3c0bed8ba7e94609a72551f0d6ae265e96b01b0088e97510ab3c03cbc755001e",
+        "ms": {
+          "cat documents/exemple.txt #0": 36.582,
+          "cat dossier/b #0": 31.128,
+          "cp documents/exemple.txt dossier/a #0": 45.403,
+          "cut --version; echo retour=$? #None": 3.52,
+          "head -n 1 documents/exemple.txt #0": 33.611,
+          "ls #0": 65.648,
+          "mkdir dossier #0": 48.449,
+          "mkdir dossier #27": 30.067,
+          "more documents/exemple.txt #0": 32.068,
+          "mv dossier/a dossier/b #0": 32.866,
+          "od --version; echo retour=$? #None": 3.966,
+          "pwd #0": 32.939,
+          "rm dossier/b #0": 50.992,
+          "rm dossier/vide #0": 34.901,
+          "rmdir dossier #0": 33.231,
+          "tail -n 1 documents/exemple.txt #0": 33.844,
+          "touch dossier/vide #0": 16.756,
+          "wc -c documents/exemple.txt #0": 36.785
+        },
+        "qemu_rss_kib": 243952,
+        "sector": 4096,
+        "serial_sha256": "6717039ebe29656ecd855df6021ce4e8b6304229669e2a3a59f32a7a0c46f34e",
+        "sum_success_ms": 565.203,
+        "template": "62f022e739bca2c3c5070f94197ab72ad939aad27ce8a1ec63431c05838be8f9"
+      },
+      {
+        "after": 161,
+        "arch": "aarch64",
+        "before": 40,
+        "boot_ms": 5766.37,
+        "kernel": "8a5a67e980ee30b44b7d99177f391aa9a2b4c4554598d73f8e96c6ed64ec1cd1",
+        "ms": {
+          "cat documents/exemple.txt #0": 38.401,
+          "cat dossier/b #0": 30.519,
+          "cp documents/exemple.txt dossier/a #0": 46.898,
+          "cut --version; echo retour=$? #None": 4.989,
+          "head -n 1 documents/exemple.txt #0": 36.081,
+          "ls #0": 66.551,
+          "mkdir dossier #0": 51.538,
+          "mkdir dossier #27": 34.477,
+          "more documents/exemple.txt #0": 34.256,
+          "mv dossier/a dossier/b #0": 34.791,
+          "od --version; echo retour=$? #None": 2.749,
+          "pwd #0": 33.48,
+          "rm dossier/b #0": 53.452,
+          "rm dossier/vide #0": 35.806,
+          "rmdir dossier #0": 35.775,
+          "tail -n 1 documents/exemple.txt #0": 34.752,
+          "touch dossier/vide #0": 18.559,
+          "wc -c documents/exemple.txt #0": 34.338
+        },
+        "qemu_rss_kib": 358976,
+        "sector": 512,
+        "serial_sha256": "7612a8658cdd43f98acc0b1854174f0d736374e09901fa61787d2772b0ff7af5",
+        "sum_success_ms": 585.197,
+        "template": "c4e471a5b594f35e4f80d8a376a083de9365e0bf7292a7b5cd670bb0961e9d52"
+      },
+      {
+        "after": 160,
+        "arch": "aarch64",
+        "before": 40,
+        "boot_ms": 5712.51,
+        "kernel": "8a5a67e980ee30b44b7d99177f391aa9a2b4c4554598d73f8e96c6ed64ec1cd1",
+        "ms": {
+          "cat documents/exemple.txt #0": 37.757,
+          "cat dossier/b #0": 30.611,
+          "cp documents/exemple.txt dossier/a #0": 46.755,
+          "cut --version; echo retour=$? #None": 4.967,
+          "head -n 1 documents/exemple.txt #0": 35.034,
+          "ls #0": 65.863,
+          "mkdir dossier #0": 51.662,
+          "mkdir dossier #27": 28.013,
+          "more documents/exemple.txt #0": 34.037,
+          "mv dossier/a dossier/b #0": 34.86,
+          "od --version; echo retour=$? #None": 2.82,
+          "pwd #0": 30.842,
+          "rm dossier/b #0": 53.45,
+          "rm dossier/vide #0": 36.832,
+          "rmdir dossier #0": 35.29,
+          "tail -n 1 documents/exemple.txt #0": 38.943,
+          "touch dossier/vide #0": 20.884,
+          "wc -c documents/exemple.txt #0": 33.995
+        },
+        "qemu_rss_kib": 325776,
+        "sector": 4096,
+        "serial_sha256": "45c06bd9520d33dd7a249568b51f932a79cf6702b96d9d47d2b3467d603a6568",
+        "sum_success_ms": 586.815,
+        "template": "52ec20750aefabb37a1e793471745590ffce5d8ea8f8564cda4f7ed189aedc91"
+      }
+    ]
+  },
+  "versions": {
+    "gcut": "cut (GNU coreutils) 9.12",
+    "god": "od (GNU coreutils) 9.12",
+    "qemu-system-aarch64": "QEMU emulator version 11.1.4",
+    "qemu-system-x86_64": "QEMU emulator version 11.1.4",
+    "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+  }
+}
