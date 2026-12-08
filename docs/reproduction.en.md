@@ -2,7 +2,7 @@
 
 [Français](reproduction.md) · [Results](../qualification/README.en.md)
 
-Run from NovaCoreUtils main with source branches available. Use a fresh scratch directory. No monorepo checkout is required. Historical utilities require scratch paths without spaces or commas. Use Python 3.14 or later with assertions enabled, the locked Cargo cache, stable Rust for Darwin ARM64, both bare-metal targets and aarch64-unknown-uefi, LLVM, GNU sed, GNU Coreutils 9.12, make, QEMU, xorriso, OpenSSL and the laboratory dependencies. See [measurements](../qualification/results.json) for tested versions.
+Run from a private working copy of NovaCoreUtils main. First [fetch the pinned CUT tag and restore the archived projections](../provenance/restoration.md) for the full historical checks. Keep the original keys in the commands below. Use a fresh scratch directory. No monorepo checkout is required. Historical utilities require scratch paths without spaces or commas. Use Python 3.14 or later with assertions enabled, the locked Cargo cache, stable Rust for Darwin ARM64, both bare-metal targets and aarch64-unknown-uefi, LLVM, GNU sed, GNU Coreutils 9.12, make, QEMU, xorriso, OpenSSL and the laboratory dependencies. See [measurements](../qualification/results.json) for tested versions.
 
 | Variable | Value |
 |---|---|

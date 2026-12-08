@@ -2,7 +2,7 @@
 
 [English](reproduction.en.md) · [Résultats](../qualification/README.md)
 
-Exécuter depuis main de NovaCoreUtils après récupération des branches de sources. Le répertoire de préparation doit être neuf. Aucun checkout du monorepo n’est nécessaire. Les chemins d’assemblage doivent être dépourvus d’espace et de virgule pour les outils historiques. Utiliser Python 3.14 ou ultérieur avec les assertions actives, le cache Cargo verrouillé, Rust stable pour Darwin ARM64, les deux cibles bare metal et aarch64-unknown-uefi, les outils LLVM, GNU sed, GNU Coreutils 9.12, make, QEMU, xorriso, OpenSSL et les dépendances du banc. Voir les [mesures](../qualification/results.json) pour les versions exercées.
+Exécuter depuis une copie privée de main de NovaCoreUtils. Pour le contrôle historique complet, [récupérer le tag CUT et restaurer les projections archivées](../provenance/restauration.md) au préalable. Conserver les clés historiques dans les commandes ci-dessous. Le répertoire de préparation doit être neuf. Aucun checkout du monorepo n’est nécessaire. Les chemins d’assemblage doivent être dépourvus d’espace et de virgule pour les outils historiques. Utiliser Python 3.14 ou ultérieur avec les assertions actives, le cache Cargo verrouillé, Rust stable pour Darwin ARM64, les deux cibles bare metal et aarch64-unknown-uefi, les outils LLVM, GNU sed, GNU Coreutils 9.12, make, QEMU, xorriso, OpenSSL et les dépendances du banc. Voir les [mesures](../qualification/results.json) pour les versions exercées.
 
 | Variable | Valeur |
 |---|---|
