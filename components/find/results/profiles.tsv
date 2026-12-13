@@ -1,0 +1,7 @@
+profile	family	planned	run	same	diff	variable	blocked	not_run
+Darwin-arm64	invocation	111	111	109	0	2	0	0
+Darwin-arm64	expressions	45	45	45	0	0	0	0
+Darwin-arm64	parcours	89	89	89	0	0	0	0
+Darwin-arm64	critères	1071	1071	1071	0	0	0	0
+Darwin-arm64	sorties	745	745	745	0	0	0	0
+Darwin-arm64	actions	125	125	125	0	0	0	0
