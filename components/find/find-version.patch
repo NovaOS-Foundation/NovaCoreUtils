@@ -1,0 +1,14 @@
+--- a/gl/lib/version-etc.c
++++ b/gl/lib/version-etc.c
+@@ -25,2 +25,3 @@
+ #include <stdio.h>
++#include <string.h>
+ #include <stdlib.h>
+@@ -78,2 +79,7 @@
+ # endif
++  /* NovaOS, 2026-12-13: distinguish packaging from upstream credits.  */
++  if (command_name && strcmp (command_name, "find") == 0)
++    fputs ("Copyright (C) 2026 NovaOS\n"
++           "Written by Thierry Andreu-Ascensio with Codex\n\n"
++           "GNU findutils (upstream)\n", stream);
+ #endif

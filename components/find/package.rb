@@ -13,9 +13,14 @@ abort "lot incorrect" unless root.parent.basename.to_s == "find-gnu" &&
   root.parent.parent.parent.basename.to_s == "OS-build"
 pkg.define_singleton_method(:prefix) { |*| root/"pkg" }
 pkg.define_singleton_method(:var) { root/"var" }
-# La formule choisit elle-même tous les arguments de configuration.
+# Conserver les options de la formule hors identité et support du paquet.
 # Éviter la journalisation globale et les réglages de parallélisme de brew.
 pkg.define_singleton_method(:system) do |*args|
+  if args.first == "./configure"
+    abort "paquetage inattendu" unless args.delete("--with-packager=Homebrew")
+    args.reject! { |arg| arg.start_with?("--with-packager-bug-reports=") }
+    args << "--with-packager=NovaOS"
+  end
   puts args.inspect
   $stdout.flush
   Kernel.system(*args, exception: true)

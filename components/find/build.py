@@ -38,6 +38,9 @@ if '[GNUPG:] VALIDSIG ' + LOCK['signer'] + ' ' not in (A / 'signature.log').read
 with tarfile.open(src) as f:
     S.mkdir()
     f.extractall(B, filter='data')
+patch = HERE / 'find-version.patch'
+shutil.copyfile(patch, src.parent / patch.name)
+record(A / 'patch.log', '/usr/bin/patch', '-p1', '-F0', '-i', patch, cwd=S, env=env)
 for name in ['COPYING', 'AUTHORS', 'NEWS', 'README']:
     shutil.copyfile(S / name, src.parent / name)
 shutil.copyfile(recipe, src.parent / recipe.name)
@@ -65,10 +68,11 @@ if (EXE.is_symlink() or digest(EXE) != digest(S / 'find/find') or
         != ['/usr/lib/libSystem.B.dylib']):
     raise ValueError('autonomie')
 manifest = {str(p): digest(p) for p in (src, sig, keys, recipe, REF, EXE, S / 'find/find',
-            S / 'config.h', HERE / 'package.rb', HERE / 'build.py')}
+            S / 'config.h', patch, HERE / 'package.rb', HERE / 'build.py')}
 (A / 'build.json').write_text(json.dumps(manifest, indent=2))
 public = dict(program='find', package='GNU findutils 4.11.0', license='GPL-3.0-or-later',
               source=LOCK['source'], source_sha256=LOCK['archive'], sha256=digest(EXE),
-              platform=platform.platform(), formula_sha256=LOCK['recipe'])
+              platform=platform.platform(), packager='NovaOS', patch_sha256=digest(patch),
+              formula_sha256=LOCK['recipe'])
 (EXE.parent / 'manifest.json').write_text(json.dumps(public, indent=2)+'\n')
 print(digest(EXE), EXE)
