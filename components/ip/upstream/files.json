@@ -1,0 +1,2850 @@
+{
+  ".clang-format": [
+    "0d300fe8ae611d9de9426bbfa218d25b871a6a7d6a5021336d3b4bd32e16a13d",
+    "GPL-2.0"
+  ],
+  ".editorconfig": [
+    "9a970222c2463378cc129c78dfe18dd1203f9f7dd63018fe08a2d13d1415d87f",
+    "GPL-2.0"
+  ],
+  ".gitignore": [
+    "e421478990e7da3785048684d002f74557bfdd7ce1d2de3102373317d38f769d",
+    "review-before-reuse"
+  ],
+  ".mailmap": [
+    "6cca2ebe5cc0726fe91c2bf4ed377c3e5a269d997ae28bc0f1367e509173fb1a",
+    "review-before-reuse"
+  ],
+  "COPYING": [
+    "e6d6a009505e345fe949e1310334fcb0747f28dae2856759de102ab66b722cb4",
+    "review-before-reuse"
+  ],
+  "CREDITS": [
+    "7df9f13ef445555b93c68e033ed15ffb8ea5f574ea51693f95f7e6b856ec74b7",
+    "review-before-reuse"
+  ],
+  "MAINTAINERS": [
+    "0b9e29c093d74b84ae5b5f2b406acb536fdf410de44cd2878d0d56934cb15237",
+    "review-before-reuse"
+  ],
+  "Makefile": [
+    "e5d6f1d3b479e89b8a1496917659b8d178654bb0889568220c1b292c18a263e1",
+    "GPL-2.0"
+  ],
+  "README": [
+    "5f769c05ab93e3fc3bfb67de6fdb97d3b7272656808b5f65588e02367e02d4f7",
+    "review-before-reuse"
+  ],
+  "README.devel": [
+    "7842c9a1888401a22560d16ee2926d61c9f1fa7b5a453a67955ec096ccaf9eee",
+    "review-before-reuse"
+  ],
+  "SECURITY.md": [
+    "14da2e693334c2bbc1f0ec18043216c4df8f23f2ee3346e1ae925ef8c37156a8",
+    "review-before-reuse"
+  ],
+  "bash-completion/devlink": [
+    "71c2242bff21b79a53bbe3d9e1d976c92e56783521ce98a391205b866a018140",
+    "review-before-reuse"
+  ],
+  "bash-completion/dpll": [
+    "d47493773c4cbec5c5b78b6b58d9a2c11bf3b68f738a8da8f2e604b34082f8a8",
+    "review-before-reuse"
+  ],
+  "bash-completion/tc": [
+    "09408fba997d9009102a697999adc00cc71431da778eb47f08f8db8c1b6c7cd8",
+    "review-before-reuse"
+  ],
+  "bridge/.gitignore": [
+    "062ad4dc6d69b881c197df69db5ed14214ae62614f63c2e2dc370aec2d2c18de",
+    "review-before-reuse"
+  ],
+  "bridge/Makefile": [
+    "57c3ee8bfe0fd12f70ab9c0ea36fa9f8cff9c960c917d12952102234e6c8134e",
+    "GPL-2.0"
+  ],
+  "bridge/br_common.h": [
+    "b3148811fceb1c601c44581fd18924d1a7383ededdef9c71f7a5b73bf53cdbad",
+    "GPL-2.0"
+  ],
+  "bridge/bridge.c": [
+    "abb4bc1d289a793e6a10ded9b3ed79e8e362f4f84eb2765f3b976a71efcaa16b",
+    "GPL-2.0"
+  ],
+  "bridge/fdb.c": [
+    "58f822ef07268d4d980f984f6d0f7e7139b055e65c1c14c46dc36e534d496e24",
+    "GPL-2.0"
+  ],
+  "bridge/link.c": [
+    "c15e92abc5472ac6897d1dc65b17989ee110ef44c9108cdc2e196170ddc8c8b6",
+    "GPL-2.0"
+  ],
+  "bridge/mdb.c": [
+    "afbfbad9142dcfca6e8e1a44c123cc1f7775f49df799db29a596bd5c9e6a96b1",
+    "GPL-2.0"
+  ],
+  "bridge/monitor.c": [
+    "7c2707a28f2fc9242b7e5215db407e47bcaf2d875e831185de38c89ea76030ba",
+    "GPL-2.0-or-later"
+  ],
+  "bridge/mst.c": [
+    "1603fcc9d00528fe9eda887bd8cd84912b9842ad03f6d721065730513d2ee927",
+    "GPL-2.0"
+  ],
+  "bridge/vlan.c": [
+    "5ae0ab23c040447ca2b0c1a0f31f1bf5be9988ab461efc0ecf64e75beb903692",
+    "GPL-2.0"
+  ],
+  "bridge/vni.c": [
+    "5643645b05051670d710274d70b2e21f95e56ec59553da5e52e8285be641b49b",
+    "GPL-2.0"
+  ],
+  "configure": [
+    "877f0400d5dbd866f372df5253ff58f23957db2201d445e5c099f6cf9f6d7914",
+    "GPL-2.0"
+  ],
+  "dcb/.gitignore": [
+    "ab5feb94ba32c730edd898ece265cf0e52cf1061ca707faece5b2265bfa020f7",
+    "review-before-reuse"
+  ],
+  "dcb/Makefile": [
+    "86b68b6c540c2384fd23804c81b2fc539f97ef0be458c048d07d32a26ae1d15e",
+    "GPL-2.0"
+  ],
+  "dcb/dcb.c": [
+    "cb2235081cccf0683cf6c193bec497516f45cfed0e0acb00b831db6c544053b7",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb.h": [
+    "534ae4928ae11a1cca06a80ae1d899895c1750e2cd5a0673220b957baf35e10d",
+    "GPL-2.0"
+  ],
+  "dcb/dcb_app.c": [
+    "6bd1665150a0d37f2954a72bfc2336a6a690cf6381772b402f537f327718c3da",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_apptrust.c": [
+    "4dcb47efa3b5beebabaa0560916dfeee16c51977a2eae1ec26e63051a4b2de2f",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_buffer.c": [
+    "4b240cc13c3241a6e9844ad49f214feb3f66b6e95c6ebb0ad10a64e4854eac5f",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_dcbx.c": [
+    "8c8b63c7aa72d6297ae7058868dbad7227f9476e19d0b0ae220694091457db8d",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_ets.c": [
+    "a7941a8ffa55c5780d1d31c6c9f68e80452ca5b5c0839ed8ecaf3241cf0a5814",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_maxrate.c": [
+    "c5a3eb1792b6aa65e1cbc83bde477700bc71219e76f91a2f5edc307dfe5d8d5b",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_pfc.c": [
+    "c80c974ccf1cccfd02c020d471e8525e0f3229eb1a0d644de26f81040f4f1aaa",
+    "GPL-2.0+"
+  ],
+  "dcb/dcb_rewr.c": [
+    "0644248831bef0bf0df619564a6527bdfe8c1d891422f997d0f53c4a7b0a0dab",
+    "GPL-2.0+"
+  ],
+  "devlink/.gitignore": [
+    "2753eb8e009c0b6714336e81f026284c62fc934dfbedb234b444b82baa11488f",
+    "review-before-reuse"
+  ],
+  "devlink/Makefile": [
+    "5fc060710361928a78ca5861988609c86a5ba5541b6d959b89320650ecd3e9c6",
+    "GPL-2.0"
+  ],
+  "devlink/devlink.c": [
+    "e2893e613ea6832e0ec4ac1dab0835508075776dc7a99dcbc3cb4d8abff9dd1b",
+    "GPL-2.0-or-later"
+  ],
+  "dpll/.gitignore": [
+    "9185c00bca59c0295fa6f3d89f8a364ab084f988a11c37c837e447399c64d5d0",
+    "review-before-reuse"
+  ],
+  "dpll/Makefile": [
+    "dfe12d17371cf5ae682077dde09aef96b01e3402516d5cf4e3ff5a0dcf8649e1",
+    "GPL-2.0"
+  ],
+  "dpll/dpll.c": [
+    "6f37960e1a415f52a7f8ffb8f4e68c8590ffc2c5c942543535fc0331af0570dc",
+    "GPL-2.0-or-later"
+  ],
+  "etc/iproute2/bpf_pinning": [
+    "beb2c6dbeb8c7bcc056a7ebaad1c213bc7204b63f2e7e2d47f0e64f5c8b6ce22",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/ematch_map": [
+    "0b1d73102310eedcb0b6a6f1b104c40d9d7a33ab5150c88a4698d0d6ab2b8659",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/group": [
+    "422704225f2cdc53e6a5387a3a35a4bcfd8eabd40e4bc143dfb82ffb5571acd9",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/nl_protos": [
+    "ca77fbc6bfbc56c9b4c4780b7b336da24ceaf3af3b657937e3076aa48c5d460b",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_addrprotos.d/README": [
+    "3530e57c8ec8a83ade58ba5406c28af55e397377465566227a261e8c46f4b0e4",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_dsfield": [
+    "1bf0c82f97f2c25563c9cb7e4bf57a007f35355fd93f9815898fee79d2592d3b",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_protos": [
+    "bd796b853fb0dcc2a1321eabba54ef20477d88c1333d8cd7232cebbf178239a5",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_protos.d/README": [
+    "2d3bfb5eb0c05f79a30d800a24fd8da65315569c33db168fc47029c108ca4828",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_realms": [
+    "2f0bfd37d31eb05e75b42908d0eeb61bc3394ba4e5a5f110ed3ae2e5fb9e92af",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_scopes": [
+    "a84a4480b5925624c5ac3ff059faf9af42858e7f9224c06270df3f15baacc9c1",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_tables": [
+    "08c418b8469951cd5c59da91e4b116cd62cb125478dfac12e5f5067d4d07ad3f",
+    "review-before-reuse"
+  ],
+  "etc/iproute2/rt_tables.d/README": [
+    "1211f1134a2bb9284a1331289a3e81109b77c7c06c6d417b6770e782f5fcd256",
+    "review-before-reuse"
+  ],
+  "examples/bpf/README": [
+    "cad0ba3685e06ca23dee1f9a6453d729d306c88f72973923a8c296c05476c4b5",
+    "review-before-reuse"
+  ],
+  "examples/bpf/bpf_graft.c": [
+    "6b2d03d747789fda4e72c394efabc5544ce0ac6994f7a05d7f1884d5bbc93109",
+    "review-before-reuse"
+  ],
+  "examples/bpf/bpf_map_in_map.c": [
+    "ce038df9b61d16f04f17fc2236b34883e42a5c348ab063ce4dd04ec86091f5c7",
+    "review-before-reuse"
+  ],
+  "examples/bpf/bpf_shared.c": [
+    "cf374efe51e9016cb42f80bc5c3541e22e420662c0a77f897f7d65d4321571d3",
+    "review-before-reuse"
+  ],
+  "examples/bpf/legacy/bpf_cyclic.c": [
+    "d3db4e1bd323dae8ce5ac46cfe5614fca5153d55f23c8877afa18bc33cd1ba6f",
+    "review-before-reuse"
+  ],
+  "examples/bpf/legacy/bpf_graft.c": [
+    "dab11a24c21b02260b129836781db59db276dd174ca5735f37c5019663d04312",
+    "review-before-reuse"
+  ],
+  "examples/bpf/legacy/bpf_map_in_map.c": [
+    "ec4fe21fe9f5b3aadca2e7f441dc4a553f4e791fcf70c84243a7786e3028bdf5",
+    "review-before-reuse"
+  ],
+  "examples/bpf/legacy/bpf_shared.c": [
+    "c71faa67300f59a4294a6c615bb93817d0cb813ea2a97f01e79dc0ccace325fc",
+    "review-before-reuse"
+  ],
+  "examples/bpf/legacy/bpf_tailcall.c": [
+    "5019da6f77742692128739773ef86327ed35f407dac566b218dd90011acbf98f",
+    "GPL-2.0"
+  ],
+  "genl/.gitignore": [
+    "5e38c5dd3d6ef517738195dcebf5f016fb4818b245b75a8eff2efccb04b854e2",
+    "review-before-reuse"
+  ],
+  "genl/Makefile": [
+    "b45b3b62317f4e54f31eee76b1af92a7b42d0913c7c953ee9377ce649c1518c8",
+    "GPL-2.0"
+  ],
+  "genl/ctrl.c": [
+    "3adef13c5d1d01df95eee6458c72274dd83f374145f0868fb1549ca6fef7f507",
+    "GPL-2.0-or-later"
+  ],
+  "genl/genl.c": [
+    "53ac760fd2605055ff8fb1187bda35b9225d1ec4e2d840e11fff44810fba6fe8",
+    "GPL-2.0-or-later"
+  ],
+  "genl/genl_utils.h": [
+    "18881022e287c03f0842e03f20bc8b82272cb61b28307f60fe9c4015a88615ec",
+    "GPL-2.0"
+  ],
+  "genl/static-syms.c": [
+    "023e644d83fa9d096eaddc729a32e2debfa4e7803d8127950ff3596d658166b5",
+    "GPL-2.0"
+  ],
+  "include/bpf_api.h": [
+    "d5a0cad92cf7e5117dd5c4af1d1ec2806c34af568eb16a0e477f17de7fe00fb8",
+    "GPL-2.0 or BSD-3-Clause"
+  ],
+  "include/bpf_elf.h": [
+    "a042ed966f54128c84ecdb713122947bbbd4ebab1337f7acfbcacb9ffb19f2e4",
+    "GPL-2.0 or BSD-3-Clause"
+  ],
+  "include/bpf_scm.h": [
+    "17bf62e6bc186fbafe695a0242fb941e0098ccce7c5461b46ac3429ec4986df0",
+    "GPL-2.0"
+  ],
+  "include/bpf_util.h": [
+    "c8b926e2abe9292981a0819500a9e8f6511de2e61f677bd3c275681e167118fa",
+    "GPL-2.0"
+  ],
+  "include/bridge.h": [
+    "b8a67b093810de6b24cba84b0b8d95b142a0da91eba87ffa899aa7b9e54aab0f",
+    "GPL-2.0"
+  ],
+  "include/cg_map.h": [
+    "44359bc6e39b46b32ea7e465eb966b5b021a09312a94a8a42b33ee4135fb4c30",
+    "GPL-2.0"
+  ],
+  "include/color.h": [
+    "000ec55061145bfd0afb4bc7ac4ba8c450f79d51282bab6519d432d052420d22",
+    "GPL-2.0"
+  ],
+  "include/dlfcn.h": [
+    "75f28d34d32db504da39fb24662ce995e1d4b536f8b10518ec35a4d07e990a46",
+    "GPL-2.0"
+  ],
+  "include/json_print.h": [
+    "e547c1c091314a0205c141ffa3e5264f1e8b7e38a5a3c0a812e3fb4b39112b0c",
+    "GPL-2.0"
+  ],
+  "include/json_writer.h": [
+    "e44e34b2778343cd6f3a6511787f282bf10584966e96a304ec90f178a7855c0c",
+    "(GPL-2.0 OR BSD-2-Clause)"
+  ],
+  "include/libgenl.h": [
+    "3364c61e80b33229b587d7f251279c88b6547c7d342abbcbaae13cd6282a43a1",
+    "GPL-2.0"
+  ],
+  "include/libnetlink.h": [
+    "145a7a5a984b539acc2e33a79651e9f449fbb9e1c7d7a38cd0804536f333ad4d",
+    "GPL-2.0"
+  ],
+  "include/list.h": [
+    "7a555b62cd2d993ef1e5b28d0d3cae8209f1724ee167595bb0ac8eb81d7979f0",
+    "GPL-2.0"
+  ],
+  "include/ll_map.h": [
+    "e7b4193ffdf420f74ca16228f7d526c92e6b00c148c0a2340db31808dbc8a376",
+    "GPL-2.0"
+  ],
+  "include/mnl_utils.h": [
+    "a8f650af6a048f71f22631ff9ce0c9f8b4f36c214bb1dc7da1ed2067ec712eaf",
+    "GPL-2.0"
+  ],
+  "include/mnlg.h": [
+    "40208b1c1dc7dfa7e12022eb4ba88c18a1bfd667c1cd71fe88248a2041226bcc",
+    "GPL-2.0-or-later"
+  ],
+  "include/names.h": [
+    "00a0c835ca6a55fbcd52ee510078bf0cd7ba53d41b62baa6412e782579923f4f",
+    "GPL-2.0"
+  ],
+  "include/namespace.h": [
+    "36e0cd7d946995a35c86e0aad3bd3b0561fae9177539dc55ac8c4c6eca2d6b05",
+    "GPL-2.0"
+  ],
+  "include/netinet/tcp.h": [
+    "ccd1189a4612d413f0078226be8f7ecebe1ed2d43a0997c443d8f758ea41dec6",
+    "review-before-reuse"
+  ],
+  "include/rt_names.h": [
+    "b8223569a65254ecd3ea34c0368b253e355f558c270e246fdb7c240823b29414",
+    "GPL-2.0"
+  ],
+  "include/rtm_map.h": [
+    "4509fafedc3dfbe09b888c6dab25c9789c964722ddd95b330e8ac59f2f3a172c",
+    "GPL-2.0"
+  ],
+  "include/selinux.h": [
+    "16791e8ab452e4f738e420463a5eaacbd30f12d93051293e86caef62deb05f93",
+    "review-before-reuse"
+  ],
+  "include/sha1.h": [
+    "9e4c2058dcbe80787239eff61db86a9223da67284a982d4d6498a8e604c824cc",
+    "GPL-2.0-or-later"
+  ],
+  "include/uapi/asm-generic/posix_types.h": [
+    "f9b2bcd020a7041ca71acdc66ed04113d37d4141eba74a26f9a9fd81286c14fe",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/asm-generic/sockios.h": [
+    "3e46cdcb281f87f1b532901e6388eed77fa687c3c5c56f72aceb8640696a4ef9",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/amt.h": [
+    "2fefeea879a71aca5210e2e6cd62886c7202cc77f12d627464e7045b804fd743",
+    "GPL-2.0-only WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/atm.h": [
+    "1530f28d55c194ffd3aa1c21571700a404321267219dc7f054ef87eda392a4ad",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/atmapi.h": [
+    "24e90f1c312728079d1b35f2e743dafc92b518005755e2be5751f69cb8073f36",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/atmdev.h": [
+    "059ed6744e79e7363e2a41895f0e64a481e05a190d96a777524ab649f2a9a112",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/atmioc.h": [
+    "82d2e63d6775a1fb2c11a3de24bd40e26d22cb8f0f7d2d49ca086733e2aabb8a",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/atmsap.h": [
+    "8f197fbf656d0b8e75afb41968792009efe0e565d61d9db6ca3bb1f5c77a55d4",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/batman_adv.h": [
+    "3790aaf8ef49bca01c5cd2b2c62d92ed3598e1ae110046b55f78bf37a3b16dd2",
+    "MIT"
+  ],
+  "include/uapi/linux/bpf.h": [
+    "00b620b67174ac26bb4e5b8fc3bfbf6de24b9832d62ee8189ccc0048739ce6e3",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/bpf_common.h": [
+    "7475540d7fb41f7da5987d78532403d47ee493aba277694df6fa9025b9a767aa",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/btf.h": [
+    "795e2124df618d4053e34af8b2eb58d020437cedf67ede5202de9ac754e85797",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/can/netlink.h": [
+    "9d95bcd9737178bda5db3664a38edacc0f27850d06a001bba9c960733a58732c",
+    "GPL-2.0-only WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/can/vxcan.h": [
+    "c98889f5609905bef2e2b33bc8eed712e82e5b88a302c3733de2b00e6f147370",
+    "GPL-2.0-only WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/can.h": [
+    "e68304389d1e07fc26306caf9e63ec775490a696020eebaf86ccac3b0f9dd816",
+    "((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/capability.h": [
+    "1b102c9fc81c103c909f41e17107cb3804f77ce7f78c40c9b848832dce34a6e9",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/const.h": [
+    "898bf9f00e4c12ac0bca1cbf4447bb057578ce4217b796c533814089cf41ae18",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/dcbnl.h": [
+    "9185202f63e4c83a054711795ff678ba06c4aad336f8a7e7ac4f9ef69469559c",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/devlink.h": [
+    "27c775f073b2e8d2952a61fe3444ae5846acb4330398539dcd9c1dd52c067202",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/dpll.h": [
+    "8f0332695adc72d0a3e3ffe8cbae06ddb1cbfdd00234e81a5b7bdec833e6c5ce",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/elf-em.h": [
+    "e72cca577a97d1fccc7f4e5d37b39b401a527a97f02e589255c247b63cb227d2",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/fib_rules.h": [
+    "45bd2189c7215aff6fa84c2d37c9f6fba96ac825f17d2a9f3f666379996a8fe7",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/filter.h": [
+    "aeb1560f02eff26dfea4ad4596d77c05d2bad3eab87cf3dd5aaf6b64ad2f5053",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/fou.h": [
+    "ab7a5d8b445f8602517885f0e8dd4a42c61a029a84f95f52e7f494c8d2763725",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/gen_stats.h": [
+    "2b67b60297ac3521213e95f1e2f9d1e8987aae007a3c35eb5c9589757bb25e3b",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/genetlink.h": [
+    "cc8fbcf614fd5c99a3257277ff50b107c1977554d1ad94b28b7832262e63d690",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/hdlc/ioctl.h": [
+    "2b3f513e8559eb2f5f2f9d32f8f14763a18bce228e84fe06aedc70b4a9673dd8",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/icmpv6.h": [
+    "851c2695f893d0e70f8de80dac160d3adf93950fba6e69298f7bf334d5630172",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if.h": [
+    "ecbf706671e421c9c7441e02936da46073e3562017ec074890a6f9954ba65388",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_addr.h": [
+    "4e3b3e4c688ab0719bfea948b9339eed58050ee48982ee9fe01eddae229b4412",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_addrlabel.h": [
+    "9f2fbd8faa1dbd83334d54acef5bcd7dc884306ec601525e3053c5820b110c6e",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_arp.h": [
+    "bf253dab740065daf6283a0d0fdeedf3c07acaf03271d0c50a723e0fdd895429",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_bonding.h": [
+    "2a71ec3e2fd91caaa8ad178073481189fdebe43a43e5940377f45746c07bb140",
+    "GPL-1.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_bridge.h": [
+    "a3e390055eefc8860c2e7a14d9bdf8ca07a71ff7a2736f9268af5126fccd6d2f",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_ether.h": [
+    "d83644ca579db93346655696ad141facc88b485946c63d7909d1ff584a2117ee",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_infiniband.h": [
+    "94ae24489543c5914d67582bc30294c01eb2efd7376fef65a8a3b418efbdc473",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause)"
+  ],
+  "include/uapi/linux/if_link.h": [
+    "2b84eb3b3ed5056f6dc4a8ee49c076b159101763b18c055c81aa2fadfa4cef3c",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_macsec.h": [
+    "3a3ed7abb0cd1d8b3202721955cf5971323bcd024b3cc182ee8c08d7765a2e58",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_packet.h": [
+    "ba5d3124e0d6f3ccbf1a990e770c22660e9afa83ece9c394d0973ee46beb9daa",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_tun.h": [
+    "a99e53f82b593fef5e276e27ef7632bef70a983fd34988cc0374c41a820942a8",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_tunnel.h": [
+    "b112629594859526f7af7106252e78db7f13148df043e5fbce5ca6f0a8c3b63e",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/if_vlan.h": [
+    "37e4ce89343c0d97cdcb763d10911ac388453c9996d692eebbe0d8f45980a423",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ife.h": [
+    "64f64c777c6dcf961bf3d3fc9be609b44a6a2441f283625aef09a27ed2c1cf4d",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ila.h": [
+    "2b7b2f3d7f28a945870350eed9b60a11ce874732092afbf86e0d5d3810585d2d",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/in.h": [
+    "877b96f18c1fee13c4ff11bee413d49dc35801a364c0b57012c2c867409d9bc6",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/in6.h": [
+    "92e0885fdbb31b52efc2763818a4160b8c1be408934a119537647ec5676ba1b8",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/in_route.h": [
+    "a4e7f2d159617b865fdd3f280772e29204f9f37a05fd0ff0aa2d3d5b0b16545d",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/inet_diag.h": [
+    "5cb2e880c720220f7753a94c1c85fd35bbe563c16066b859093fc3f6e21ca536",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ioam6.h": [
+    "94d1d5aa660f2c3a9bd7f12fed37aa63b14b6fc839743a120f134dd00f1ae243",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ioam6_genl.h": [
+    "ad5c71230f48eb8ea75c1940866b705261e54ed6fd84e2b6682df09a18556938",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ioam6_iptunnel.h": [
+    "32e6736ebe2ed8089d99903d4db1a85fd115a84eb49eae063553447dc724649d",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ip.h": [
+    "f5b09d37f9e4c92aca549e0bbe0a03434690bed8d2fcbf4647cf9442a73d4521",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ip6_tunnel.h": [
+    "e8dec4d84ffc451e6306cd21973ade0f7da028b3a0ab8251f354172764c51288",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ipsec.h": [
+    "859ab0463de230503e691376fb12bf9205f8b0bdd27d630d55c98387911cb3d6",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/kernel.h": [
+    "f94c0d08edf34749a907ad2177ecaaaf6f3933d5f492ca5b7fe10a06179d4c77",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/l2tp.h": [
+    "4f80e22738ea02bfde4daa07a086fe44cb9a0efd8934b694bbf2479ac9615d07",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/libc-compat.h": [
+    "bfd677efe3ec1a63ba05bd6318dee70863959960f02e6107a2fe49a89b60bf8b",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/lwtunnel.h": [
+    "9184370f26ebf5dabdd9471fb06fd39df7c798d719db5eb3fdaf0e08aa61c144",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/magic.h": [
+    "7d027aa6b313483db0c9f3fb3fef40b45be753842c5a575bdbeb96ee4c3ac31d",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/mpls.h": [
+    "205cbcd7a744bcb83b2cc184b92acbeed843aee5c6c87ec2b7c92f8a89183105",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/mpls_iptunnel.h": [
+    "8873f6d16539626ec0f00941762ce8c1c9628e3b16320986a1183222d96c9755",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/mptcp.h": [
+    "5fa9d8cbe9ffa3fa6f355c86e01aa19353b50951f8897db219218cd3df8e15dd",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/mptcp_pm.h": [
+    "b498c0d8687eebc580f0ec80e774fe8794581a9c50f249e6fc463f07f6227d6e",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/neighbour.h": [
+    "b0ea4a7d07f047cfb78c9d5a22655f8d61a5a3f1df1e87e1a2a0c045e77f31e0",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/net.h": [
+    "3cd7102ab937fc0d0edb7c0640d623d3135b183f044d0afe5716f8400f11cd00",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/net_namespace.h": [
+    "68e8fb1acc9818bfee22a48f68322aa4539d340bff67a9733e27cc35899e8d59",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/net_shaper.h": [
+    "5734d917be81495abd36587dc6cd00e5e92e910d9b097759a80f90b2ab7a3580",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/netconf.h": [
+    "289c831d1f26f7f73d409706fa8e41422e5ec697e3dbb9c0a48cca602cc173c8",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netdevice.h": [
+    "d214e0a5596e1df711bd3531923c589ca8a4e8bd32a7b70b8c55004323914bb7",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter/ipset/ip_set.h": [
+    "f5128625b3f70147b0c8486627581d8b00e8c76c0fae1b82eff831b5ffdb17e6",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter/x_tables.h": [
+    "b6698d53f0eedb51fd14b66937561ffd27beda2fe50d11d0fafe51322a8d9693",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter/xt_set.h": [
+    "4465021663a5fa8aea1a5adfc6c3c68be2fbfc8e75ca3ab37e42d89f3c818703",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter/xt_tcpudp.h": [
+    "419648f64f462d1523387d425e4fc8c98081f8692a1547548929551fa06a21c0",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter.h": [
+    "963ef62fcb3bf36b5c469e14023e229c681eacb70c7500cc359e5928da439afe",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter_ipv4/ip_tables.h": [
+    "81847c6cca63e724fff7e522ed307f6aa83ac3f646981bbb2297a74f9893ed12",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter_ipv4.h": [
+    "3974cd1ce2a3b9aace7015e37a2fa404b9a38c2037cbf34c14fa6da75c26cbe7",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter_ipv6/ip6_tables.h": [
+    "f840b0a986db3445c7310515c8fa8ce3eca5e994d1d7d657d1721c682c12a81a",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netfilter_ipv6.h": [
+    "59117a27aa986c3e4cd14bf9ccf1e2b0b347788c343a454096f56078cb1dcdb8",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netlink.h": [
+    "4da259993aa6a1d7a28333f05670333bd48fa0a29beebab386e67a12b999037e",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/netlink_diag.h": [
+    "638d1363305b04a32630e9d93b0d11c42728e6951e86ef207edaa4850a1bacd8",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/nexthop.h": [
+    "4adff8ac35bc6299223d7c58e9cf55bbe741880bc474f1f5eb4ad1176afc985e",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/packet_diag.h": [
+    "1038018d91a332a3fded6da52d5cf18bd7cd9cf624b0b90a848803a7d9ae90a9",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/param.h": [
+    "75c3c810ab5732ae2bca3d5947821db5e61d203ba3b00f658472232295d66849",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/pfkeyv2.h": [
+    "895f8c524d74152ba0b4a077d35d9f87e4fc515091ce6b5b3b3af82d7f086fcc",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/pkt_cls.h": [
+    "d99e1de1badbe85bb5b9281d1846bd9c39a125ea276ccc04b0227453b99be1b2",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/pkt_sched.h": [
+    "0191bb057b235ecc9d9f79fc8b9895488c1dd1c4bc3b0e2c4318a89a37ffbc53",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/posix_types.h": [
+    "bc68636a383418f235d3457e4b21cf27cefc7c7f3edea4c1f6706f1018db196f",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/ppp_defs.h": [
+    "0ee0a92f32365f275e533d9f0f8a2a0df917e0a9b8a22e33b3ae7f3119a9d823",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/rpl.h": [
+    "4fd472f492f08fa2e2df3d2740497eb59abde328cd6ee3fee61106a2c36995e4",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/rpl_iptunnel.h": [
+    "bfb06ee9c7faa5122f96c097aee0c259d2dbde9f0ad26cffcbf18096467c8840",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/rtnetlink.h": [
+    "1ad489115675ce059c7b5dacbb99c5f8ad65aaf11fdd00f0e1f9dda393b7c22a",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/sctp.h": [
+    "55cd010ba64e6357a0b999faca8017b1b35e63e70d588de45545ecb1676118ed",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/seg6.h": [
+    "732e014d16d4b6a23392316fc2c904dfdd81cc6a1665c369eb24a9055c133308",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/seg6_genl.h": [
+    "92817e3b9d7a7c089697be3ffeae05266bc37a92fc5798658c7510bafea26822",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/seg6_hmac.h": [
+    "7b8a1dc538d84ac9ea8ab7813e7b18776794018696cb9b0c786aae120ddd95db",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/seg6_iptunnel.h": [
+    "a2ce54af3fd145c38f8131624f46c51034bb6e34941c3f63f5035b131415078b",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/seg6_local.h": [
+    "54faeac19f3f65d2b65a55a394690ab24450cfea3971654a57524357be650804",
+    "review-before-reuse"
+  ],
+  "include/uapi/linux/snmp.h": [
+    "4dec78d89ff1f77abf04d1ed7ac31fab7348bd0bcf9c28d0a5682e43ebb8cafb",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/sock_diag.h": [
+    "8f09756daed1b54c45a17877dfb709e86cdc47a6018ef1d68507e2025ae42713",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/socket.h": [
+    "f4331fd201269894f63242a2521b3d5b3290ca556969011d7858908d5fe658c4",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/sockios.h": [
+    "69c8cd1427d631cd4950536c189ef4737fd9b6dd6c3833c628551dea55f6b240",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/stddef.h": [
+    "8de0ac8eae3695cbf769f27069f44dd622f9bb4ba2ca8e35e4af8c2a14f0bf5f",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/sysinfo.h": [
+    "b803e9e4c4d3cb43b265d9d046fcce6b731af8bf04e78b5c0708e926a6d8f9e2",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_bpf.h": [
+    "3159b19a753ee93f2a5a1beec945af51e13373be2188700e20937cffd2a71798",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_connmark.h": [
+    "5adc6f644ed2d70d6a2156d903f1ade14ab1cfc3bffba19db67ba4d8073aee70",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_csum.h": [
+    "23a067329faae0b1f5bd552c8e2f71a47cf1ed4d577b9425ab822ba9d679ae0d",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_ct.h": [
+    "345ee84d942197519d65f74bbaf2e9c78fee8f714ba70728ee7c9b5f6c5ffb78",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_ctinfo.h": [
+    "68eb5eab17d03d4d3201fa6e2095287e7bf632f9664a654225f736892a73b6a5",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_defact.h": [
+    "4f860b65a62fd93a0b709cd2dd36a9a3f8a9bf429194f1f0e986efbfcd3585ff",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_gact.h": [
+    "1cf32204a74202d5627be09b9cf3409ab11d5482db01bcd94477ac2d92abf3d1",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_gate.h": [
+    "2aa75b223f06a2762f8b7c22a737591ec6d679274e7dbb402ed6eecdac6a0a6c",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_ife.h": [
+    "77010d3c487c4ed548dce89704254c6cbc117ee0725be13983206034cfe49141",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_mirred.h": [
+    "b82fb029bf90ce0d332a14395265f5d447bff68a3d0094a04f72c05980619c13",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_mpls.h": [
+    "994c5446dd58ea507175cfc40b339c515c91dd69dbb01c1bf6815310d00478a4",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_nat.h": [
+    "c91d211f0f834139c37acdc1f0fae21e140e4f8319e0246bc4eb053478a9d792",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_pedit.h": [
+    "6a16ffb3e0e2ff2dc50cae359a136c61deef21431d74c85882e0bccb7f9ad71f",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_sample.h": [
+    "1caf33a72c4c688dee365c5f7e01ecbf923b0cb71468dc22f1b4ede290438db0",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_skbedit.h": [
+    "01e4e83df01b150766a10fa4e759a2623ebf4e3955f7def38a1cbe8223211238",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_skbmod.h": [
+    "241a5d87c781294a449af5d319a7daa8166c54ef4ec03b5f68e3532f496f4797",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_tunnel_key.h": [
+    "146ed4ca73267aeea9ed03a0903a04336cdc99f31b1e6b9eb6a311c1ffd13fca",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_act/tc_vlan.h": [
+    "abf66a3db3a755084ef88e7cb716fad54c521e181b02ba51e0189644e143b743",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_ematch/tc_em_cmp.h": [
+    "23a4c8504191b593cbaab6099334cd40116049e758d40196d678a6a5df0010ca",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_ematch/tc_em_ipt.h": [
+    "075a4cc8bdd415e2328990457e2e93657e72377574b6cd2df41e93d195bdd3a5",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_ematch/tc_em_meta.h": [
+    "e6e8d8f1b65459dff7d38d2d2bff9ddbfb3883ae54f7876e252da0313929f6a6",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tc_ematch/tc_em_nbyte.h": [
+    "4c5a9e48851171fe286218605af7e0d2f8fc2482d7be34a7a2d0d18d362b111c",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tcp.h": [
+    "d1693b6d3ce01e4c42cf5a06aef7fe175a78e47488cd43bbe705ffd2237c3591",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tcp_metrics.h": [
+    "242dc2fb47f2a261279b4705fad6f5508c1c8022ac0b4846936721b6199eba66",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tipc.h": [
+    "983c3fb3f7ee8feece093f949a71c63c123f036e69b28e5ba800a66b5c6be005",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/tipc_netlink.h": [
+    "05df376de5f3318d187df8f40cadb29ae2b92ea03804d2fa05583c43605315f1",
+    "((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause)"
+  ],
+  "include/uapi/linux/tipc_sockets_diag.h": [
+    "02da077daa7cc034deb6a2ed6da1b1414dab86d669954607c3103c141c2670ec",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/tls.h": [
+    "2b85d8ffa460b80889638919edf9093a2392f3e4547ac405021b4ac4082769b9",
+    "((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB)"
+  ],
+  "include/uapi/linux/typelimits.h": [
+    "22e21f47b53e92e90fa3aec59b66355ff13a23ca63a8b5d38642586cdbd73dc1",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/types.h": [
+    "03cba5fa5bd26f706db74707d3175d7f931b16a4c2a13b958ab8df71ff50cd73",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/udp.h": [
+    "35bbdfee82cff6fd79b9b25f2279a2614b9b35459b6981c3f953966cd9bb74ec",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/unix_diag.h": [
+    "f345038d1040d7e68690d09d4764663512a02fd70823513ae65d0e091def67a4",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/veth.h": [
+    "ce185c9ad6bfae75895ced4fb442102f0a59008deff4d0bf18f2b10159df4a5f",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/virtio_config.h": [
+    "f105ac7d1ef044091ed5f2bd2d6b53c9b9f8717cc5a454c76e36ec1ded723cab",
+    "review-before-reuse"
+  ],
+  "include/uapi/linux/virtio_ids.h": [
+    "1e93d93cec19c79ee1ab77b377cafda051dd9f4ae9920523c5c39ad5ec16bb26",
+    "review-before-reuse"
+  ],
+  "include/uapi/linux/virtio_net.h": [
+    "9c33f122849a0dbc8a93ca606a7df8f2b75afc84e88d75ca00dce138d39ced50",
+    "review-before-reuse"
+  ],
+  "include/uapi/linux/virtio_types.h": [
+    "24edd2939231975bb7568a9943437a7311a1fceca1b7601849a2286b808c7942",
+    "review-before-reuse"
+  ],
+  "include/uapi/linux/vm_sockets_diag.h": [
+    "9876620c2450fb1609fab5d59061c75682cd9cc489da0d4812f5690ad062893d",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/wwan.h": [
+    "c0d6eea87c88cb24bb15f66ec6918727a7f90d4241ab7bfcf62575a03405df1c",
+    "GPL-2.0-only WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/xdp_diag.h": [
+    "462b0e0a767063a76233a508fad271bcfd6800d2c06834e7122c364f9a891f41",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/uapi/linux/xfrm.h": [
+    "160007c56e9213df391bb175510057a891f0d8e62bfcf32b3ce324c9d1aa03ad",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "include/utils.h": [
+    "16b597b9688d9d9438800262e65f8f489e318fd5e847f4d9cdc1ff2218039fd4",
+    "GPL-2.0"
+  ],
+  "include/version.h": [
+    "ca417096960135532e880cc69600eeb20561c5b0d005b48124179bd1bfe2f296",
+    "review-before-reuse"
+  ],
+  "include/xt-internal.h": [
+    "283e422c6883753d2da448ea0dc1ccb81fa6c3877620eccd59443ecc26ce8131",
+    "GPL-2.0"
+  ],
+  "include/xtables.h": [
+    "17bf9aff94fe9ce8e761967e56f1ca3047e1ef2f2de1afd836f6a22d9f7bb6fc",
+    "GPL-2.0"
+  ],
+  "ip/.gitignore": [
+    "3d397535dc9fd5543de3ec63a0ab20d5c8cc6da0d430f756b261733aac084b7c",
+    "review-before-reuse"
+  ],
+  "ip/Makefile": [
+    "2ad39294c31677fd1deb6016273e90a215d56d1db9e6103652b5da6657b07832",
+    "GPL-2.0"
+  ],
+  "ip/ila_common.h": [
+    "2408cd51ce600d060e46332ae54f044af2c5fb141d479ebafc5554035ab0118e",
+    "GPL-2.0"
+  ],
+  "ip/ip.c": [
+    "48747b97d4797ebf5b0ccb7237aac8d3feee5487f2807e6c2c7d5a445244d42b",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ip6tunnel.c": [
+    "8740b1eaade6e14a803803b0b695db95792b83e623434b7b2c550c02db53711f",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ip_common.h": [
+    "6be284774be50f80d6b36ded21686ad1d9a6d5947d7028b93f62df9b1df6bd3d",
+    "GPL-2.0"
+  ],
+  "ip/ipaddress.c": [
+    "b58d07e22d318abf78ee5925d187a580fcad40eeb89b803f249f38d5e6cc053d",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipaddrlabel.c": [
+    "40298a9eed87b9aa2a606ec331c47df572415f5cac04ce1386afd9e6749a7f7d",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipfou.c": [
+    "797d5bb4b6059cb0153c56b0681a4f01d990becfa4974b56a80d3a3f15986dbf",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipila.c": [
+    "411078a267d83b50406694ea5ce05b8370670e22f4ac27aa6fd3e6f584e280e2",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipioam6.c": [
+    "0e9b24cfacd17ea341067e4a2d98045d165d03ffd02cb5e0fa6fa3713ba4a9ff",
+    "GPL-2.0"
+  ],
+  "ip/ipl2tp.c": [
+    "3e729e7e4bbeaf018e9ecc707bb11393ddc3f290a9fb53064154383ee6e290f2",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink.c": [
+    "9968886e73a35d973455c5b36da97ea3f30e20000ff97adc3d8870f14d9dfb5c",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_amt.c": [
+    "bd7279f0db9fe91061d6ba80c302d0a54c22ef3c304b46ffa507687a924ab5cd",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_bareudp.c": [
+    "4057c65276d1847a49b9065eb08b9d146b8b646c686afd3bb8e52449f8613d68",
+    "GPL-2.0"
+  ],
+  "ip/iplink_batadv.c": [
+    "cbf4feb0d519908e9a6a2502c990b9f5b9655bcfb7ee84b7a716c2897c31017a",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_bond.c": [
+    "11b204e1a90b9d2487f77ec45435a2567f5f2e7b081fa92721f2a01647a1b169",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_bond_slave.c": [
+    "44e2484a29b1fa8a8a0e645aa563da4024050a192dc721f89a760212b7c7055d",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_bridge.c": [
+    "4a70a07463030f92701f3e36785b003366cab8bf7941cbe8cf9cfefd5a90490c",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_bridge_slave.c": [
+    "49aecab27b0dfdd38cf93765c906aec89524df044178dc449744c6a326c12055",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_can.c": [
+    "2ddacc0e4e7b7285389a6318af70d25358fc3edfd2fb2c9f4efa776b9fc65b06",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_dsa.c": [
+    "0812f089bc92b406b64efe83a699627e8d00bf660b7870d4c152e64dcef72aa1",
+    "GPL-2.0"
+  ],
+  "ip/iplink_dummy.c": [
+    "083777d34901f77ce1cf5fdd7541abfc4013dca1a6fb7b1994d60d5ce9dc0f1b",
+    "GPL-2.0"
+  ],
+  "ip/iplink_geneve.c": [
+    "dca07bae835d9485a0f4a9f6efec4aa4c88e74cde30055cbd2ec708e73b83db1",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_gtp.c": [
+    "2b55eeb1c7257c353cd9bff2ee3fa9eea40b8824d7f696a20069e401162ed561",
+    "GPL-2.0"
+  ],
+  "ip/iplink_hsr.c": [
+    "d37662b06e218b32adc6f9dcd40697c8444170c86063958dd3ef74980f0ceb13",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_ifb.c": [
+    "3e8906debc3774260766b1c9c9cbe898faf621506e3df60f42d5e952e031c3b9",
+    "GPL-2.0"
+  ],
+  "ip/iplink_ipoib.c": [
+    "62dc1cc62d313d0a104c018c655ab23448de15338762847a025ef1bf0da6d4c1",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_ipvlan.c": [
+    "0b04cdfbb84653980a6246cb85a1ea618746da78821b82628e5d14eadafef205",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_macvlan.c": [
+    "0303d525b645e9e7c991328e802c32481d7a865e6ddbf1323e6bf463aa3a893b",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_netdevsim.c": [
+    "dc13af3b302cd782bfa6f2b525e026ba5ce99d96199b0595feab6f57d0c46db4",
+    "GPL-2.0"
+  ],
+  "ip/iplink_netkit.c": [
+    "f4cdec7aa3893c25efc0bd8cec2203ccdc132c601afb5e5412c4c73f67544598",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_nlmon.c": [
+    "01ac949e15322276f62ff1c914e275e6fa77c80a180c49c2a24bb0dfda2cd2f8",
+    "GPL-2.0"
+  ],
+  "ip/iplink_ovpn.c": [
+    "76610e010c50c0d01b2058c4bb21ee06260947cd86e8b19174253f7e0c0acc1a",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_rmnet.c": [
+    "cf475943cd150cc9f4fac7e7dbf318ba8b1b0ee666d546bbc8f88bf9be1197bf",
+    "GPL-2.0"
+  ],
+  "ip/iplink_team.c": [
+    "6e634127ac8b1c6f1e40831ea512479c98afa14bf0d1a43e8e81a20d5a685ffd",
+    "GPL-2.0"
+  ],
+  "ip/iplink_vcan.c": [
+    "2cadbe4661e350745f34c12cffc608cfeda9900f753f3e417562a65b9833b844",
+    "GPL-2.0"
+  ],
+  "ip/iplink_virt_wifi.c": [
+    "7ec0074d8e1064058f54114445e6f2a8e9de92ca2ee1673da90faea12d106375",
+    "GPL-2.0"
+  ],
+  "ip/iplink_vlan.c": [
+    "f4823891fb4683d2df22fb12904ab5e665584b5d36dc9fde5dc38f30aa1607fb",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_vrf.c": [
+    "bcb80fadef0a762e95eaea7707f85f89ed4221113ed0e0405b6899c126de36d8",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_vxcan.c": [
+    "451c0a2e7ba63bd67ff559244993b264c020eb1a5018a0100dd6d147af5e4d67",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_vxlan.c": [
+    "86a9991ad52dcf8c300783c462f7948fc48c20a0d9faf106a7082ed1345c205e",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_wwan.c": [
+    "15e1b7a9243e5fe0e80b5a1d42a16d148ebfce5df5d4a4c71ef770fd62100bbb",
+    "GPL-2.0"
+  ],
+  "ip/iplink_xdp.c": [
+    "b7e01dff42840686af8a01d9dd779e49165f7403b42d7d47990da1d5aba79fdf",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iplink_xstats.c": [
+    "cb89ca0fed13214bff40f35fee1240cb56651d7ed9c2042d3766782e44a02281",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipmacsec.c": [
+    "f649812798aaad33d019901c57e411749f39b98b6348f7cc3f6d2b79eee539f0",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipmaddr.c": [
+    "a63dff7a02d6e7abb641d073b1a25c3d14605aad70e707384617a0692e241430",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipmonitor.c": [
+    "6851dc62e3b1833e2d64bafa26e3d49472098b6b0782e3c9d4182e17ebb16c24",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipmptcp.c": [
+    "6065dd1e39eaac6b54e92b70b3f123c5c38611d8d4c594a5527209e8553bce29",
+    "GPL-2.0"
+  ],
+  "ip/ipmroute.c": [
+    "cd9a13a940d73d8ec8ecf6d68d7abebfbdc0f13f35f5d25850367ac0a65727b9",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipneigh.c": [
+    "4adb10ea6f0c94cdf03bb99cfbce270fc1fe387004a0b4d81869b22db4fbc123",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipnetconf.c": [
+    "cf2dc65f97b628425817db9540fc63f68e1e08b11ae02bf624a823509a4142cb",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipnetns.c": [
+    "541ed01c82ebf081b168a6dc5508ef1b9585949e359eacecf8037b6dc74801aa",
+    "GPL-2.0"
+  ],
+  "ip/ipnexthop.c": [
+    "abbf845aec065bbaeddeaf33c15d35df78f8c2bc9c1e9cfd426f0e033a6e0afd",
+    "GPL-2.0"
+  ],
+  "ip/ipntable.c": [
+    "b35f574bd279c943cf851ed6f0094d751ffe9d8bc72f30a3748407cee90ae5e6",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipprefix.c": [
+    "b96e0f7ccce863694c4e1d596d960899f54e3325d151406a9c79ce5f8c6a2fb9",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iproute.c": [
+    "70a631527e74a9242126efdf8d2c7c7b104321a4c0b9159b4277253ecb1ccb0a",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iproute_lwtunnel.c": [
+    "85d565a8cb0d6e70599bc786320d155bbca7853d74bb4af13656bc1b21a557a4",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iprule.c": [
+    "101a58b49571c1af7a6a36dcf9f60ac2ac82128c8c78926a3e427324e5d43653",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipseg6.c": [
+    "9a45c81f1ddf66b3c035a0a81d12bfcfd2423f98b98b3fde69dbddee49fb4dc6",
+    "GPL-2.0"
+  ],
+  "ip/ipstats.c": [
+    "c7de5d5591352ecb62391a7502b157e86352e8381d5ae75fb877167b334ef1c4",
+    "GPL-2.0+"
+  ],
+  "ip/iptoken.c": [
+    "6a39ee968d8c991c21241911b225becb4031b6a3644c0b84299a30d655c6ddda",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iptunnel.c": [
+    "e73e6331d7aba4f2a448f09ddcedf370b2309f16890cb336bd98b76f92f48511",
+    "GPL-2.0-or-later"
+  ],
+  "ip/iptuntap.c": [
+    "14770333ae93d8a6050e24a28a8d95acdfa4eae7d50e70749506e4bfb3f1ebf1",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipvrf.c": [
+    "78f5d5ac0024e2fb46a96059cf48c0e4c787e0faec61ac61aec2c702a62e61f8",
+    "GPL-2.0-or-later"
+  ],
+  "ip/ipxfrm.c": [
+    "b9d760e7334ddfb155cf653a8f858abca18714f23808a40a6cc4b64bf290ac02",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_gre.c": [
+    "7398b815c9ca56657d4019d7ce4eca5c2711050b8f3da2fba04015b9d54fc58f",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_gre6.c": [
+    "49c44cd64f4a8771136d31f2b21853b88a2b06974188842373759334618b6b9a",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_ip6tnl.c": [
+    "e92b7b1c8faa43ba3fda4184d4a64424e493a164f425ba0b5226fa855a332298",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_iptnl.c": [
+    "6f7114a6b8ff155c90ab0bd7bf2c2ea3ceea6c8e514613cc55447bfe356e1526",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_veth.c": [
+    "ca0ce859b7427b0d5bc273da0653be86113c9f5a123498f6f825e4801869c0f5",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_vti.c": [
+    "f54868c02c1031da5523f53d4600dab9c3d3de8f63276336d680cc8fe1b517ee",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_vti6.c": [
+    "b41fc0292c6b7eca30d915cb806625c59729a53f03d40f6218321bad593e0328",
+    "GPL-2.0-or-later"
+  ],
+  "ip/link_xfrm.c": [
+    "90ae84bdbbbcf9b28efab8d2f7f54d65a7355c4042a1a1bc3e9867bd6eabe6a5",
+    "GPL-2.0"
+  ],
+  "ip/nh_common.h": [
+    "76d9baa64a971f1714912891a9180454d556f94a231a2147f4cf8ae71f2e5b88",
+    "GPL-2.0"
+  ],
+  "ip/routel": [
+    "e348c708ec6d0b3252b5ac42b21a27c7dafad2ca32e1bba2f19aee3b7bf45bbe",
+    "GPL-2.0"
+  ],
+  "ip/rtm_map.c": [
+    "9c0bdc2de9823159c66db161111f7e7828c31b3dd63dcd50f810c06ff90e2854",
+    "GPL-2.0-or-later"
+  ],
+  "ip/rtmon.c": [
+    "5a2095295a79ce473e9dbba91edfa5e4c70b45d07aa1a9e0d251dc70926dc5d3",
+    "GPL-2.0-or-later"
+  ],
+  "ip/static-syms.c": [
+    "023e644d83fa9d096eaddc729a32e2debfa4e7803d8127950ff3596d658166b5",
+    "GPL-2.0"
+  ],
+  "ip/tcp_metrics.c": [
+    "63af4615c77d8b0a912d651c30ba6576b0567ad7528f2188ab46af45b6a91c71",
+    "GPL-2.0"
+  ],
+  "ip/tunnel.c": [
+    "dbe005346b6666ba836b9941283838b74e252ee1b339070c2e93d51bcbbe9fc9",
+    "GPL-2.0-or-later"
+  ],
+  "ip/tunnel.h": [
+    "ad1193de94fece5c3d2d8f92b67ec0a3dcee1bb20361328c32265b7d515862e8",
+    "GPL-2.0-or-later"
+  ],
+  "ip/xfrm.h": [
+    "71a4315eb46128f4b2fbeae142d3d198add71baf29f53166a00e55004a9cc281",
+    "GPL-2.0-or-later"
+  ],
+  "ip/xfrm_monitor.c": [
+    "a30ad1e3d90ebc6294501ea6bc8d81917cbbb7799a1515643ef425c915d5f515",
+    "GPL-2.0-or-later"
+  ],
+  "ip/xfrm_policy.c": [
+    "a225968767937e47cdbc3ad7a03c7e58fc4658881433655eed974a08a97d4d6c",
+    "GPL-2.0-or-later"
+  ],
+  "ip/xfrm_state.c": [
+    "71422e80ec2d592badf70eb2523414c8f25e0276ca95c5ec46bf008a278c9418",
+    "GPL-2.0-or-later"
+  ],
+  "lib/Makefile": [
+    "8dffc053129bdc955121187dc9e207b4efbee5b26dd21ad5b61cb0add204d65f",
+    "GPL-2.0"
+  ],
+  "lib/bpf_glue.c": [
+    "d3d31b753e2597441ef649b224fe06bad2f2f4d279e4b8fcd1e405b922215548",
+    "GPL-2.0"
+  ],
+  "lib/bpf_legacy.c": [
+    "8d3d83219ee89fa821429b715eaf947d47e319c9648ab493d0e8bea0e74ad909",
+    "GPL-2.0-or-later"
+  ],
+  "lib/bpf_libbpf.c": [
+    "1205f1579ffcec87b6f6ef439aaf759587b4a5b2370e48bce038bda4061640ee",
+    "GPL-2.0"
+  ],
+  "lib/bridge.c": [
+    "9fd869c5aa3ce5906c9ecea657c3a5f67c9a7e70d53dc693c94f9d2e5abd0824",
+    "GPL-2.0"
+  ],
+  "lib/cg_map.c": [
+    "39cd2fdb0bdfd865e24eebb8cf594a5c854b015df7d180afc9c627a2fe301280",
+    "GPL-2.0-or-later"
+  ],
+  "lib/color.c": [
+    "e898b99edd5a1915fd213d162ffc4d5c05e6cddd87c2b1b94e9e392e0db07889",
+    "GPL-2.0"
+  ],
+  "lib/coverity_model.c": [
+    "5ba72ca2c84594d67861f7116a5fc5429069db1e5840a118d383677ae973ff01",
+    "review-before-reuse"
+  ],
+  "lib/escape.c": [
+    "3783e52502bac00fddc1317ce444e1bc9cdb385224bc9ac2cb9e1405d2c970e2",
+    "GPL-2.0+"
+  ],
+  "lib/exec.c": [
+    "d66af56704860be8151c2ae17d5e1fab14f6ba2d0e8c98d31723da36c82c5df5",
+    "GPL-2.0"
+  ],
+  "lib/fs.c": [
+    "2f8f7f5aec9d8d593366fec898f85b901690d82d71fe1dd1652683bc4513fe19",
+    "GPL-2.0-or-later"
+  ],
+  "lib/inet_proto.c": [
+    "8f193b0d0108c3b8621eea8ff9c5b1800f706cabee9238bbd0833c9099bf29d2",
+    "GPL-2.0-or-later"
+  ],
+  "lib/json_print.c": [
+    "ebb236c8417d2ffa78651d1e3c5b8881eb45b5501c40ac33033dbd7f667520f8",
+    "GPL-2.0-or-later"
+  ],
+  "lib/json_print_math.c": [
+    "333a21920ec5a6b618fdefa164eee43b13970e4fb80a86e1234d1d15eaf6c45b",
+    "GPL-2.0+"
+  ],
+  "lib/json_writer.c": [
+    "77bc875e4effd89f4c9a5772bcc9b97d426be3b9de7407d9804a9ad0ffa4b1ee",
+    "(GPL-2.0 OR BSD-2-Clause)"
+  ],
+  "lib/libgenl.c": [
+    "c81ebb484da312de3df9d1f56e8bace051eb786a8d1ba684406ae502bbdea3b1",
+    "GPL-2.0"
+  ],
+  "lib/libnetlink.c": [
+    "b7bcc45da00500068db4bba3391d6ec54b0c5282f71f78cb308cc050b8f5da27",
+    "GPL-2.0-or-later"
+  ],
+  "lib/ll_addr.c": [
+    "348467c3193106a5e8f81ab23eeeb133be824fee8a9de00f3cf675ce58027ddc",
+    "GPL-2.0-or-later"
+  ],
+  "lib/ll_map.c": [
+    "bfdadddb1a6fb254576ed6d1d54f5c1e939df67632f5e4c1bb139d22e56bc5db",
+    "GPL-2.0-or-later"
+  ],
+  "lib/ll_proto.c": [
+    "c4dbf551e013c288284811bca7e91eac2361ae2c6dc8f7c549db1256ef557674",
+    "GPL-2.0-or-later"
+  ],
+  "lib/ll_types.c": [
+    "f0db4bb353aec3e8693f9e7d2fbde5eac7122adc9247f08d48c83102f8177fb2",
+    "GPL-2.0-or-later"
+  ],
+  "lib/mnl_utils.c": [
+    "4c9438b449e7976d4dcee843c9e54efda4d07669e57eed6dcc7fc9483ea63c66",
+    "GPL-2.0+"
+  ],
+  "lib/mnlg.c": [
+    "4c243d85055fa332f56baea1d77e63e2863d700784f6b1544bcff9f489b15355",
+    "GPL-2.0-or-later"
+  ],
+  "lib/mpls_ntop.c": [
+    "d8e69aa216b8c3d0bdb5cbb6f43ce78511229c0d9c6659a5f2e04d38530ebad0",
+    "GPL-2.0"
+  ],
+  "lib/mpls_pton.c": [
+    "9abbeb8983628f26d6e753d25fc6e24c3663cb55c1c8be3b3feade4948fa8714",
+    "GPL-2.0"
+  ],
+  "lib/names.c": [
+    "bc2a4555a66e2657d0c3345689ed152fff8701dde0dc7743f63021436537f290",
+    "GPL-2.0-or-later"
+  ],
+  "lib/namespace.c": [
+    "1197a0a26249a0308ff05aa85e93da01720a74e8c46f083c02d9ce6524de4d17",
+    "GPL-2.0-or-later"
+  ],
+  "lib/ppp_proto.c": [
+    "7dc846a53d09b0a37d7651b4770d15469ea5e7ef224a4cf871833b91d5a7622e",
+    "GPL-2.0"
+  ],
+  "lib/rt_names.c": [
+    "c7a7fbcfc2995b82fe50b8afd839311e45126e1d3dc135b732988c158f7ec77e",
+    "GPL-2.0-or-later"
+  ],
+  "lib/selinux.c": [
+    "499faffbae3886c2a8730ef35a38592be596d063b71ce82096e8a52036ed60b5",
+    "review-before-reuse"
+  ],
+  "lib/sha1.c": [
+    "6709d95799c794a00f9e7483815179db0cb69c5a5629de314509f737eaad309f",
+    "GPL-2.0-or-later"
+  ],
+  "lib/utils.c": [
+    "d5ab95c34ce7d5447e3951ca2e83faf6af604c0e6aad23b36659473f3c388bf7",
+    "GPL-2.0-or-later"
+  ],
+  "lib/utils_math.c": [
+    "93b6a8cbca3d4128387f871e7307e51a73f7188423189f02970360eaa3591038",
+    "GPL-2.0+"
+  ],
+  "man/Makefile": [
+    "d99ce7d3a8ba05d0849e67de138b7916b6db71b9205e1a5cb2a6b86be3a7abf8",
+    "GPL-2.0"
+  ],
+  "man/man7/Makefile": [
+    "d8f438f88679506160a713de88d1c6f3a80a535ec341b34369044e9d375435f1",
+    "GPL-2.0"
+  ],
+  "man/man7/tc-hfsc.7": [
+    "974d7b5d79d1fb974e2eeed51891315cef939086433db2f660c832a6abe9f797",
+    "review-before-reuse"
+  ],
+  "man/man8/.gitignore": [
+    "62732f9cfeb0c8e0ae3806fcc9b0eb098c57e58114da9e21019bddefe37812d7",
+    "review-before-reuse"
+  ],
+  "man/man8/Makefile": [
+    "4228656a265976142d4d35d2e6d20a2a9120cfe81e3ee07f29719bea44fc9d47",
+    "GPL-2.0"
+  ],
+  "man/man8/arpd.8": [
+    "b8bec334419c8511cc57eb42515d2af46694c74dacaa7239c1a855127aa0da4d",
+    "review-before-reuse"
+  ],
+  "man/man8/bridge.8": [
+    "f27cec218b7e78ed9e98df8d7d62ab4160f4d6271f0be5e3c193d67f94eebe17",
+    "review-before-reuse"
+  ],
+  "man/man8/ctstat.8": [
+    "f3ae11a7764ff81650431922f78eef67b6ef8af1cdc1ea1f2cb403184d83a94a",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-app.8": [
+    "6c068ed45f42e83222a8a20ae61b4d747ab0bf0d24a8afd434426a658094539b",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-apptrust.8": [
+    "78fa7c4db52ed96e5263bb714096019cbb5b75acdcc50181a5991bf36d04c5fa",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-buffer.8": [
+    "45d8864108988174307b9fb8cfe7ca986fabce595bc1c00d23966f2f4c816437",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-dcbx.8": [
+    "d6115ea21a25c8c2cf0b004a5adb2b3fd81ba71b9c6973dbdf5dacb9689c5e92",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-ets.8": [
+    "ec65c892407c62eda658097e011e720a794caf30aeca0054267a505457311102",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-maxrate.8": [
+    "1030c6a9b812b7d8eb698320bec1ed7990b8a8e1cc96170112ee4628a847d0b3",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-pfc.8": [
+    "e1bcbb7c7d7d0d8419201c24a316b08a2456c8c34e61edad0d80b211b7ef65f6",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb-rewr.8": [
+    "df15991e3ac0c2dd58c16bcf07c1f9ea0b9b87172836e7f030a05301016cf763",
+    "review-before-reuse"
+  ],
+  "man/man8/dcb.8": [
+    "4abfb80fe9046ad617122e2a4cf5ed119e68909160e8698a88e5c72922b0e2e6",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-dev.8": [
+    "6b654a32910b487471cd4ac996fd0ddf5b9b9693f87b81d0f6b17542ae6422d8",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-dpipe.8": [
+    "42fb9a386b0a5c4a3e9df7c0ac78a1088046ccb5fbc43348fe8cb71374fa9575",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-health.8": [
+    "0adb6b1f2c99634e67fdec085b8eae47b9188960094c600242f1cba0e3bb942e",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-lc.8": [
+    "18c438674db8cf5960015be32c0ceaa534f4e07fab9b8b834944005bb56ad267",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-monitor.8": [
+    "681fc8d4906a1c6f323b62d451d544891a87876363b7b813f9f131be7a159a94",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-port.8": [
+    "209eba0f05abdcbca3b70eca985f1775430bf1aa5d28fe0ff96592d449c136a7",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-rate.8": [
+    "936b5d2fccb8a5b0cae39da56b10773d7619a01e928f1ea4bc25e2f3d2e40370",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-region.8": [
+    "2749ee70be4f8338639834eca99b7261d6cf5421cd1c1a517c150037190a84f5",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-resource.8": [
+    "9fc9f807e1472c240385b9f20b7ca8a6ebd791dee9c0dd81a5f09e38aac21645",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-sb.8": [
+    "bd4a1e21510c2c4656d9b1493b47c75b0df808ab9dcaac7fac26468fa5476125",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink-trap.8": [
+    "af6082764ce9a7e3c98014dba2fcfd36f55c06c3b23a67908b6af16e1585649f",
+    "review-before-reuse"
+  ],
+  "man/man8/devlink.8": [
+    "3c06730463170476b71fc7fc1d3d571df820c7e2d9584ecf0b7806a6fecd12d7",
+    "review-before-reuse"
+  ],
+  "man/man8/dpll.8": [
+    "169c5448eeddd3967553fe7a40348b3fdbe1c13dad3344ebeb08ac2a1271ce40",
+    "review-before-reuse"
+  ],
+  "man/man8/genl.8": [
+    "35da14bb7cbece9c62517fdddfc2207d3c403752ad234f3831b694b3e3d76e1d",
+    "review-before-reuse"
+  ],
+  "man/man8/ifstat.8": [
+    "2b4af5f90c26d8817802ccdbef1e222b458f8881f38a9f4413cabc907ef5536d",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-address.8.in": [
+    "7218a2a8985f2f3f844f5967b331ba835f5819534daefae05a0c3420dbf1c84c",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-addrlabel.8": [
+    "d3afea162189cad8585bab617a427f9f9afaac38c7df3e419213e5fec0eba526",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-fou.8": [
+    "8732f45c478c785954117badc1b8c6f9842239ec18dbab0bcf3b2ef7a81ae523",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-gue.8": [
+    "d2b6a2b2f6d8a7084a36daf93dfaf9fdb361a39aa24e3267e297d653028d5091",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-ioam.8": [
+    "1f3001d706411230b4f93bbe298ee5182171d4e3f4e234d979c9ebad5171588d",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-l2tp.8": [
+    "acf565719d0acc37f81280ac9bf5539044bdeb87f48dca3dd058696fe10d2fbe",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-link.8.in": [
+    "1a9ad27851694c1a518d019b3d643da99d2af581123d698ef098edfc00d68cf4",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-macsec.8": [
+    "e60a798171ceb3846b35bb6f53100dee3b04a0f907e154d9c73502d779518f24",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-maddress.8": [
+    "dded00ccf2a8c7061f1d4d84e7d6c2e3d60e21f7a90d09983e5cca73728d0ea0",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-monitor.8": [
+    "87d58fb2cfbc713554fb85fd719bc2a67e3b34dd515acfd5ee80940b8aa67a8c",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-mptcp.8": [
+    "17b8d9f05110af3282ac7e977a113ba813fc9c297238d1e36e749de037b63e28",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-mroute.8": [
+    "28fe6e04f9fd919f529309cf9118b625c8ed92328de4bbbb69de4877a7a1967f",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-neighbour.8": [
+    "721f224858e99af112312fa15c505c2a441cfb0e43564f676a73d7070ed6d8ba",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-netconf.8": [
+    "2e42164c1e5fbd84a49af444f627af036bfbcb7d07c31ce4040c411986703730",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-netns.8.in": [
+    "48146fb7364a6efcc6ea86de0df1ee400ce89b0c6050d10df748cb321402df0b",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-nexthop.8": [
+    "4587be263c3d74b6304fddc18380b2883dde0a7c7970663fb3ac185f1a1deff4",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-ntable.8": [
+    "18c4291ea41ab9577b2d2fec01cda9c25c29369f39246706f6e80a7edc34dbc3",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-route.8.in": [
+    "27942648ebdd94d3a99b8993e9488eb1d798285d086cc48ba4816d0f0a3457e7",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-rule.8.in": [
+    "02a0b29631716e7f5ed1eb8af576eb3191b11151da882ba537733a4ae8efb469",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-sr.8": [
+    "9d0a4b81329585452389c89c2df79cef1e25334fe99d6f578639756c93c344db",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-stats.8": [
+    "e0e667affff49c5d19a762641e731f793050c949274f646a2f460ee4ce14a7ea",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-tcp_metrics.8": [
+    "8649e19cdfe2b2862819c969a95d3f6f3793103499bebbceaf98c3ad06e80f17",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-token.8": [
+    "e91ad9c068c63940d6b9b030a5b5685b89f75a8ab409b7c7dd32058d19cad745",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-tunnel.8": [
+    "33a5d146bd6ef509ac3b7d5371fd8f6ace125c0e0db773459fb2e7a288978f3d",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-vrf.8": [
+    "7d5dc7a98a6f156f20b061f1fb3c137199db2c5d7e92f38eaf81c2a004bf1a72",
+    "review-before-reuse"
+  ],
+  "man/man8/ip-xfrm.8": [
+    "ef4e849ff4bd152f38800cdf22fd7d45fc03ef23e5767629e022c57711705304",
+    "review-before-reuse"
+  ],
+  "man/man8/ip.8": [
+    "60739e1a91d6383dea073037c1d90b72c7ef9666bc96e44fa873414f91367d36",
+    "review-before-reuse"
+  ],
+  "man/man8/lnstat.8": [
+    "5eddf515c765013527a8159abb71992cc72c727b743065c932e986bad94dc5d4",
+    "review-before-reuse"
+  ],
+  "man/man8/netshaper.8": [
+    "4fdc4b2b65b450c58d1540e7da0583608d92ab15d69bcf84d2b4d5130a6520c2",
+    "review-before-reuse"
+  ],
+  "man/man8/nstat.8": [
+    "81e8b991b716cd1e6dd37c252edeecd8fb5430b769ae9f39fd9be96186532b35",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma-dev.8": [
+    "ebfead0d09f46cca749b6786fbccbbfacdb2ffcea5252093bbe155657e9bd22a",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma-link.8": [
+    "0f0022611bbffc66cc12c1c328d25692b82beb35bbcd243dac88c90f2fb41226",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma-monitor.8": [
+    "6f2335bcff6c88aa548acebfa8831e1e3a71835f30049c65a97ae7af2ac46c84",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma-resource.8": [
+    "bb0096796338fdcccf12006debdcedc1b8ce93e1b77839c129e38e64b0eab5a4",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma-statistic.8": [
+    "e9b379b025aec1197a44dc3d180515a95df7f55477b173fde5c96583a8d687c6",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma-system.8": [
+    "ca37215b71c7bfe8a3ec892dc82d195cf4b8e6900872e0f62e9e2d809518445d",
+    "review-before-reuse"
+  ],
+  "man/man8/rdma.8": [
+    "d8f5a65373c773312326d4adc487f0ee78aef1fd774dafb75175a1d7a7a6be65",
+    "review-before-reuse"
+  ],
+  "man/man8/routel.8": [
+    "0f4b8928fb1a41a1f3be2cce54c30c8554b6ab83bac7c6426291cce53331dcbf",
+    "review-before-reuse"
+  ],
+  "man/man8/rtacct.8": [
+    "eb7f2f1bf9e29448925c3dae74c47bf28854a387931520ceed90db08a15f099f",
+    "review-before-reuse"
+  ],
+  "man/man8/rtmon.8": [
+    "0cff5814720fba75aa40b3ea4f1dc2d5423091776f933077f721ed9c5bb73bee",
+    "review-before-reuse"
+  ],
+  "man/man8/rtstat.8": [
+    "f3ae11a7764ff81650431922f78eef67b6ef8af1cdc1ea1f2cb403184d83a94a",
+    "review-before-reuse"
+  ],
+  "man/man8/ss.8": [
+    "e921d00ff66bda5291b8e1bddd7e31b429135dd8fab71d63b58764d2f32385bc",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-actions.8": [
+    "eeda3e51c78cfac82590ab0a26246bb235e00cf2d150c355016e2cb54f2d03d4",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-basic.8": [
+    "87900673b540ad4dbe1f2673d6128a6d6513d9d0979c1beb9ea94b66e2c6d266",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-bfifo.8": [
+    "d205dfd01fb213670ee7fdb7fe841e9af670f042ce526dcef863dffd9c26a2e1",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-bpf.8": [
+    "d6eb7fe35620580f5a5433b739636363f0443b07ee17a7789b0e70f9017c8c66",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-cake.8": [
+    "7fffcd07eb7b0ff9ec5bd8e11e291bdcc0d9631df7a49a178aadc55ff7ef9aaa",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-cbs.8": [
+    "a7031483ec602df1bbf8f2c3b6af57c6fedd339284d999c090f96e518d408998",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-cgroup.8": [
+    "8e182af4a8dad73f77bee7c3331bee4c3696a8f6def04e24eed86358040883de",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-choke.8": [
+    "af7834eed8d9b0b759f3cc87a61af2d18de191af380e50001f9ba4bcf4b78376",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-codel.8": [
+    "b084a4aeffa38b11ffeb0e76ca49262dd8d7ccc32450af91fa025fbad7a6247b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-connmark.8": [
+    "93e830356c3e7e68ff60932a34873c88f7aece78284f68a64573d2287a4906d8",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-csum.8": [
+    "b6fd75bc7606eaa88808402f54014f6743e40c9df32dbefe86afef090fd7eaf6",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-ct.8": [
+    "1bf27e7b4dbf3ac0d084be8c806d07354ef4195c2304e5dd99e20123591394a0",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-ctinfo.8": [
+    "53f74607fc1f4c6fffa3a130169bb16fc055642ec74145e2d393af232299e7b0",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-drr.8": [
+    "75be677ee05f1704987b10bbe06bd0945b549c52596aad2fc994f83d6a3e2aec",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-dualpi2.8": [
+    "90e71d3f3bb4d8039b647fe6c3cef24a234d8112d73c3d7ef5d2f31935e37daa",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-ematch.8": [
+    "5c772e1fa4c11aa915f33110f019d1630fbec9d2190ec7c71b700a51f946a583",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-etf.8": [
+    "f435f4533d4511dd29ce15f6c9d115e1c75b44bccac06593012373598b7b8c5b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-ets.8": [
+    "e3c4a9db836241744e382b33c24d439723a02396612381f84c41bf3501537a0b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-flow.8": [
+    "f27d55cf2126a97a908498c0e6e2d19680ffd7d1fc941532fe7a5a453510d74f",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-flower.8": [
+    "22336430fef9ea65dc3aafb93605c4094df0cdc599e2eec6c8cea5e9be2a706a",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-fq.8": [
+    "33f986bf55a4fdb4f7c845c1440f46cb1dad08f8bc26cdb93b3b2b5e070e0988",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-fq_codel.8": [
+    "297205847e84351c792380a8b1ac33878371a6d609f01859416bc849ebca125f",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-fq_pie.8": [
+    "e16feaebf446c4b3cee4a887a270a67d3af0f785250d8d91aed0fa87d73db720",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-fw.8": [
+    "06b469044ae41726127ce8e4fa7334a17dc64e059aa591ed6d4ab08c4ae97255",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-gact.8": [
+    "1c4c3afeaa7859f600c82bcf719c0b21439ad8de48d499cfc84d09d8aed13f1b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-gate.8": [
+    "e36fa5983a69fb3e80f47fe6d5a40df21825dda50a44715b7cb955ca58a05981",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-hfsc.8": [
+    "0e9646e829219d64e196d5c6649a90a44969d1569f426dcc5cd8ce3d0929296f",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-htb.8": [
+    "0f5a007682351975d8416f96d391d126b82b49cf583eaeaa6014451c85617246",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-ife.8": [
+    "48dc7e893b17c5801216114f8eb1de8f3ee53c9546efaff9fdf84a7d109c0904",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-matchall.8": [
+    "5f53f791ac593691aa3274e01a576e7d733f49361448592deda348a704f310a9",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-mirred.8": [
+    "badf16b15bdcaa9886e84f7472f4d054a922b693f1bc2b2c7496f2044ffe590d",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-mpls.8": [
+    "9e260ffb5ce10e5cc5ea41e960722c9a8c196d00b98470f9399b8d38dd7562c8",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-mqprio.8": [
+    "2691ed900b96319fdc1fdddd1a88dd9806d56f4aac58931cffcb9147cdec6c5a",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-nat.8": [
+    "6c986cce19899277b7d01585ec5bb8b86a90dc9330ad2bb89949f60f51c6fa3f",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-netem.8": [
+    "59ad7f59fcd3413bc6d4eb4154ca4e5c2f2087056539016fd7f024832f666898",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-pedit.8": [
+    "af8f84283d70c6c24905bed3774d108d7e7a22de4d0c4b937990651b3cbf6349",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-pfifo.8": [
+    "4645faef190c42d19af42ac3b7a82d5b1b97c79bc9bd156b5a30e90583634dab",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-pfifo_fast.8": [
+    "fa369cf6b3df9555f738954eafc93176be69a565c3330aff029c5aabf1bf2e0b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-pie.8": [
+    "6168db184b8935c9256074d8868800de0d8e7810500c9ae4afb88485cb8186f4",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-police.8": [
+    "8fed451c6494c226f876ec0ca0932feee6e7bc7ed5ececc77e31fab0198dab38",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-prio.8": [
+    "3125c4047d8adf8b818ef1aca7c550e30cacc96738b5a6dc1ddaa92b36d24246",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-red.8": [
+    "ed73210fe1a28772dc49b2e1b8e53df13adfd3085b3ccbc8141c13ab5327bbce",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-route.8": [
+    "f96af9ee9b600e0ed405dedda95c595a9ab42fb81541004dd988b235994fe0e5",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-sample.8": [
+    "2f78b65d3253a8c0d041d6f7973c6be94b133daa21b3971dffc6e3599a13b9e0",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-sfb.8": [
+    "a1555a0d3f07949883035975baf221a959f92457eac0182d83e03a0a62c775e9",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-sfq.8": [
+    "e15872bb4319d865cae490a8bcf85bebde47cb1e86d4b34f36378290dd20f1d5",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-simple.8": [
+    "951e55303f513b08c0c15740d051f113e0b3f650cfe877fd004517470558d721",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-skbedit.8": [
+    "fc0a8dc4a29a878df61ff18d32522f4c2ab507ed4aec92596bfcded59c9e4f84",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-skbmod.8": [
+    "552c4246d0908c481128a9ef9559fe827c935c89b981f6a6e71e4d27a82ef94b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-skbprio.8": [
+    "e0ef3c8eab8d76ef1c4d7ddb505239a3414f47049859f9344639c1a20b4f3019",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-stab.8": [
+    "c90e5bef86c0220ec7a6944108efad03f1d50bad56d27a59c66e2e16e0d706a6",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-taprio.8": [
+    "04deba9cb5b7523a0ed7c8d637907f38968263f544cfe216b86d02b5b7eaaa3b",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-tbf.8": [
+    "f9537b15620c7691e67697b51cf2e6b07618c5358077b40a7c39fde1f6e8da9c",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-tunnel_key.8": [
+    "2aa229c0d2f94e31f5f3b36ee698979cdbf54c3a310ad8621d6b21ce637eb36d",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-u32.8": [
+    "eab672b18c5d933ed4bd6064ece436b0a6e28847cd443c410ed684e7bb3b9e4a",
+    "review-before-reuse"
+  ],
+  "man/man8/tc-vlan.8": [
+    "e7ad38502deba478afd31b087693e2c322feda339028e1eb7a7d010b85e71d5c",
+    "review-before-reuse"
+  ],
+  "man/man8/tc.8": [
+    "0e4cfb11d2d76b7f6e70767e93f2db73f49bb58afd7c687b6e4034bc8e9fafd8",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-bearer.8": [
+    "0330e1434794ed1924e4b1ece869b56ae5ae274b375500dd416684093cf5a26d",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-link.8": [
+    "257addafcdf2c30772970513af04fcc68f7541a19b76f2f0a58bd1dded9edf24",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-media.8": [
+    "e8ba5441501c64a1af5779cccb4466dd26da9c0a81bf9f7aa39bc18456a40eda",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-nametable.8": [
+    "53313000c879841b857d62105f168cf5ca5476f1cdb6d27b21217320b4b24c52",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-node.8": [
+    "689d3a35223dbb0911c564c5235418b3f75d6e8e7f31cfe5a5475e4d7d7be561",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-peer.8": [
+    "868b6dc4b09b4b8b1dfef0057437fa5ba9c3484727816dcae43aee9e151f8dfc",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc-socket.8": [
+    "3039afdf61e924f18037d4bfc3cf6c473baffef7de8ff16e551541d7838b0ea9",
+    "review-before-reuse"
+  ],
+  "man/man8/tipc.8": [
+    "743a254ec5078e6cad6f3a05996962f5480f409f038e6768ceba6006125e9830",
+    "review-before-reuse"
+  ],
+  "man/man8/vdpa-dev.8": [
+    "a6033458e3c4fb0438fa29b268201d4bc83a295a08fca6094c8edb137988d86d",
+    "review-before-reuse"
+  ],
+  "man/man8/vdpa-mgmtdev.8": [
+    "e08f78cbcc3de8fe51a23361f33eb4082ee572ede1ec2f28d9e55161c10e5f45",
+    "review-before-reuse"
+  ],
+  "man/man8/vdpa.8": [
+    "090a01846a894da5111d75a54ff25985805b77fe3963264d07468ced0702ef2d",
+    "review-before-reuse"
+  ],
+  "misc/.gitignore": [
+    "fa3aa69fa1dc97801e0b94a4ba9e4ee031fc9bf9f7c412efb06b3bf52a510fd7",
+    "review-before-reuse"
+  ],
+  "misc/Makefile": [
+    "37e987dc5eaa0d328ea0431f4f0011f19095822b55e217f4d66625475c71bfb5",
+    "GPL-2.0"
+  ],
+  "misc/arpd.c": [
+    "d5d466a333894f111996f9e3b52a6ce5f360c6d739ac25144bb85b530d56a5a3",
+    "GPL-2.0-or-later"
+  ],
+  "misc/ifstat.c": [
+    "1988ff14358db5a3beedf0aefe963d0883937907ff8a0e4c4dcd97b2cf18a094",
+    "GPL-2.0-or-later"
+  ],
+  "misc/lnstat.c": [
+    "a0e772bdf73ef48f7c500357771c59970a1b17d40c3c659d3cf584dd8673baf0",
+    "GPL-2.0-or-later"
+  ],
+  "misc/lnstat.h": [
+    "8cc6fbb528fdb91036bb2742e3661d60b31f0fd8eef89dca03efef65845540e7",
+    "GPL-2.0"
+  ],
+  "misc/lnstat_util.c": [
+    "3938b3cbc05750bab6f275b86eafeaf8c7e077cc572264c79e0c860c4d90ada5",
+    "GPL-2.0-or-later"
+  ],
+  "misc/nstat.c": [
+    "b68a06262b55aed603dcd0915bc454a12db1fc2833294b9cfef91eb5ed502566",
+    "GPL-2.0-or-later"
+  ],
+  "misc/rtacct.c": [
+    "4be18bde3f22e5b6525a526f8c24d6f4883d41752d7b72aa4a9226c30e9535ea",
+    "GPL-2.0-or-later"
+  ],
+  "misc/ss.c": [
+    "c0b723ff31d2d2e631ce4f137822fc68aeb1fc2efc068d20da6c4b685e21c6d6",
+    "GPL-2.0-or-later"
+  ],
+  "misc/ss_util.h": [
+    "7901ff19474aab44ec20f722e6fc3b01be64e93b7c06b415e31e1c0c8b2fe636",
+    "GPL-2.0-or-later"
+  ],
+  "misc/ssfilter.h": [
+    "77fdb323c386e02546cbec695f768a9f05c2f67788f87f1865002cf3da1e4abf",
+    "GPL-2.0-or-later"
+  ],
+  "misc/ssfilter.y": [
+    "4e0b0886e35135f51b91ce4b763c7c097dc7dcc7f16154b46e0341d5e0a12a37",
+    "GPL-2.0-or-later"
+  ],
+  "misc/ssfilter_check.c": [
+    "40ecde6d864c35ff683ab891575a8ebdaac0ce2846e762c24a969c106514a739",
+    "GPL-2.0-or-later"
+  ],
+  "netem/.gitignore": [
+    "42969e44d1ab19908e37aaa8f572b31f133fba47cd9942ce1bc03fb8479297c4",
+    "review-before-reuse"
+  ],
+  "netem/Makefile": [
+    "14d505af9e5a1ec6b205347a4941cc79fe91be36cbe14db1cf3c69af4bd0a95f",
+    "GPL-2.0"
+  ],
+  "netem/README.distribution": [
+    "787102c9205f7ab9cb4c10d0efd83b28a8a1637884cd4752cc4232dc90ef3810",
+    "review-before-reuse"
+  ],
+  "netem/experimental.dat": [
+    "8b2af1c8d0adc6469fc2818396285908e953458ff81322efdc400ed1317f78e0",
+    "review-before-reuse"
+  ],
+  "netem/maketable.c": [
+    "fd9eb91fd0a6f3e05674c8ef14da5960585b148d3553b8786f23207da927b16c",
+    "NIST-PD"
+  ],
+  "netem/normal.c": [
+    "6214567fd835156ecca841fbec881897fa359f5a31465216eb6fdb199050afb9",
+    "NIST-PD"
+  ],
+  "netem/pareto.c": [
+    "a745228d5e6f479c43cc4052e0641624e55810f55aeacbb582dd4f872734ebd7",
+    "NIST-PD"
+  ],
+  "netem/paretonormal.c": [
+    "3c42315838105ad69b57a715e71df140d0d6623977e8f31f3ee31f49adeb23a9",
+    "NIST-PD"
+  ],
+  "netem/stats.c": [
+    "29305569792c1589ef51548fb227ebd0753e2abff60d49da73270ce18ebe9e37",
+    "NIST-PD"
+  ],
+  "netshaper/.gitignore": [
+    "0470e54ee30f5832e837fece4049ac7ed9dcf43d4df2c187ef1ff02922e519af",
+    "review-before-reuse"
+  ],
+  "netshaper/Makefile": [
+    "db9b9fa07f562c24de5b643400470c93416a71e0f061d460113302f902e8cc7e",
+    "GPL-2.0"
+  ],
+  "netshaper/netshaper.c": [
+    "19296f625c7e003cd005226325807fa281a9e8ad7e32d9ae59eba60672efc80b",
+    "GPL-2.0"
+  ],
+  "rdma/.gitignore": [
+    "a21da964d6eaccb7aacfd0b591f71652ababa2f07a3db4d4a3f922b7a8c62d7d",
+    "review-before-reuse"
+  ],
+  "rdma/Makefile": [
+    "6249492536233140c6cdfc8c7264d8bd8ea830c83a3210c437d672ef95091818",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/dev.c": [
+    "519c999e129b86c0b8b3f63361728ddc77cce14702545999526d816f64c851b7",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/include/uapi/rdma/ib_user_sa.h": [
+    "48996dc8f30a2a8138c65355d9a25dd3a519362fa94a5359a6b3283f852e82d9",
+    "((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB)"
+  ],
+  "rdma/include/uapi/rdma/ib_user_verbs.h": [
+    "c456c9c6f8b89bf500f543d1d45cd9c122cd4c46b5decb334965d263458d7781",
+    "((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB)"
+  ],
+  "rdma/include/uapi/rdma/rdma_netlink.h": [
+    "668a68609328396c2f5dcc2f1dce7d57909eba11d337c26d426dabba692cfa20",
+    "GPL-2.0 WITH Linux-syscall-note"
+  ],
+  "rdma/include/uapi/rdma/rdma_user_cm.h": [
+    "b714b0a87d8cff289a5721a97cebaedc4ee8c60c5399566b1ab89082cf4e943e",
+    "((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB)"
+  ],
+  "rdma/link.c": [
+    "ab6f12b7f6db633dc16981b3fbe19f416026328f009cf88149d6c58b27723629",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/monitor.c": [
+    "bfcaa61be40a1561ae6a1e2fdb8fe40e6a8de562a949d2dbb1a30fbfb1f5f434",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/rdma.c": [
+    "7810e636f4e0267bbb5bc1bb209b57afa3e7207326566d08c1bf7d44d8dcaa57",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/rdma.h": [
+    "0d9ee071a6c69a9d096ab76430fc69a4522256b39281f65aa6a4c35690935ef9",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-cmid.c": [
+    "df113fc10ae70cc10706b8b6a82d90bff6cac6d1201159cb6c1676d93a16483b",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-cq.c": [
+    "449390c8c351c4ea62a32a420718de4b28dd9ca1f34373744fe8b36c0e92c21f",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-ctx.c": [
+    "e3fd24af4f84e794562b9d42b16e8d6d369defb264c55ec212e09eec7b64192b",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-frmr-pools.c": [
+    "16ac2c05d619ad877daa273e790f31168dc2b22aa020d885776177e162b2afbd",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-mr.c": [
+    "74b6901ca3ec0b9742cfb57a6f9114d606c5848f2cab2ca14813386f64883b13",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-pd.c": [
+    "8680af7b43b5701156d86ccf3b20417faf569ef88ade30eec91992c261b1a40a",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-qp.c": [
+    "36742373f00ca0324308523bee40c481a3d33091bd37be48af69bb097534fcc8",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res-srq.c": [
+    "42add4fa8f37245e802ea3d8dab41d1a56ccea2b71d1d826f0547ec360074fdf",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res.c": [
+    "682828dc5635f42ead75166fbe284b23b76761e9347a29fe348f857b37f9aa97",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/res.h": [
+    "cc8950531c2f792e31cfa1cedc459b62c4e3f7927e04dc1efe1756d51af0b2e4",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/stat-mr.c": [
+    "e57b8de313775887b86f60b5035a8358499791e25c9588f930e68a0f51fac0c7",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/stat.c": [
+    "6ee47d3de77358995b88b30cf66d0394c25f1fe886470c0af6dd594449f9161a",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/stat.h": [
+    "d7450043ac23ea472bff22abdb42e8863a8e858592a3ac28a24c145b97a20233",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/sys.c": [
+    "91b383a8552440c635293b13726c6ad165beb316a6d45445d4d93da87998f3bf",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "rdma/utils.c": [
+    "0d01fb49c9bbc85ad83619001cac5b61f4aeb52387b47ef1a02367ba9e544de2",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "schema/bridge_fdb_schema.json": [
+    "3c386cf162f8bfd323043837e4ecfadb24422564b6fc38276ad32e884a643411",
+    "review-before-reuse"
+  ],
+  "scripts/iproute2-import-uapi": [
+    "6417cb668132b72cc10b28897d75971003d579e35abf358a821725b661b13acd",
+    "review-before-reuse"
+  ],
+  "tc/.gitignore": [
+    "6960e21ce7aa6879dccc9cc518ba116b6f31af674241b44b3b28a080a2f2df3d",
+    "review-before-reuse"
+  ],
+  "tc/Makefile": [
+    "ecd931a937ca77fc41febe2c336c9793a4b5f8f48e5f80d085931418d03dacae",
+    "GPL-2.0"
+  ],
+  "tc/e_bpf.c": [
+    "8e875d3cc61ffee9f91d6e757a6b6ddeb55592b7c1cae7c8c52b89d9b69dd0c3",
+    "GPL-2.0-or-later"
+  ],
+  "tc/em_canid.c": [
+    "3c444ddde69a3e48ab3ae719f1a00267742a19cdb712115a78645eec70279780",
+    "GPL-2.0-or-later"
+  ],
+  "tc/em_cmp.c": [
+    "ffe52999b78aab4a61d887344628ad885489147ef62478cf0430762d28a90c88",
+    "GPL-2.0-or-later"
+  ],
+  "tc/em_ipset.c": [
+    "14eb6c89755a7fd9f9d40cb411883cbad0c25ee94fdfb08aaf96cc4d415c5224",
+    "GPL-2.0"
+  ],
+  "tc/em_ipt.c": [
+    "fc8fd1300fd7976df9dbd8dcd016959c71fffee71485c09f3a4e08dc4080404f",
+    "GPL-2.0"
+  ],
+  "tc/em_meta.c": [
+    "c785b54563527699ee34359e762bd92f3f217668a73397591d0a31033379d6ff",
+    "GPL-2.0-or-later"
+  ],
+  "tc/em_nbyte.c": [
+    "14799dc7f424599020a6daaa749a5fdeefcafebd828f1a2dc75243f495935104",
+    "GPL-2.0-or-later"
+  ],
+  "tc/em_u32.c": [
+    "7492db57e4fb701498627bd1184d6b4c663aedbbdf9b5ebd645e35b05b3142a2",
+    "GPL-2.0-or-later"
+  ],
+  "tc/emp_ematch.l": [
+    "2f125998d50f61506e4721f1de4abf85788a1ce4dcfa0fb5b071f3a7a0a9cf7e",
+    "GPL-2.0"
+  ],
+  "tc/emp_ematch.y": [
+    "4fe9ac9b7bf87f56c5e773b06c0b9e2ac0f042a7d567fc666598edfe1d9aee7b",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_basic.c": [
+    "b6595e0bea5f4877bc8492b5b347c0475ec6f1e749456a2574e2d872e1ce63e3",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_bpf.c": [
+    "0e9b1133646cce544b401496302d4ec84a64b71629c2072c49510d2515dc6524",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_cgroup.c": [
+    "ea72b6c673f6eb736359b3d95b47288f91cdb1b3fe7fabf33c8d43da9230b51d",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_flow.c": [
+    "249a943ad408c963cad9c291a17634c36e9b3d9eb86c49e81a70baac461ef3be",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_flower.c": [
+    "37cd54f7ac7e3ad9c91eef2052e21d558c6684d786f08a255fa5370c82e60124",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_fw.c": [
+    "a1f0b5e5047a5cfa3929ad5e956dbfe2cb46e78f53d5b81a73c14e675c3fe3f0",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_matchall.c": [
+    "938f5776c7b688576f8ae0401fa075837966d4119edc820fa8efc374cc792e8f",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_route.c": [
+    "52d24c18d8dd42ddc49c5489afb3f8473cad2e1521546514a2d9a68099db6c98",
+    "GPL-2.0-or-later"
+  ],
+  "tc/f_u32.c": [
+    "9f9033cd54c4d2b9ce42f5464a850e0a6fa172609c9cf630c43a47fda585268c",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_action.c": [
+    "6154aa5d02d7f8ea4c2473d887f8baf7be45bc36e8e61b325478327aa6a4eca2",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_bpf.c": [
+    "85c1eb4099efe27efc2bd58aa0dcb48187faa91f83586eea5615159acac4ae85",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_connmark.c": [
+    "f2e8ea5f6c6df589ebb3521e4be1e6fee00f52c8ad4d046a1fc976f7d6090a54",
+    "GPL-2.0"
+  ],
+  "tc/m_csum.c": [
+    "d494e518a5eec264f76bfc7f6b245c56443825c2a7a00426b22e5d70388cb80d",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_ct.c": [
+    "d8b25677584fffb17e73266af977d36a5c4970b076bed73afad0cc18e3aecba0",
+    "GPL-2.0 OR Linux-OpenIB"
+  ],
+  "tc/m_ctinfo.c": [
+    "34129338f2ce4a6ab363f94e677a89b8716b37edff13f6f11c954b2d5883eb22",
+    "GPL-2.0"
+  ],
+  "tc/m_ematch.c": [
+    "3588d145641c591e19bbd0224ed868841c27ea427a074d2e98544a803aa908e7",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_ematch.h": [
+    "9dcaa7f3f2ba616828d9baa80567430cd4cc72d53e8c9b02a66cb188c2deab2c",
+    "GPL-2.0"
+  ],
+  "tc/m_estimator.c": [
+    "b34ec244d17097132b46841cda799d880ce289fc1c83335424ffefb03a9353f0",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_gact.c": [
+    "d55c54b76472b3e30f90a6dcc771878aa92260cb39dc5c4523444ccc50c57550",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_gate.c": [
+    "0abc76219ac60c7d0a77e8c8befa7dfa290b2841cfc1526598737644343807af",
+    "(GPL-2.0+ OR BSD-3-Clause)"
+  ],
+  "tc/m_ife.c": [
+    "364c8e3e1b9df749529557079ea6164556f4749555fa20ed3c8e27bf35f3b243",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_mirred.c": [
+    "cd87331616368b32c40a080a32cb9e236f9dc3a3736706155fe1bb0b29c30f92",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_mpls.c": [
+    "66d3eaec724a9c0be0c41ac7363861586080a15a798ca088544db578d118fecf",
+    "(GPL-2.0-only OR BSD-2-Clause)"
+  ],
+  "tc/m_nat.c": [
+    "57ed78e4ef004a000f95feb95a762f9e85eda95811f3c4e40cd037379b096686",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_pedit.c": [
+    "c8ea4164411823f35ec97a37b0033f9ae8c6dc12b953dae9741568692d3fb02b",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_pedit.h": [
+    "3222f6b332a8cb60cf0163695d63718306c0157e2c8808863359b27a869bbffb",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_police.c": [
+    "7b86fdce2a23eb11fdedc0ae10fa2e9f5440618422510673908f6e13a0249c69",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_sample.c": [
+    "7d42c67b479b6b101814114a817bc0c3a68ed898410492d862baf3c19e36aaf9",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_simple.c": [
+    "6fdb4b853b3e574169ed2a1996fcd70fb80704cc2d8f66a548722d5657abeb17",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_skbedit.c": [
+    "e5392fd0475c2277fc1cb7479eabfe37cf1da7994b441081aa63cd9d8d7b6b4d",
+    "GPL-2.0"
+  ],
+  "tc/m_skbmod.c": [
+    "fd1799bc5b9d22b5f82973e9dd6b4de725e096c3551a3dd891cae0d1a13759c5",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_tunnel_key.c": [
+    "a20d04cbbe40ef06956316e891e218a9d901f388a27ef72daae53c57a15b5bc2",
+    "GPL-2.0-or-later"
+  ],
+  "tc/m_vlan.c": [
+    "d11b01c9727f38f7d33e3bdafef6b073d7b3ec3c2815d8a724b8bfebbdfcd8a1",
+    "GPL-2.0-or-later"
+  ],
+  "tc/p_eth.c": [
+    "dde6fc6f19845a2a370a3be8715c6a017ee01f5dc9ea9bce9c88844000d4b86c",
+    "GPL-2.0-or-later"
+  ],
+  "tc/p_icmp.c": [
+    "9864719d5d440ec11230e64629289928c204094073452cef5fc8fc041a7e7d72",
+    "GPL-2.0-or-later"
+  ],
+  "tc/p_ip.c": [
+    "d378e3a16ae9125c3b38a84a4ec81a63f2bc21c753887b98e1f454fd2539093c",
+    "GPL-2.0-or-later"
+  ],
+  "tc/p_ip6.c": [
+    "defc77f073fe303e1acb6454ad06517d8124c90678e06661fba50433a9e7df00",
+    "GPL-2.0-or-later"
+  ],
+  "tc/p_tcp.c": [
+    "2c66befed4246b5dab6a65b237663f75f54101bca2f5fa012ba0cee701b5986b",
+    "GPL-2.0-or-later"
+  ],
+  "tc/p_udp.c": [
+    "ab8d8b96ff3f55ffc281845b8fbc79d0e9559fa240ba754d6c8d4ef0cc39a819",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_cake.c": [
+    "4ef56697ffd9a85c72b7c6758c53c57fc5973257ac5656635648758f247ce1bf",
+    "GPL-2.0 OR BSD-3-Clause"
+  ],
+  "tc/q_cbs.c": [
+    "6b4df00d50d0a2de20158d5210dc8536760f96884162632002969d0159d5bc67",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_choke.c": [
+    "a5bca96a83b386f8aa8170fc0dd2107242e95dc4040e401cf514e2d82de26311",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_clsact.c": [
+    "f05492a6a30368a6bae39b05e6189de67e046d02f1e5c79c79aa15c594014c9d",
+    "GPL-2.0"
+  ],
+  "tc/q_codel.c": [
+    "9146f41ee20ab0f1a1e057ba1998fbd9b855d7d22d7112a9af0c1d8f99d856a9",
+    "GPL-2.0 OR BSD-3-Clause"
+  ],
+  "tc/q_drr.c": [
+    "507035bc242297aa276ab59a6326dbef5099d9f316b2554c76fceba56545b4da",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_dualpi2.c": [
+    "d546a39fde6ba6cccc17e0ff7efb69ea9f684c778f3568baa291f8c4f2a08aa9",
+    "GPL-2.0-only OR BSD-2-Clause"
+  ],
+  "tc/q_etf.c": [
+    "e82e41a43f1bc8538f9c2a4e08b68113b83fe1154fcd0af6e398b0c82443c23c",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_ets.c": [
+    "e8184c3993b6907036357bdcc56becd9c47bca7a7336a9f12373a07964019922",
+    "GPL-2.0 OR BSD-3-Clause"
+  ],
+  "tc/q_fifo.c": [
+    "cd8cf1e6ff094948933f5f40c5c7d7271fbc528eee669c797f6683d504bfac1f",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_fq.c": [
+    "1474c8cad4427e78731d630c2528fb461c4b2dba5b701c8a6b1dfae0c4cc13fc",
+    "GPL-2.0 OR BSD-3-Clause"
+  ],
+  "tc/q_fq_codel.c": [
+    "2167563c95cbfbc6bb440c33f6fc78ab0a61e34e90eaacb9c74c4b99bdd8f28e",
+    "GPL-2.0 OR BSD-3-Clause"
+  ],
+  "tc/q_fq_pie.c": [
+    "e4c5d4f9579f483ec534365bb3bf30d5a6b3cb56a060d23a127de91faa989459",
+    "GPL-2.0-only"
+  ],
+  "tc/q_gred.c": [
+    "cebea407a4faa3324c27dc3ac816fbc7e595adce2061af7fe049408741aea9cd",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_hfsc.c": [
+    "b5f96b8148804dcc7b61244624e58cae7ce7da0788cf17714a5d0f1cd8188578",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_hhf.c": [
+    "bcf5d9c80af8cecdd2ba35c1d2f14a14061cdeb6d4f6d51e0e1970ff3da58c25",
+    "GPL-2.0"
+  ],
+  "tc/q_htb.c": [
+    "1cfb85e87c0d4e7cb87cce51f6a192efed209ab2256cfb4918a5e3c633a012b7",
+    "GPL-2.0"
+  ],
+  "tc/q_ingress.c": [
+    "2593fba10e7b6d0c1de30c18f9c851ea1c7a43a64f5c65b2f853f282b20fa1af",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_mqprio.c": [
+    "983b27bf8699b13a6f72be5771902274d6561a857c0dac9498509290ec48005e",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_multiq.c": [
+    "f637ebf105efef8521548d308dcb51a6bea4a401b224ee6ba46dd1ce3778f6b7",
+    "GPL-2.0"
+  ],
+  "tc/q_netem.c": [
+    "56f3a6eee9b4c7ef005c84733498059eb40c8989920a7deb2b9b08bd79deab74",
+    "GPL-2.0-only"
+  ],
+  "tc/q_pie.c": [
+    "b1313ce5eab4373c0552a52fcda54936ba21c6e2b82e7a141a8011ee6017121d",
+    "GPL-2.0-only"
+  ],
+  "tc/q_plug.c": [
+    "da5bb42d930ea2f6aa9763e337249eb6fd6ac8636415ea1edc3109b29e4ea0ac",
+    "GPL-2.0"
+  ],
+  "tc/q_prio.c": [
+    "7e274f12e7fb6506a9b0da01864e62c0c3a0595eabc5df69b927d149dae7deda",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_qfq.c": [
+    "edfd5095b17bef86d9abb7583a39655b133d4a5f2dd5dc7637ccb71279d15b05",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_red.c": [
+    "19c8914337a98dde5edd640afac7f12afceba5de2f55dff6315ed20ff9f40a36",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_sfb.c": [
+    "457e8e92d91b1af1f61c0f812ee0836d5d4db66f931fe8d86b6fe7453feacc1e",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_sfq.c": [
+    "c189e8b53bc41a998862b1c5df515f2bf51e53a4cfaf47ce9e205682553f1f53",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_skbprio.c": [
+    "2175d3c34a343384a4edd9db324d23e5143a0c2888c323e800b07b1c090d611f",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_taprio.c": [
+    "658514fe630021623afd83699d84bfc217150def607986de0731f407d75be8af",
+    "GPL-2.0-or-later"
+  ],
+  "tc/q_tbf.c": [
+    "98497836283c63e6df9e5a493ab4328611f12db026a64a692b4007bb5cc73c36",
+    "GPL-2.0-or-later"
+  ],
+  "tc/static-syms.c": [
+    "023e644d83fa9d096eaddc729a32e2debfa4e7803d8127950ff3596d658166b5",
+    "GPL-2.0"
+  ],
+  "tc/tc.c": [
+    "e18667d72db37ca2ee8e7dcdc16cf36580d1d2c1593b687314533a001d2ae7a6",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_class.c": [
+    "6fa2fcb716224b538941df2eddd04e232e7fa069ff1adebd61ab80db121474cb",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_common.h": [
+    "c955d69838d1aa009615b967d2a5ac344239d334c0729dad6b825440d5a010b4",
+    "GPL-2.0"
+  ],
+  "tc/tc_core.c": [
+    "4d6f8436579e203eccf21ce73c406a6d8b2dfb3b0122cec15032f2327e0cafc0",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_core.h": [
+    "56269e6c99d161d1f28c2937f5cccd6453a6dc77dd3535f2c091b61861ed5cf6",
+    "GPL-2.0"
+  ],
+  "tc/tc_estimator.c": [
+    "c76f3ebaf265e885036c7de4b321d9025ecd2e6fa6873096aef063a89b353747",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_exec.c": [
+    "b75d78a33fad82a4dfd938439c9d7e5b52a3f986dcd8c6717591089c50d873d3",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_filter.c": [
+    "5d5b2eb338b5e1574b6b54bbd4d898400afe055821271773fe8fc6c2e49147c1",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_monitor.c": [
+    "5f15a79d4eab4829a97fc2a624455e56d416927724b8789b22d5494fbc88332a",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_qdisc.c": [
+    "bd004cacdf089a3011c9cb09da3562cab4fb1ac3bd62fb6b56185bc99a47e6fe",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_qevent.c": [
+    "1d606078398801b41c776bae67fe2841d9e8be4bceb02255e87355ef758f90cf",
+    "GPL-2.0 OR BSD-3-Clause"
+  ],
+  "tc/tc_qevent.h": [
+    "775da80b9a2027bbc3152129a3177e57bea58ff8462b3530c9f5d80627435d7f",
+    "GPL-2.0"
+  ],
+  "tc/tc_red.c": [
+    "c88b49885da23bcc884bc8743087af47d68dd7bf837f6c9909c93fd65340d45e",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_red.h": [
+    "f6de223d409de60ef1de307f687b8db1bd8ed65f187c3ca3a1a03c1cea6746a7",
+    "GPL-2.0"
+  ],
+  "tc/tc_stab.c": [
+    "e25f583a50dddaf4069553e92e4349e0f7fe95c67b2ca8b0a44c06d036e8b88f",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_util.c": [
+    "2b459c96b59e3f1c70ffb8dabe45f9d2b8530557491e261d512698f1c85aa016",
+    "GPL-2.0-or-later"
+  ],
+  "tc/tc_util.h": [
+    "5cec167f35b5f0f1b0d407e6842e99e17496ce003536c2e036a2b1c6c11d461e",
+    "GPL-2.0"
+  ],
+  "testsuite/Makefile": [
+    "156160a656f9e63f49f36532cab4f8e2321de9e9d0ba5845f28eca6c6a2abd85",
+    "GPL-2.0"
+  ],
+  "testsuite/iproute2/Makefile": [
+    "560e43e161cf43547b8e61e41edf442ad7f49b86bc940e35dea4651a578225fe",
+    "GPL-2.0"
+  ],
+  "testsuite/lib/generic.sh": [
+    "8e8b01a2eb162aaaae143f58b4706c8571da0783993bc832c000b93a1dbb5416",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/bridge/vlan/show.t": [
+    "158224c61e90cb94ae28198d5e702d73aca0f5cf34120f3d6dd793161921c401",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/bridge/vlan/tunnelshow.t": [
+    "cdb9f202dfd7737512ca1992a4fa5b18f9b977f3a7eb11b89bd6afeddb4053ed",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/link/add_type_bareudp.t": [
+    "a18e22fa968d28848f4579bd092ff06d3b60cd138365f7037da1246543b5cc63",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/link/add_type_xfrm.t": [
+    "69f075f2dd658aab61cd77bbbf4131ab5469383e8e314af6080993350bdaa4c8",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/link/new_link.t": [
+    "ae75076e441ba690828bc6647dedb491f50969abc3284745b3a71d3d8448f064",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/link/show_bond_slave_lacp_state.t": [
+    "b8ed9a50733f9e5e6abf1565c64172895907cc5e97945bdc99d9204b0b9c8402",
+    "GPL-2.0"
+  ],
+  "testsuite/tests/ip/link/show_dev_wo_vf_rate.t": [
+    "b2a85ffb6341c2be645611bc2d0bc7a6ac35ca03454a2af8e1c617642b83f2f4",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/neigh/basic.t": [
+    "9bc1fc6371ed2153993a7fd25b5da695732d7cf3877722f6853940eb9582791d",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/netns/set_nsid.t": [
+    "968b8893e2940c3ee28ad20424cb2842094ffb56edce5e7c59f34e44aea71444",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/netns/set_nsid_batch.t": [
+    "7d564d81de6922d2a2e65a739b26d6588d1712f616d441b5603148ba3b0815f6",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/route/add_default_route.t": [
+    "cfada1c554b0543026d7e721ae2f453663ac880a8765c221851c1ebbf4508886",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/rule/dsfield.t": [
+    "6ea1fb49c25361c3d59ac0fca7c94553f88b7893f5a99c8a0f13db024e02a47c",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ip/tunnel/add_tunnel.t": [
+    "8fcd492689515a5cf6b44bb3820a4f3f4a424da74db04e062678caf46e283551",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ss/ss1.dump": [
+    "130360dc79ba40e80e8a11177155e825abdde0cf9e58fc50b28fa387a0c870d2",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/ss/ssfilter.t": [
+    "dceaac158a44e7b45d1be3c69d7cc0932c0d6354367ac54da3d4bcbfbd28d387",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/tc/batch.t": [
+    "3a534246d704ed217b95db2df6624eb86a955c4990e864426019932b057975ce",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/tc/flower_mpls.t": [
+    "bf55cde0149db07a23d6a0bc77165d677293180ee93cd223ca0b6c02b5d4f621",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/tc/mpls.t": [
+    "d9d6766012819a21112a45a1658d75470b37564cb43f39cd4f3678b165da0b01",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/tc/pedit.t": [
+    "eef1106fbb19b61b140e0c5cad5beceabc07d72d1513dd8c9a034c7f1dfc92bc",
+    "review-before-reuse"
+  ],
+  "testsuite/tests/tc/vlan.t": [
+    "3a61e9f61b9aedc6bbbe713fbd441d3ac25e3ee46d86b9def8d77864b12a2369",
+    "review-before-reuse"
+  ],
+  "testsuite/tools/Makefile": [
+    "20f15b155a8fc35422dcea89f499e4bd70a074b614ddcc03bba412e4369519b9",
+    "GPL-2.0"
+  ],
+  "testsuite/tools/generate_nlmsg.c": [
+    "2d994987ea6cbba48c074d0299bd2f8accc8995eb865f4003678dc4434c9c07b",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/.gitignore": [
+    "e15490723ac05e6c78d40bd022f75a7f6ac0e25ba3ae20bcb757fb4c4cfc1ab1",
+    "review-before-reuse"
+  ],
+  "tipc/Makefile": [
+    "f3b352b3927529251eabade13b9f2eef72de351ede38feaacdd1489741f5edc4",
+    "GPL-2.0"
+  ],
+  "tipc/README": [
+    "09ff4d5ea7f708c28dd1de4f9b33dc80ecb097c9caa6f1df173e59a8ffc7d71c",
+    "review-before-reuse"
+  ],
+  "tipc/bearer.c": [
+    "1777251304bc6af555c1df9e11cf789ff6cb970e8c7b5b56f29052afff6116bf",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/bearer.h": [
+    "ee15b4dc3ec21168f5bec9eea12cabd3ed3b8fed606652fbb8b43b386a03f43d",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/cmdl.c": [
+    "3c53d745f2277a3026b552d48dbdc3cb3ebd7b37aef9052abf3fb05420afbb91",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/cmdl.h": [
+    "cf13d403f207d8129ffccd97c23178cd978244547d60d2ea6f0c0e87f6aab2a2",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/link.c": [
+    "f2311f2dd6313053a4932eaccdbe6f8b639bb4992e7cf580c55a2ac27b928a98",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/link.h": [
+    "8fc9b487774e29609e2cd2e7beb0a6148d3680ed4f8fe44678ca90eb238129c5",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/media.c": [
+    "339e5ba789d5478391b958f48b906044fedf4ce7118c40e9c62813b25c7930ef",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/media.h": [
+    "6f9fecc01c791e93068238490944d5821031a83f048112dd8973700375933f31",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/misc.c": [
+    "1efca2712b8f633e91572248b33719fda4eb321df6e5250c5d7f17a3e85d46f7",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/misc.h": [
+    "024a9ac395034383d08c0e134db1b618166abac6f22648272435a9b8269e5555",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/msg.c": [
+    "608a56c42ec61d3768cb38db1ffda34234de1f9be7ea174ce6721751d8d007d5",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/msg.h": [
+    "9b0904c97825f6555bbcbdddb66896702ad61eea493eb75932afae4ae565b0cf",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/nametable.c": [
+    "976e0c32e1c8a3f9ae883878dbb55308d326e67f7ec732495f44c8612db4347f",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/nametable.h": [
+    "8a92b5e7dc0ca94d69f0f10bdef461dec830ce57a66b235471ff7bd6473531e6",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/node.c": [
+    "935024617ed2938856bf98bcd7b834c9de987f92b8cc0e75ede56ed4895b07e4",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/node.h": [
+    "096068286a46c08b88373fb1e1281c457416133b34eb03919c325f30379884a9",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/peer.c": [
+    "8a6d28397f2bb0ac413f18edb4d01f2ac6b3f13b64eeb908c780bdb766b908f9",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/peer.h": [
+    "4876b46c0262f602aecee8cadce0c80cc4b57fd71fce15a0b4b75364af1366dc",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/socket.c": [
+    "5c54e8531429ce16f6f2791c75cf60058cceb7c669e4f79537dde41fad733aa3",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/socket.h": [
+    "b438b0ec4eccb28d705f639e6ab5150c57dce8819da49f1439cdeb950ed3467a",
+    "GPL-2.0-or-later"
+  ],
+  "tipc/tipc.c": [
+    "bd005b8b76f7adeb854bd6eb001cce855f756d591d0c6562c86b367b26eb5915",
+    "GPL-2.0-or-later"
+  ],
+  "vdpa/.gitignore": [
+    "1e5f3000ac855e9cdd032d0bd2422e1e943333ea3cf5d6e5c6912950e4256087",
+    "review-before-reuse"
+  ],
+  "vdpa/Makefile": [
+    "1ac654e3953375207ce0aa572150abed3ff2208e268ee7ab390eac1433dfe97c",
+    "GPL-2.0"
+  ],
+  "vdpa/include/uapi/linux/vdpa.h": [
+    "70299eb4b1292c34b338a2256e9664ecfa7160d157bd2e2ee47b26d6df46525f",
+    "GPL-2.0+ WITH Linux-syscall-note"
+  ],
+  "vdpa/include/uapi/linux/virtio_ids.h": [
+    "1e93d93cec19c79ee1ab77b377cafda051dd9f4ae9920523c5c39ad5ec16bb26",
+    "review-before-reuse"
+  ],
+  "vdpa/include/uapi/linux/virtio_ring.h": [
+    "37a41ddca1c8832ce55c097ded42984f58489381b3273753ac42d5bbad43dc2c",
+    "review-before-reuse"
+  ],
+  "vdpa/vdpa.c": [
+    "fe203f69e80d004a592a080bc208d35d0cbdffdcf6f6a03e78be076430ad295e",
+    "GPL-2.0+"
+  ]
+}

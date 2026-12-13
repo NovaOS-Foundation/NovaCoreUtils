@@ -1,0 +1,4919 @@
+{
+  "entries": [
+    {
+      "name": "address",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2675",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2679",
+      "candidate": "refused",
+      "model": [
+        7,
+        9
+      ],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "change",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2681",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "chg",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2682",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "replace",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2684",
+      "candidate": "refused",
+      "model": [
+        10
+      ],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2686",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2688",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2688",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2689",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2691",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "save",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2693",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "showdump",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2695",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "restore",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2697",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "address",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipaddr",
+      "location": "ip/ipaddress.c:2699",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "address show label mock0",
+        "IFA_LABEL, state and lifetimes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:244",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:248",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:249",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:250",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:252",
+      "candidate": "refused",
+      "model": [
+        26
+      ],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:254",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:256",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "addrlabel",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipaddrlabel",
+      "location": "ip/ipaddrlabel.c:258",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "addrlabel list",
+        "IPv6 address label policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:475",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:479",
+      "candidate": "refused",
+      "model": [
+        21
+      ],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:481",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:483",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:483",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:484",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "maddress",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_multiaddr",
+      "location": "ip/ipmaddr.c:486",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "maddress add 01:00:5e:00:00:01 dev mock0",
+        "group mutation, users and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2418",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2423",
+      "candidate": "refused",
+      "model": [
+        12,
+        13,
+        15,
+        16
+      ],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "change",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2426",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "chg",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2426",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "replace",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2429",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "prepend",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2432",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "append",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2435",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "test",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2438",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2441",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2444",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2444",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2445",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "get",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2447",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2449",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "save",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2451",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "restore",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2453",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "showdump",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2455",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "route",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_iproute",
+      "location": "ip/iproute.c:2457",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "route show table 42",
+        "policy, named tables, metrics and kernel lookup"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1236",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1240",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1241",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1242",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "save",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1244",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "restore",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1246",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1248",
+      "candidate": "refused",
+      "model": [
+        22
+      ],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1250",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1252",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "rule",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_iprule",
+      "location": "ip/iprule.c:1254",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "rule list",
+        "routing policy database"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:744",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:747",
+      "candidate": "refused",
+      "model": [
+        17
+      ],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "change",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:749",
+      "candidate": "refused",
+      "model": [
+        18
+      ],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "chg",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:750",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "replace",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:752",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:754",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "get",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:756",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:758",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:759",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:760",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:762",
+      "candidate": "refused",
+      "model": [
+        20
+      ],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "neighbor",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipneigh",
+      "location": "ip/ipneigh.c:764",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "neighbor show nud reachable",
+        "NUD state and timers"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:683",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "change",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:688",
+      "candidate": "refused",
+      "model": [
+        27
+      ],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "chg",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:689",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:693",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:694",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:695",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ntable",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipntable",
+      "location": "ip/ipntable.c:697",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ntable show",
+        "neighbor table parameters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1814",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1819",
+      "candidate": "refused",
+      "model": [
+        0,
+        2,
+        52
+      ],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "set",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1823",
+      "candidate": "refused",
+      "model": [
+        4,
+        53,
+        55,
+        57
+      ],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "change",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1824",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "replace",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1827",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1831",
+      "candidate": "refused",
+      "model": [
+        51
+      ],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1834",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1835",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1836",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "xstats",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1839",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "afstats",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1842",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "property",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1847",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "link",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_iplink",
+      "location": "ip/iplink.c:1850",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "link property show",
+        "Linux link properties and driver attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:824",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:826",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "add",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:832",
+      "candidate": "refused",
+      "model": [
+        36
+      ],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "delete",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:834",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "show",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:836",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "lst",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:837",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "l2tp",
+      "verb": "list",
+      "default": "usage",
+      "handler": "do_ipl2tp",
+      "location": "ip/ipl2tp.c:838",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "l2tp show tunnel",
+        "L2TP generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "fou",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_ipfou",
+      "location": "ip/ipfou.c:329",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "fou show",
+        "FOU generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "fou",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_ipfou",
+      "location": "ip/ipfou.c:334",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "fou show",
+        "FOU generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "fou",
+      "verb": "add",
+      "default": "usage",
+      "handler": "do_ipfou",
+      "location": "ip/ipfou.c:340",
+      "candidate": "refused",
+      "model": [
+        31
+      ],
+      "gap": [
+        "fou show",
+        "FOU generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "fou",
+      "verb": "delete",
+      "default": "usage",
+      "handler": "do_ipfou",
+      "location": "ip/ipfou.c:342",
+      "candidate": "refused",
+      "model": [
+        32
+      ],
+      "gap": [
+        "fou show",
+        "FOU generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "fou",
+      "verb": "show",
+      "default": "usage",
+      "handler": "do_ipfou",
+      "location": "ip/ipfou.c:344",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "fou show",
+        "FOU generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:288",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:293",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "add",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:299",
+      "candidate": "refused",
+      "model": [
+        33
+      ],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "delete",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:301",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "show",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:303",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "lst",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:304",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ila",
+      "verb": "list",
+      "default": "usage",
+      "handler": "do_ipila",
+      "location": "ip/ipila.c:305",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ila list",
+        "ILA mapping family"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1188",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1193",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "show",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1199",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "add",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1202",
+      "candidate": "refused",
+      "model": [
+        41
+      ],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "set",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1204",
+      "candidate": "refused",
+      "model": [
+        42
+      ],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "delete",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1206",
+      "candidate": "refused",
+      "model": [
+        43
+      ],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "macsec",
+      "verb": "offload",
+      "default": "usage",
+      "handler": "do_ipmacsec",
+      "location": "ip/ipmacsec.c:1208",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "macsec show",
+        "MACsec family and protected data"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:551",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:581",
+      "candidate": "refused",
+      "model": [
+        34
+      ],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "change",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:583",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:585",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:587",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:588",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:589",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "prl",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:591",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "6rd",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:593",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tunnel",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_iptunnel",
+      "location": "ip/iptunnel.c:595",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tunnel show",
+        "Linux tunnel ioctls and mode selection"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:451",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:454",
+      "candidate": "refused",
+      "model": [
+        35
+      ],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:456",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:458",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:459",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:460",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tuntap",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_iptuntap",
+      "location": "ip/iptuntap.c:462",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tuntap show",
+        "TUN/TAP attributes and owners"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:180",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:186",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:187",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:188",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "set",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:190",
+      "candidate": "refused",
+      "model": [
+        25
+      ],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:191",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:193",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "get",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:195",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "token",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_iptoken",
+      "location": "ip/iptoken.c:197",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "token list",
+        "IPv6 token semantics"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:521",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:53",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:54",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:55",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:56",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "remove",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:57",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:58",
+      "candidate": "refused",
+      "model": [
+        40
+      ],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "tcpmetrics",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_tcp_metrics",
+      "location": "ip/tcp_metrics.c:531",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "tcpmetrics show",
+        "TCP metrics generic netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "default",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:194",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "file",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:206",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "label",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:209",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "link",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:211",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "address",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:213",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "maddress",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:215",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "acaddress",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:217",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "route",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:219",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "mroute",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:221",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "prefix",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:223",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "neigh",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:225",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "netconf",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:227",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "rule",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:229",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "nsid",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:231",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "nexthop",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:233",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "stats",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:235",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "all",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:237",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "all-nsid",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:239",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "help",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:241",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "monitor",
+      "verb": "dev",
+      "default": "listen",
+      "handler": "do_ipmonitor",
+      "location": "ip/ipmonitor.c:243",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "monitor link",
+        "event subscription outside passive snapshots"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "xfrm",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_xfrm",
+      "location": "ip/ipxfrm.c:1554",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "xfrm policy list",
+        "XFRM state and policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "xfrm",
+      "verb": "state",
+      "default": "usage",
+      "handler": "do_xfrm",
+      "location": "ip/ipxfrm.c:1561",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "xfrm policy list",
+        "XFRM state and policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "xfrm",
+      "verb": "sa",
+      "default": "usage",
+      "handler": "do_xfrm",
+      "location": "ip/ipxfrm.c:1562",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "xfrm policy list",
+        "XFRM state and policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "xfrm",
+      "verb": "policy",
+      "default": "usage",
+      "handler": "do_xfrm",
+      "location": "ip/ipxfrm.c:1564",
+      "candidate": "refused",
+      "model": [
+        45,
+        46
+      ],
+      "gap": [
+        "xfrm policy list",
+        "XFRM state and policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "xfrm",
+      "verb": "monitor",
+      "default": "usage",
+      "handler": "do_xfrm",
+      "location": "ip/ipxfrm.c:1566",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "xfrm policy list",
+        "XFRM state and policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "xfrm",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_xfrm",
+      "location": "ip/ipxfrm.c:1568",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "xfrm policy list",
+        "XFRM state and policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mroute",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_multiroute",
+      "location": "ip/ipmroute.c:314",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mroute show",
+        "multicast forwarding cache"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mroute",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_multiroute",
+      "location": "ip/ipmroute.c:319",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mroute show",
+        "multicast forwarding cache"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mroute",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_multiroute",
+      "location": "ip/ipmroute.c:319",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mroute show",
+        "multicast forwarding cache"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mroute",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_multiroute",
+      "location": "ip/ipmroute.c:320",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mroute show",
+        "multicast forwarding cache"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mroute",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_multiroute",
+      "location": "ip/ipmroute.c:322",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mroute show",
+        "multicast forwarding cache"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1262",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1240",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1241",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1242",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "save",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1244",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "restore",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1246",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1248",
+      "candidate": "refused",
+      "model": [
+        23
+      ],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1250",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1252",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mrule",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_multirule",
+      "location": "ip/iprule.c:1254",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mrule show",
+        "multicast routing policy"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:990",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1004",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1004",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1005",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "list-id",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1010",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1015",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1018",
+      "candidate": "refused",
+      "model": [
+        29
+      ],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "set",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1021",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1024",
+      "candidate": "refused",
+      "model": [
+        30
+      ],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "identify",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1027",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "pids",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1030",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "exec",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1033",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "monitor",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1036",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netns",
+      "verb": "attach",
+      "default": "show",
+      "handler": "do_netns",
+      "location": "ip/ipnetns.c:1039",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netns list",
+        "Linux namespaces and process context"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netconf",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipnetconf",
+      "location": "ip/ipnetconf.c:233",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netconf show",
+        "network configuration netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netconf",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipnetconf",
+      "location": "ip/ipnetconf.c:236",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netconf show",
+        "network configuration netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netconf",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipnetconf",
+      "location": "ip/ipnetconf.c:237",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netconf show",
+        "network configuration netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netconf",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipnetconf",
+      "location": "ip/ipnetconf.c:238",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netconf show",
+        "network configuration netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "netconf",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipnetconf",
+      "location": "ip/ipnetconf.c:240",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "netconf show",
+        "network configuration netlink"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:628",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "identify",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:633",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "pids",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:636",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "exec",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:639",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:642",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:643",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:644",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "vrf",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipvrf",
+      "location": "ip/ipvrf.c:647",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "vrf show",
+        "Linux VRF and process bindings"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "sr",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_seg6",
+      "location": "ip/ipseg6.c:205",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "sr tunsrc show",
+        "SEG6 attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "sr",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_seg6",
+      "location": "ip/ipseg6.c:207",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "sr tunsrc show",
+        "SEG6 attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "sr",
+      "verb": "hmac",
+      "default": "usage",
+      "handler": "do_seg6",
+      "location": "ip/ipseg6.c:212",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "sr tunsrc show",
+        "SEG6 attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "sr",
+      "verb": "tunsrc",
+      "default": "usage",
+      "handler": "do_seg6",
+      "location": "ip/ipseg6.c:233",
+      "candidate": "refused",
+      "model": [
+        39
+      ],
+      "gap": [
+        "sr tunsrc show",
+        "SEG6 attributes"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1451",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "add",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1456",
+      "candidate": "refused",
+      "model": [
+        24
+      ],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "replace",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1459",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "delete",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1462",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "list",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1465",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1466",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "lst",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1467",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "get",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1470",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "flush",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1473",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "bucket",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1476",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "nexthop",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipnh",
+      "location": "ip/ipnexthop.c:1479",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "nexthop list",
+        "nexthop identifiers and groups"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mptcp",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_mptcp",
+      "location": "ip/ipmptcp.c:621",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mptcp endpoint show",
+        "MPTCP path manager"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mptcp",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_mptcp",
+      "location": "ip/ipmptcp.c:626",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mptcp endpoint show",
+        "MPTCP path manager"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mptcp",
+      "verb": "endpoint",
+      "default": "usage",
+      "handler": "do_mptcp",
+      "location": "ip/ipmptcp.c:632",
+      "candidate": "refused",
+      "model": [
+        37
+      ],
+      "gap": [
+        "mptcp endpoint show",
+        "MPTCP path manager"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mptcp",
+      "verb": "limits",
+      "default": "usage",
+      "handler": "do_mptcp",
+      "location": "ip/ipmptcp.c:654",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mptcp endpoint show",
+        "MPTCP path manager"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "mptcp",
+      "verb": "monitor",
+      "default": "usage",
+      "handler": "do_mptcp",
+      "location": "ip/ipmptcp.c:668",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "mptcp endpoint show",
+        "MPTCP path manager"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ioam",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_ioam6",
+      "location": "ip/ipioam6.c:269",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ioam namespace show",
+        "IOAM6 namespace schema"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ioam",
+      "verb": "help",
+      "default": "usage",
+      "handler": "do_ioam6",
+      "location": "ip/ipioam6.c:273",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ioam namespace show",
+        "IOAM6 namespace schema"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ioam",
+      "verb": "namespace",
+      "default": "usage",
+      "handler": "do_ioam6",
+      "location": "ip/ipioam6.c:278",
+      "candidate": "refused",
+      "model": [
+        38
+      ],
+      "gap": [
+        "ioam namespace show",
+        "IOAM6 namespace schema"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ioam",
+      "verb": "schema",
+      "default": "usage",
+      "handler": "do_ioam6",
+      "location": "ip/ipioam6.c:347",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ioam namespace show",
+        "IOAM6 namespace schema"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "ioam",
+      "verb": "monitor",
+      "default": "usage",
+      "handler": "do_ioam6",
+      "location": "ip/ipioam6.c:400",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "ioam namespace show",
+        "IOAM6 namespace schema"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "help",
+      "verb": "default",
+      "default": "usage",
+      "handler": "do_help",
+      "location": "ip/ip.c:78",
+      "candidate": "usage",
+      "model": [],
+      "gap": [
+        "link help",
+        "per-object usage and exit paths"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "stats",
+      "verb": "default",
+      "default": "show",
+      "handler": "do_ipstats",
+      "location": "ip/ipstats.c:1315",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "stats show group xstats",
+        "Linux groups and offload counters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "stats",
+      "verb": "help",
+      "default": "show",
+      "handler": "do_ipstats",
+      "location": "ip/ipstats.c:1321",
+      "candidate": "refused",
+      "model": [],
+      "gap": [
+        "stats show group xstats",
+        "Linux groups and offload counters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "stats",
+      "verb": "show",
+      "default": "show",
+      "handler": "do_ipstats",
+      "location": "ip/ipstats.c:1324",
+      "candidate": "partial",
+      "model": [],
+      "gap": [
+        "stats show group xstats",
+        "Linux groups and offload counters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    },
+    {
+      "name": "stats",
+      "verb": "set",
+      "default": "show",
+      "handler": "do_ipstats",
+      "location": "ip/ipstats.c:1330",
+      "candidate": "refused",
+      "model": [
+        28
+      ],
+      "gap": [
+        "stats show group xstats",
+        "Linux groups and offload counters"
+      ],
+      "strict_linux": "blocked",
+      "parameters": "incomplete",
+      "full_qualification": false
+    }
+  ],
+  "link_profiles": {
+    "amt": "iplink_amt.c:191",
+    "bareudp": "iplink_bareudp.c:147",
+    "batadv": "iplink_batadv.c:61",
+    "bond": "iplink_bond.c:959",
+    "bond_slave": "iplink_bond_slave.c:228",
+    "bridge": "iplink_bridge.c:1084",
+    "bridge_slave": "iplink_bridge_slave.c:491",
+    "can": "iplink_can.c:968",
+    "dsa": "iplink_dsa.c:63",
+    "dummy": "iplink_dummy.c:15",
+    "geneve": "iplink_geneve.c:426",
+    "gtp": "iplink_gtp.c:135",
+    "hsr": "iplink_hsr.c:180",
+    "ifb": "iplink_ifb.c:15",
+    "ipoib": "iplink_ipoib.c:136",
+    "ipvlan": "iplink_ipvlan.c:116",
+    "ipvtap": "iplink_ipvlan.c:124",
+    "macvlan": "iplink_macvlan.c:316",
+    "macvtap": "iplink_macvlan.c:324",
+    "netdevsim": "iplink_netdevsim.c:15",
+    "netkit": "iplink_netkit.c:228",
+    "nlmon": "iplink_nlmon.c:15",
+    "ovpn": "iplink_ovpn.c:87",
+    "rmnet": "iplink_rmnet.c:192",
+    "team": "iplink_team.c:21",
+    "team_slave": "iplink_team.c:24",
+    "vcan": "iplink_vcan.c:15",
+    "virt_wifi": "iplink_virt_wifi.c:23",
+    "vlan": "iplink_vlan.c:271",
+    "vrf": "iplink_vrf.c:88",
+    "vrf_slave": "iplink_vrf.c:96",
+    "vxcan": "iplink_vxcan.c:81",
+    "vxlan": "iplink_vxlan.c:659",
+    "wwan": "iplink_wwan.c:67",
+    "macsec": "ipmacsec.c:1536",
+    "tun": "iptuntap.c:560",
+    "gre": "link_gre.c:555",
+    "gretap": "link_gre.c:563",
+    "erspan": "link_gre.c:571",
+    "ip6gre": "link_gre6.c:613",
+    "ip6gretap": "link_gre6.c:621",
+    "ip6erspan": "link_gre6.c:629",
+    "ip6tnl": "link_ip6tnl.c:456",
+    "ipip": "link_iptnl.c:479",
+    "sit": "link_iptnl.c:487",
+    "veth": "link_veth.c:78",
+    "vti": "link_vti.c:208",
+    "vti6": "link_vti6.c:210",
+    "xfrm": "link_xfrm.c:96"
+  },
+  "manual_sections": {
+    "ip-addrlabel.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        24,
+        ".SH \"DESCRIPTION\""
+      ],
+      [
+        29,
+        ".SS ip addrlabel add - add an address label"
+      ],
+      [
+        40,
+        ".SS ip addrlabel del - delete an address label"
+      ],
+      [
+        46,
+        ".SS ip addrlabel list - list address labels"
+      ],
+      [
+        48,
+        ".SS ip addrlabel flush - flush address labels"
+      ],
+      [
+        51,
+        ".SH SEE ALSO"
+      ],
+      [
+        55,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-fou.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        6,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        67,
+        ".SH DESCRIPTION"
+      ],
+      [
+        101,
+        ".SH EXAMPLES"
+      ],
+      [
+        103,
+        ".SS Configure a FOU receive port for GRE bound to 7777"
+      ],
+      [
+        107,
+        ".SS Configure a FOU receive port for IPIP bound to 8888"
+      ],
+      [
+        111,
+        ".SS Configure a GUE receive port bound to 9999"
+      ],
+      [
+        115,
+        ".SS Delete the GUE receive port bound to 9999"
+      ],
+      [
+        118,
+        ".SS Configure a FOU receive port for GRE bound to 1.2.3.4:7777"
+      ],
+      [
+        122,
+        ".SH SEE ALSO"
+      ],
+      [
+        125,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-gue.8": [],
+    "ip-ioam.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH SYNOPSIS"
+      ],
+      [
+        55,
+        ".SH DESCRIPTION"
+      ],
+      [
+        64,
+        ".SH EXAMPLES"
+      ],
+      [
+        66,
+        ".SS Configure an IOAM namespace (ID = 1) with both data (32 bits) and wide data (64 bits)"
+      ],
+      [
+        70,
+        ".SS Link an existing IOAM schema (ID = 7) to an existing IOAM namespace (ID = 1)"
+      ],
+      [
+        73,
+        ".SH SEE ALSO"
+      ],
+      [
+        76,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-l2tp.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        97,
+        ".SH DESCRIPTION"
+      ],
+      [
+        157,
+        ".SS ip l2tp add tunnel - add a new tunnel"
+      ],
+      [
+        220,
+        ".SS ip l2tp del tunnel - destroy a tunnel"
+      ],
+      [
+        225,
+        ".SS ip l2tp show tunnel - show information about tunnels"
+      ],
+      [
+        230,
+        ".SS ip l2tp add session - add a new session to a tunnel"
+      ],
+      [
+        282,
+        ".SS ip l2tp del session - destroy a session"
+      ],
+      [
+        289,
+        ".SS ip l2tp show session - show information about sessions"
+      ],
+      [
+        298,
+        ".SH EXAMPLES"
+      ],
+      [
+        300,
+        ".SS Setup L2TP tunnels and sessions"
+      ],
+      [
+        321,
+        ".SS Configure as IP interfaces"
+      ],
+      [
+        336,
+        ".SS Configure as bridged interfaces"
+      ],
+      [
+        392,
+        ".SH INTEROPERABILITY"
+      ],
+      [
+        408,
+        ".SH SEE ALSO"
+      ],
+      [
+        411,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-macsec.8": [
+      [
+        2,
+        ".SH NAME"
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        88,
+        ".SH DESCRIPTION"
+      ],
+      [
+        97,
+        ".SH EXAMPLES"
+      ],
+      [
+        99,
+        ".SS Create a MACsec device on link eth0 (offload is disabled by default)"
+      ],
+      [
+        103,
+        ".SS Configure a secure association on that device"
+      ],
+      [
+        107,
+        ".SS Configure a receive channel"
+      ],
+      [
+        111,
+        ".SS Configure a receive association"
+      ],
+      [
+        115,
+        ".SS Display MACsec configuration"
+      ],
+      [
+        119,
+        ".SS Configure offloading on an interface"
+      ],
+      [
+        123,
+        ".SS Configure offloading upon MACsec device creation"
+      ],
+      [
+        127,
+        ".SH EXTENDED PACKET NUMBER EXAMPLES"
+      ],
+      [
+        129,
+        ".SS Create a MACsec device on link eth0 with enabled extended packet number (offload is disabled by default)"
+      ],
+      [
+        133,
+        ".SS Configure a secure association on that device"
+      ],
+      [
+        137,
+        ".SS Configure a receive channel"
+      ],
+      [
+        141,
+        ".SS Configure a receive association"
+      ],
+      [
+        145,
+        ".SS Display MACsec configuration"
+      ],
+      [
+        150,
+        ".SH NOTES"
+      ],
+      [
+        159,
+        ".SH EXTENDED PACKET NUMBER NOTES"
+      ],
+      [
+        181,
+        ".SH SEE ALSO"
+      ],
+      [
+        185,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-maddress.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        24,
+        ".SH DESCRIPTION"
+      ],
+      [
+        28,
+        ".SS ip maddress show - list multicast addresses"
+      ],
+      [
+        54,
+        ".SH SEE ALSO"
+      ],
+      [
+        58,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-monitor.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        21,
+        ".SH OPTIONS"
+      ],
+      [
+        34,
+        ".SH DESCRIPTION"
+      ],
+      [
+        127,
+        ".SH SEE ALSO"
+      ],
+      [
+        131,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-mptcp.8": [
+      [
+        3,
+        ".SH \"NAME\""
+      ],
+      [
+        5,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        102,
+        ".SH DESCRIPTION"
+      ],
+      [
+        276,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-mroute.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        19,
+        ".SH DESCRIPTION"
+      ],
+      [
+        34,
+        ".SS ip mroute show - list mroute cache entries"
+      ],
+      [
+        53,
+        ".SH SEE ALSO"
+      ],
+      [
+        57,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-neighbour.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        55,
+        ".SH DESCRIPTION"
+      ],
+      [
+        288,
+        ".SH EXAMPLES"
+      ],
+      [
+        306,
+        ".SH SEE ALSO"
+      ],
+      [
+        310,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-netconf.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        13,
+        ".SH DESCRIPTION"
+      ],
+      [
+        25,
+        ".SS ip netconf show - display network parameters"
+      ],
+      [
+        31,
+        ".SH SEE ALSO"
+      ],
+      [
+        35,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-nexthop.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        111,
+        ".SH DESCRIPTION"
+      ],
+      [
+        288,
+        ".SH EXAMPLES"
+      ],
+      [
+        337,
+        ".SH SEE ALSO"
+      ],
+      [
+        341,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-ntable.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        63,
+        ".SH DESCRIPTION"
+      ],
+      [
+        67,
+        ".SS ip ntable show - list the ip neighbour tables"
+      ],
+      [
+        79,
+        ".SS ip ntable change - modify table parameter"
+      ],
+      [
+        90,
+        ".SH EXAMPLES"
+      ],
+      [
+        103,
+        ".SH SEE ALSO"
+      ],
+      [
+        107,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-sr.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH SYNOPSIS"
+      ],
+      [
+        29,
+        ".SH DESCRIPTION"
+      ],
+      [
+        53,
+        ".SH EXAMPLES"
+      ],
+      [
+        55,
+        ".SS Configure an HMAC mapping for key ID 42 and hashing algorithm SHA-256"
+      ],
+      [
+        59,
+        ".SS Set the tunnel source address to 2001:db8::1"
+      ],
+      [
+        62,
+        ".SH SEE ALSO"
+      ],
+      [
+        66,
+        ".SH BUGS"
+      ],
+      [
+        69,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-stats.8": [
+      [
+        2,
+        ".SH NAME"
+      ],
+      [
+        4,
+        ".SH SYNOPSIS"
+      ],
+      [
+        31,
+        ".SH DESCRIPTION"
+      ],
+      [
+        189,
+        ".SH EXAMPLES"
+      ],
+      [
+        208,
+        ".SH SEE ALSO"
+      ],
+      [
+        213,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-tcp_metrics.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        29,
+        ".SH \"DESCRIPTION\""
+      ],
+      [
+        43,
+        ".SS ip tcp_metrics show - show cached entries"
+      ],
+      [
+        88,
+        ".SS ip tcp_metrics delete - delete single entry"
+      ],
+      [
+        94,
+        ".SS ip tcp_metrics flush - flush entries"
+      ],
+      [
+        101,
+        ".SH \"EXAMPLES\""
+      ],
+      [
+        138,
+        ".SH SEE ALSO"
+      ],
+      [
+        142,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-token.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        32,
+        ".SH \"DESCRIPTION\""
+      ],
+      [
+        43,
+        ".SS ip token set - set an interface token"
+      ],
+      [
+        52,
+        ".SS ip token del - delete an interface token"
+      ],
+      [
+        58,
+        ".SS ip token get - get the interface token from the kernel"
+      ],
+      [
+        66,
+        ".SS ip token list - list all interface tokens"
+      ],
+      [
+        70,
+        ".SH SEE ALSO"
+      ],
+      [
+        74,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-tunnel.8": [
+      [
+        2,
+        ".SH \"NAME\""
+      ],
+      [
+        4,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        87,
+        ".SH DESCRIPTION"
+      ],
+      [
+        276,
+        ".SH SEE ALSO"
+      ],
+      [
+        280,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-vrf.8": [
+      [
+        2,
+        ".SH NAME"
+      ],
+      [
+        4,
+        ".SH SYNOPSIS"
+      ],
+      [
+        31,
+        ".SH DESCRIPTION"
+      ],
+      [
+        118,
+        ".SH CAVEATS"
+      ],
+      [
+        123,
+        ".SH EXAMPLES"
+      ],
+      [
+        130,
+        ".SH SEE ALSO"
+      ],
+      [
+        138,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip-xfrm.8": [
+      [
+        3,
+        ".SH \"NAME\""
+      ],
+      [
+        5,
+        ".SH \"SYNOPSIS\""
+      ],
+      [
+        454,
+        ".SH DESCRIPTION"
+      ],
+      [
+        780,
+        ".SH AUTHOR"
+      ]
+    ],
+    "ip.8": [
+      [
+        2,
+        ".SH NAME"
+      ],
+      [
+        4,
+        ".SH SYNOPSIS"
+      ],
+      [
+        57,
+        ".SH OPTIONS"
+      ],
+      [
+        246,
+        ".SH IP - COMMAND SYNTAX"
+      ],
+      [
+        395,
+        ".SH ENVIRONMENT"
+      ],
+      [
+        407,
+        ".SH EXIT STATUS"
+      ],
+      [
+        411,
+        ".SH \"EXAMPLES\""
+      ],
+      [
+        438,
+        ".SH HISTORY"
+      ],
+      [
+        441,
+        ".SH SEE ALSO"
+      ],
+      [
+        469,
+        ".SH REPORTING BUGS"
+      ],
+      [
+        475,
+        ".SH AUTHOR"
+      ]
+    ]
+  },
+  "upstream_tests": {
+    "testsuite/tests/ip/link/add_type_bareudp.t": [
+      8,
+      10,
+      16,
+      22,
+      24,
+      30,
+      36,
+      38,
+      44,
+      50,
+      52,
+      58,
+      64,
+      66,
+      72,
+      78,
+      80,
+      86
+    ],
+    "testsuite/tests/ip/link/add_type_xfrm.t": [
+      11,
+      13,
+      17
+    ],
+    "testsuite/tests/ip/link/new_link.t": [
+      9,
+      11,
+      15
+    ],
+    "testsuite/tests/ip/link/show_bond_slave_lacp_state.t": [
+      10
+    ],
+    "testsuite/tests/ip/link/show_dev_wo_vf_rate.t": [
+      6
+    ],
+    "testsuite/tests/ip/neigh/basic.t": [
+      8,
+      9,
+      10,
+      12
+    ],
+    "testsuite/tests/ip/netns/set_nsid.t": [
+      10,
+      11,
+      13,
+      16,
+      19,
+      22
+    ],
+    "testsuite/tests/ip/netns/set_nsid_batch.t": [
+      14,
+      18
+    ],
+    "testsuite/tests/ip/route/add_default_route.t": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      19,
+      20,
+      24,
+      25,
+      26,
+      30,
+      31,
+      35
+    ],
+    "testsuite/tests/ip/rule/dsfield.t": [
+      7,
+      8,
+      11,
+      13,
+      14,
+      17,
+      19,
+      20,
+      23,
+      25,
+      26,
+      29
+    ],
+    "testsuite/tests/ip/tunnel/add_tunnel.t": [
+      19,
+      20,
+      22,
+      23
+    ]
+  },
+  "missing_granularity": [
+    "nested selectors",
+    "build variants",
+    "netlink attributes",
+    "capability effects",
+    "raw Linux errno and signal paths",
+    "all render permutations"
+  ]
+}

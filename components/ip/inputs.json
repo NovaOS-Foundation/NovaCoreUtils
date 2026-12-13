@@ -1,0 +1,21 @@
+{
+  "product": "ip",
+  "target": "aarch64-apple-darwin",
+  "packager": "Packaged by NovaOS",
+  "copyright": "Copyright (C) 2026 NovaOS",
+  "contribution": "Written by Thierry Andreu-Ascensio with Codex",
+  "base": "7567578be3fe83a901bb76f8bc2b4da7ae563436",
+  "upstream": "iproute2",
+  "release": "7.3.0",
+  "tag": "ec088debc4a68edf88a895592c5d8f3475a587c8",
+  "tag_signed": false,
+  "commit": "19d1276f766daa458fb55096edb38818a7d19606",
+  "tree": "2f5a704298337269ebfcf280af82c5972586eb32",
+  "source": "https://cdn.kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz",
+  "archive_sha256": "5c1789d290bba048a6135ed1ab81b0402dd0fb528d1f1421765c42b1fc3d6289",
+  "pgpkeys_commit": "0870076e5050b2ca0c4fe3d69ffb6a3c3fc0c53d",
+  "tar_signer": "110B8614708F62B83DD19F23F028172EC6AEB2B3",
+  "checksum_signer": "B8868C80BA62A1FFFAF5FDA9632D3A06589DA6B1",
+  "licence": "GPL-2.0-or-later",
+  "files": "upstream/files.json"
+}

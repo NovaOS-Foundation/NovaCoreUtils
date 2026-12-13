@@ -1,0 +1,545 @@
+{
+  "transitions": [
+    {
+      "command": "link add dev mock0 type dummy index 57",
+      "before": "594e625c3c4d22d8044623b14ccda47f911d55ee086acecc7e8ee27472290dfc",
+      "after": "094f03dc2725be0935c612f792294ae38c6a6e568c4f3fb8acd945d99e95aa69",
+      "result": "ok"
+    },
+    {
+      "command": "link add dev mock0 type dummy",
+      "before": "094f03dc2725be0935c612f792294ae38c6a6e568c4f3fb8acd945d99e95aa69",
+      "after": "094f03dc2725be0935c612f792294ae38c6a6e568c4f3fb8acd945d99e95aa69",
+      "result": "exists"
+    },
+    {
+      "command": "link add mock1 type bridge index 9000",
+      "before": "094f03dc2725be0935c612f792294ae38c6a6e568c4f3fb8acd945d99e95aa69",
+      "after": "80505df49648c9f6a8d989d46f6ac2c807a3bd9a6d1993b83b03349f684cc080",
+      "result": "ok"
+    },
+    {
+      "command": "link add mock2 type dummy index 57",
+      "before": "80505df49648c9f6a8d989d46f6ac2c807a3bd9a6d1993b83b03349f684cc080",
+      "after": "80505df49648c9f6a8d989d46f6ac2c807a3bd9a6d1993b83b03349f684cc080",
+      "result": "index"
+    },
+    {
+      "command": "link set mock0 up mtu 1400 master mock1",
+      "before": "80505df49648c9f6a8d989d46f6ac2c807a3bd9a6d1993b83b03349f684cc080",
+      "after": "37131c7bf6570e9431f0e89571225d3345af4bae6c95ff40fc899fa454e9800d",
+      "result": "ok"
+    },
+    {
+      "command": "link set mock0 down mtu 4294967296",
+      "before": "37131c7bf6570e9431f0e89571225d3345af4bae6c95ff40fc899fa454e9800d",
+      "after": "37131c7bf6570e9431f0e89571225d3345af4bae6c95ff40fc899fa454e9800d",
+      "result": "range"
+    },
+    {
+      "command": "route add default via 192.0.2.2 dev mock0",
+      "before": "37131c7bf6570e9431f0e89571225d3345af4bae6c95ff40fc899fa454e9800d",
+      "after": "37131c7bf6570e9431f0e89571225d3345af4bae6c95ff40fc899fa454e9800d",
+      "result": "unreachable"
+    },
+    {
+      "command": "address add 192.0.2.1/24 dev mock0",
+      "before": "37131c7bf6570e9431f0e89571225d3345af4bae6c95ff40fc899fa454e9800d",
+      "after": "30d685ff6c8fd6b4bb6e40a82fb2fc96b992c292c20fafca790e158fbf5ac559",
+      "result": "ok"
+    },
+    {
+      "command": "address add 2001:db8::1/64 dev mock0 valid_lft 60 preferred_lft 61",
+      "before": "30d685ff6c8fd6b4bb6e40a82fb2fc96b992c292c20fafca790e158fbf5ac559",
+      "after": "30d685ff6c8fd6b4bb6e40a82fb2fc96b992c292c20fafca790e158fbf5ac559",
+      "result": "lifetime"
+    },
+    {
+      "command": "address add 2001:db8::1/64 dev mock0 valid_lft 60 preferred_lft 59",
+      "before": "30d685ff6c8fd6b4bb6e40a82fb2fc96b992c292c20fafca790e158fbf5ac559",
+      "after": "b78b36455bdaf36e4bd9e359ed063904906c8666a550337f16dbefa4f5d2689b",
+      "result": "ok"
+    },
+    {
+      "command": "address replace 192.0.2.1/24 dev mock0 scope link",
+      "before": "b78b36455bdaf36e4bd9e359ed063904906c8666a550337f16dbefa4f5d2689b",
+      "after": "9ecdbd7e0eb3d3b4b70e661bc41bf49376c4c2e0f2112ce61a9003b454c9c37f",
+      "result": "ok"
+    },
+    {
+      "command": "address change 192.0.2.3/24 dev mock0",
+      "before": "9ecdbd7e0eb3d3b4b70e661bc41bf49376c4c2e0f2112ce61a9003b454c9c37f",
+      "after": "9ecdbd7e0eb3d3b4b70e661bc41bf49376c4c2e0f2112ce61a9003b454c9c37f",
+      "result": "absent"
+    },
+    {
+      "command": "route add default via 192.0.2.2 dev mock0 metric 1",
+      "before": "9ecdbd7e0eb3d3b4b70e661bc41bf49376c4c2e0f2112ce61a9003b454c9c37f",
+      "after": "fb7ba2ab4563b1461ca47f11f2afdde04756552f4cfcacaf2d69d42c48209bf8",
+      "result": "ok"
+    },
+    {
+      "command": "route add default via 2001:db8::2 dev mock0 metric 2",
+      "before": "fb7ba2ab4563b1461ca47f11f2afdde04756552f4cfcacaf2d69d42c48209bf8",
+      "after": "a2db0ecbb6cf4317a6c7247b5577ff2bc9d9e1c759cd37aac05298483e2dead2",
+      "result": "ok"
+    },
+    {
+      "command": "route add 203.0.113.0/24 via 2001:db8::2 dev mock0",
+      "before": "a2db0ecbb6cf4317a6c7247b5577ff2bc9d9e1c759cd37aac05298483e2dead2",
+      "after": "a2db0ecbb6cf4317a6c7247b5577ff2bc9d9e1c759cd37aac05298483e2dead2",
+      "result": "family"
+    },
+    {
+      "command": "route add 203.0.113.0/24 dev mock0 metric 7",
+      "before": "a2db0ecbb6cf4317a6c7247b5577ff2bc9d9e1c759cd37aac05298483e2dead2",
+      "after": "821663b55785d1d940ef57adfd60bf2ec893b40b078384c88c208e4318c5b4c1",
+      "result": "ok"
+    },
+    {
+      "command": "route add 203.0.113.0/24 dev mock0 metric 2",
+      "before": "821663b55785d1d940ef57adfd60bf2ec893b40b078384c88c208e4318c5b4c1",
+      "after": "3cf6c41d1aab29f3db0b1a72b5eae963273ebc4741de69059b275c6838e02795",
+      "result": "ok"
+    },
+    {
+      "command": "neighbor add 192.0.2.2 lladdr 02:00:00:00:00:01 dev mock0",
+      "before": "3cf6c41d1aab29f3db0b1a72b5eae963273ebc4741de69059b275c6838e02795",
+      "after": "4fb5b7523e7beae85f76ea49bd3d6cedac9ca0132e4c4fcf963191a1d72c0073",
+      "result": "ok"
+    },
+    {
+      "command": "neighbor change 192.0.2.2 nud stale dev mock0",
+      "before": "4fb5b7523e7beae85f76ea49bd3d6cedac9ca0132e4c4fcf963191a1d72c0073",
+      "after": "897ba8293a2c71f420b369e062ee2cc4b40998ea5921282cf8c91c0884d458ca",
+      "result": "ok"
+    },
+    {
+      "command": "neighbor replace 192.0.2.2 nud invalid dev mock0",
+      "before": "897ba8293a2c71f420b369e062ee2cc4b40998ea5921282cf8c91c0884d458ca",
+      "after": "897ba8293a2c71f420b369e062ee2cc4b40998ea5921282cf8c91c0884d458ca",
+      "result": "nud"
+    },
+    {
+      "command": "neighbor flush dev mock0",
+      "before": "897ba8293a2c71f420b369e062ee2cc4b40998ea5921282cf8c91c0884d458ca",
+      "after": "e2228242529d61a346b8310de3836162e499f9147ff714dda0223429763d8ebe",
+      "result": "ok"
+    },
+    {
+      "command": "maddress add 01:00:5e:00:00:01 dev mock0",
+      "before": "e2228242529d61a346b8310de3836162e499f9147ff714dda0223429763d8ebe",
+      "after": "1164a04cc4af250892bf6df3086a1976907408251a2c0384579a450782c5498f",
+      "result": "ok"
+    },
+    {
+      "command": "rule add priority 12 from 192.0.2.0/24 table 25",
+      "before": "1164a04cc4af250892bf6df3086a1976907408251a2c0384579a450782c5498f",
+      "after": "63f4352c79d27a969413bf1555dcba33c1d9893a659b434de4dae74d76054738",
+      "result": "ok"
+    },
+    {
+      "command": "mrule add priority 17 from 192.0.2.0/24 table 28",
+      "before": "63f4352c79d27a969413bf1555dcba33c1d9893a659b434de4dae74d76054738",
+      "after": "cdd63c3f2f85e60d2492cb0cc061f20af034c8cb307026d5e25663dfad875eb0",
+      "result": "ok"
+    },
+    {
+      "command": "nexthop add id 9 via 192.0.2.2 dev mock0",
+      "before": "cdd63c3f2f85e60d2492cb0cc061f20af034c8cb307026d5e25663dfad875eb0",
+      "after": "1c588391e4313cac009bf87abee6e874fec320234dc1e013ec5f1b6f81bef469",
+      "result": "ok"
+    },
+    {
+      "command": "token set ::42 dev mock0",
+      "before": "1c588391e4313cac009bf87abee6e874fec320234dc1e013ec5f1b6f81bef469",
+      "after": "59a723b71c308f36195d455dc937469288d724272e279c67ad55f59219aecb23",
+      "result": "ok"
+    },
+    {
+      "command": "addrlabel add prefix 2001:db8::/32 label 42",
+      "before": "59a723b71c308f36195d455dc937469288d724272e279c67ad55f59219aecb23",
+      "after": "9e9121f8d60490ea51c3696953b4fad3624c110ef545a1e8e5a85854ab674603",
+      "result": "ok"
+    },
+    {
+      "command": "ntable change arp_cache dev mock0 gc_thresh1 32",
+      "before": "9e9121f8d60490ea51c3696953b4fad3624c110ef545a1e8e5a85854ab674603",
+      "after": "53f5a5a2ca5547e561272f634ea3da7bd3bd408e6a17bedc13f3ee7a1e270fb8",
+      "result": "ok"
+    },
+    {
+      "command": "stats set dev mock0 l3_stats on",
+      "before": "53f5a5a2ca5547e561272f634ea3da7bd3bd408e6a17bedc13f3ee7a1e270fb8",
+      "after": "35c935594dbf3d8597c40d6252f9deabf9cfa90895b901533f3f46f3682e85ff",
+      "result": "ok"
+    },
+    {
+      "command": "netns add mock",
+      "before": "35c935594dbf3d8597c40d6252f9deabf9cfa90895b901533f3f46f3682e85ff",
+      "after": "e007e4febd039dc61c09de387bbe600fc5a6401906767a53d8b00d14b913cedf",
+      "result": "ok"
+    },
+    {
+      "command": "netns delete mock",
+      "before": "e007e4febd039dc61c09de387bbe600fc5a6401906767a53d8b00d14b913cedf",
+      "after": "de9b19a99f916a51b69eac70fa5c992cc14cb8d9850de1cb24567251de334f83",
+      "result": "ok"
+    },
+    {
+      "command": "fou add port 7777 ipproto 47",
+      "before": "de9b19a99f916a51b69eac70fa5c992cc14cb8d9850de1cb24567251de334f83",
+      "after": "2057ed8cf1e00fe92381ea571b59b3ffdcf7bebfdd700616f66339439ddd5a6e",
+      "result": "ok"
+    },
+    {
+      "command": "fou delete port 7777",
+      "before": "2057ed8cf1e00fe92381ea571b59b3ffdcf7bebfdd700616f66339439ddd5a6e",
+      "after": "cbcb6406d098bec7cea6ee3195f97b5906f3857ce0573030d436a84536ec0a67",
+      "result": "ok"
+    },
+    {
+      "command": "ila add loc_match 1:2:3:4 loc 2:3:4:5",
+      "before": "cbcb6406d098bec7cea6ee3195f97b5906f3857ce0573030d436a84536ec0a67",
+      "after": "e77903723c74797541678212abf26c74039695ef9a0771a805b6f80fc8424572",
+      "result": "ok"
+    },
+    {
+      "command": "tunnel add mock2 mode gre local 192.0.2.1 remote 192.0.2.2",
+      "before": "e77903723c74797541678212abf26c74039695ef9a0771a805b6f80fc8424572",
+      "after": "8660d77702a85a78a81f2cff19189a9c31421a673b78843639281126b96a002d",
+      "result": "ok"
+    },
+    {
+      "command": "tuntap add dev mock3 mode tun",
+      "before": "8660d77702a85a78a81f2cff19189a9c31421a673b78843639281126b96a002d",
+      "after": "778e236f5ed4a7a439a4ca2896844605c86e2b1b4aafd016b7893c1e8d47c2c7",
+      "result": "ok"
+    },
+    {
+      "command": "l2tp add tunnel tunnel_id 2 peer_tunnel_id 3 encap ip local 192.0.2.1 remote 192.0.2.2",
+      "before": "778e236f5ed4a7a439a4ca2896844605c86e2b1b4aafd016b7893c1e8d47c2c7",
+      "after": "cb2f5c7e2ff1fc0d3fd2632d7e2e8da9e2a73caee9d1ef2e4c35295b842f047a",
+      "result": "ok"
+    },
+    {
+      "command": "mptcp endpoint add 192.0.2.1 id 9 dev mock0",
+      "before": "cb2f5c7e2ff1fc0d3fd2632d7e2e8da9e2a73caee9d1ef2e4c35295b842f047a",
+      "after": "d99de40afb75e2049287fe3e94911801467d219aaf8a47987e9dc2f8bf320f3e",
+      "result": "ok"
+    },
+    {
+      "command": "ioam namespace add 42 data 1",
+      "before": "d99de40afb75e2049287fe3e94911801467d219aaf8a47987e9dc2f8bf320f3e",
+      "after": "d52c2ca05eef2d0c7bc0df410e533bf57663c5e772ab697b6b1ecdc2b1c30c7f",
+      "result": "ok"
+    },
+    {
+      "command": "sr tunsrc set 2001:db8::1",
+      "before": "d52c2ca05eef2d0c7bc0df410e533bf57663c5e772ab697b6b1ecdc2b1c30c7f",
+      "after": "3592c350db98e2f71314bb3494559ceb625321255ad50e3e3f9d704e3a161f6f",
+      "result": "ok"
+    },
+    {
+      "command": "tcpmetrics flush",
+      "before": "3592c350db98e2f71314bb3494559ceb625321255ad50e3e3f9d704e3a161f6f",
+      "after": "f35a1f8a1c335b759725a4b0da672c67f1a6e2818986cf49f0f62353df4e4666",
+      "result": "ok"
+    },
+    {
+      "command": "macsec add secure0 rx sci 17 on",
+      "before": "f35a1f8a1c335b759725a4b0da672c67f1a6e2818986cf49f0f62353df4e4666",
+      "after": "1c05ae72ee90d016808855fb989ef3b888d97defe7819dffa56e98e0393dba8b",
+      "result": "ok"
+    },
+    {
+      "command": "macsec set secure0 rx sci 17 off",
+      "before": "1c05ae72ee90d016808855fb989ef3b888d97defe7819dffa56e98e0393dba8b",
+      "after": "caa94715571d0b910e6afb8b34247dbf5d2c7d3384d42a3ae048c87d6ac5e8c8",
+      "result": "ok"
+    },
+    {
+      "command": "macsec delete secure0 rx sci 17",
+      "before": "caa94715571d0b910e6afb8b34247dbf5d2c7d3384d42a3ae048c87d6ac5e8c8",
+      "after": "77d9c01894865ef24ae455a211ebbaca197315b3bfdce12e8a7a546cd23d879d",
+      "result": "ok"
+    },
+    {
+      "command": "macsec add secure0 rx sci 18446744073709551616",
+      "before": "77d9c01894865ef24ae455a211ebbaca197315b3bfdce12e8a7a546cd23d879d",
+      "after": "77d9c01894865ef24ae455a211ebbaca197315b3bfdce12e8a7a546cd23d879d",
+      "result": "range"
+    },
+    {
+      "command": "xfrm policy add dir in src 192.0.2.0/24 dst 198.51.100.0/24 action block",
+      "before": "77d9c01894865ef24ae455a211ebbaca197315b3bfdce12e8a7a546cd23d879d",
+      "after": "bd86987ea6ad46be7e5bb95218618461e9d88dd9ac1a927fc9fee1c5e0be21f0",
+      "result": "ok"
+    },
+    {
+      "command": "xfrm policy delete dir in src 192.0.2.0/24 dst 198.51.100.0/24",
+      "before": "bd86987ea6ad46be7e5bb95218618461e9d88dd9ac1a927fc9fee1c5e0be21f0",
+      "after": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "result": "ok"
+    },
+    {
+      "command": "xfrm policy add dir out src 192.0.2.0/24 dst 2001:db8::/32",
+      "before": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "after": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "result": "family"
+    },
+    {
+      "command": "fou add port 65536 ipproto 47",
+      "before": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "after": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "result": "range"
+    },
+    {
+      "command": "ioam namespace add 65536",
+      "before": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "after": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "result": "range"
+    },
+    {
+      "command": "nexthop add id 2 via 192.0.2.1 dev gone",
+      "before": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "after": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "result": "device"
+    },
+    {
+      "command": "link delete dev mock0",
+      "before": "9c7d62128f72a3f080f3a8f090ec9af17eeb562ed5858fd588a7e6ba41bc2e99",
+      "after": "6ff473ea62761f7b6a6548b09694510eb987b10234c8ca07fc1df119f8bcd47c",
+      "result": "ok"
+    },
+    {
+      "command": "link add mock0 type dummy index 57",
+      "before": "6ff473ea62761f7b6a6548b09694510eb987b10234c8ca07fc1df119f8bcd47c",
+      "after": "abe366983541df8dca0d45ddfe5574dc1c5ae541252a1e0f604f5bcd8872e3e5",
+      "result": "ok"
+    },
+    {
+      "command": "link set mock0 up",
+      "before": "abe366983541df8dca0d45ddfe5574dc1c5ae541252a1e0f604f5bcd8872e3e5",
+      "after": "4f9737ec9f75ea0e933572547676cfb82eff62ae4384cfc1812c4842d66058be",
+      "result": "ok"
+    },
+    {
+      "command": "link delete gone",
+      "before": "4f9737ec9f75ea0e933572547676cfb82eff62ae4384cfc1812c4842d66058be",
+      "after": "4f9737ec9f75ea0e933572547676cfb82eff62ae4384cfc1812c4842d66058be",
+      "result": "device"
+    },
+    {
+      "command": "link set mock0 up",
+      "before": "4f9737ec9f75ea0e933572547676cfb82eff62ae4384cfc1812c4842d66058be",
+      "after": "3303d4481dadbd1fac011111402672ea9ec4b57408f07cd1cad99b4c7d38314b",
+      "result": "ok"
+    },
+    {
+      "command": "link delete gone",
+      "before": "3303d4481dadbd1fac011111402672ea9ec4b57408f07cd1cad99b4c7d38314b",
+      "after": "3303d4481dadbd1fac011111402672ea9ec4b57408f07cd1cad99b4c7d38314b",
+      "result": "device"
+    },
+    {
+      "command": "link set mock0 down",
+      "before": "3303d4481dadbd1fac011111402672ea9ec4b57408f07cd1cad99b4c7d38314b",
+      "after": "baa8b4b304e2aa17088435fafa279306126c833a0ed1bf295541956a8de5a7e4",
+      "result": "ok"
+    },
+    {
+      "command": "vrf exec mock false",
+      "before": "baa8b4b304e2aa17088435fafa279306126c833a0ed1bf295541956a8de5a7e4",
+      "after": "baa8b4b304e2aa17088435fafa279306126c833a0ed1bf295541956a8de5a7e4",
+      "result": "unmodeled"
+    },
+    {
+      "command": "netns exec mock false",
+      "before": "baa8b4b304e2aa17088435fafa279306126c833a0ed1bf295541956a8de5a7e4",
+      "after": "baa8b4b304e2aa17088435fafa279306126c833a0ed1bf295541956a8de5a7e4",
+      "result": "namespace"
+    }
+  ],
+  "views": [
+    "vrf show",
+    "mroute show dev mock0",
+    "netconf show dev mock0"
+  ],
+  "events": [
+    [
+      "link",
+      "add"
+    ],
+    [
+      "link",
+      "add"
+    ],
+    [
+      "link",
+      "set"
+    ],
+    [
+      "address",
+      "add"
+    ],
+    [
+      "address",
+      "add"
+    ],
+    [
+      "address",
+      "replace"
+    ],
+    [
+      "route",
+      "add"
+    ],
+    [
+      "route",
+      "add"
+    ],
+    [
+      "route",
+      "add"
+    ],
+    [
+      "route",
+      "add"
+    ],
+    [
+      "neighbor",
+      "add"
+    ],
+    [
+      "neighbor",
+      "change"
+    ],
+    [
+      "neighbor",
+      "flush"
+    ],
+    [
+      "maddress",
+      "add"
+    ],
+    [
+      "rule",
+      "add"
+    ],
+    [
+      "mrule",
+      "add"
+    ],
+    [
+      "nexthop",
+      "add"
+    ],
+    [
+      "token",
+      "set"
+    ],
+    [
+      "addrlabel",
+      "add"
+    ],
+    [
+      "ntable",
+      "change"
+    ],
+    [
+      "stats",
+      "set"
+    ],
+    [
+      "netns",
+      "add"
+    ],
+    [
+      "netns",
+      "delete"
+    ],
+    [
+      "fou",
+      "add"
+    ],
+    [
+      "fou",
+      "delete"
+    ],
+    [
+      "ila",
+      "add"
+    ],
+    [
+      "tunnel",
+      "add"
+    ],
+    [
+      "tuntap",
+      "add"
+    ],
+    [
+      "l2tp",
+      "add"
+    ],
+    [
+      "mptcp",
+      "add"
+    ],
+    [
+      "ioam",
+      "add"
+    ],
+    [
+      "sr",
+      "set"
+    ],
+    [
+      "tcpmetrics",
+      "flush"
+    ],
+    [
+      "macsec",
+      "add"
+    ],
+    [
+      "macsec",
+      "set"
+    ],
+    [
+      "macsec",
+      "delete"
+    ],
+    [
+      "xfrm",
+      "add"
+    ],
+    [
+      "xfrm",
+      "delete"
+    ],
+    [
+      "link",
+      "delete"
+    ],
+    [
+      "link",
+      "add"
+    ],
+    [
+      "link",
+      "set"
+    ],
+    [
+      "link",
+      "set"
+    ],
+    [
+      "link",
+      "set"
+    ]
+  ],
+  "deadline": 3,
+  "interrupt": 2
+}

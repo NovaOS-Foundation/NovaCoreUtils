@@ -1,0 +1,1785 @@
+{
+  "objects": [
+    {
+      "name": "address",
+      "handler": "do_ipaddr",
+      "dispatch": 88,
+      "source": "ip/ipaddress.c",
+      "line": 2675,
+      "commands_file": "ip/ipaddress.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 2679
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 2681
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 2682
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 2684
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 2686
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 2688
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 2688
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 2689
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 2691
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 2693
+        },
+        {
+          "word": "showdump",
+          "exact": false,
+          "line": 2695
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 2697
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 2699
+        }
+      ]
+    },
+    {
+      "name": "addrlabel",
+      "handler": "do_ipaddrlabel",
+      "dispatch": 89,
+      "source": "ip/ipaddrlabel.c",
+      "line": 244,
+      "commands_file": "ip/ipaddrlabel.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 248
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 249
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 250
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 252
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 254
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 256
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 258
+        }
+      ]
+    },
+    {
+      "name": "maddress",
+      "handler": "do_multiaddr",
+      "dispatch": 90,
+      "source": "ip/ipmaddr.c",
+      "line": 475,
+      "commands_file": "ip/ipmaddr.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 479
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 481
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 483
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 483
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 484
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 486
+        }
+      ]
+    },
+    {
+      "name": "route",
+      "handler": "do_iproute",
+      "dispatch": 91,
+      "source": "ip/iproute.c",
+      "line": 2418,
+      "commands_file": "ip/iproute.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 2423
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 2426
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 2426
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 2429
+        },
+        {
+          "word": "prepend",
+          "exact": false,
+          "line": 2432
+        },
+        {
+          "word": "append",
+          "exact": false,
+          "line": 2435
+        },
+        {
+          "word": "test",
+          "exact": false,
+          "line": 2438
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 2441
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 2444
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 2444
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 2445
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 2447
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 2449
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 2451
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 2453
+        },
+        {
+          "word": "showdump",
+          "exact": false,
+          "line": 2455
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 2457
+        }
+      ]
+    },
+    {
+      "name": "rule",
+      "handler": "do_iprule",
+      "dispatch": 92,
+      "source": "ip/iprule.c",
+      "line": 1236,
+      "commands_file": "ip/iprule.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1240
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1241
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1242
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 1244
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 1246
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1248
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1250
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 1252
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1254
+        }
+      ]
+    },
+    {
+      "name": "neighbor",
+      "handler": "do_ipneigh",
+      "dispatch": 93,
+      "source": "ip/ipneigh.c",
+      "line": 744,
+      "commands_file": "ip/ipneigh.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 747
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 749
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 750
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 752
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 754
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 756
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 758
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 759
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 760
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 762
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 764
+        }
+      ]
+    },
+    {
+      "name": "neighbour",
+      "handler": "do_ipneigh",
+      "dispatch": 94,
+      "source": "ip/ipneigh.c",
+      "line": 744,
+      "commands_file": "ip/ipneigh.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 747
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 749
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 750
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 752
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 754
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 756
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 758
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 759
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 760
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 762
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 764
+        }
+      ]
+    },
+    {
+      "name": "ntable",
+      "handler": "do_ipntable",
+      "dispatch": 95,
+      "source": "ip/ipntable.c",
+      "line": 683,
+      "commands_file": "ip/ipntable.c",
+      "commands": [
+        {
+          "word": "change",
+          "exact": false,
+          "line": 688
+        },
+        {
+          "word": "chg",
+          "exact": false,
+          "line": 689
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 693
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 694
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 695
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 697
+        }
+      ]
+    },
+    {
+      "name": "ntbl",
+      "handler": "do_ipntable",
+      "dispatch": 96,
+      "source": "ip/ipntable.c",
+      "line": 683,
+      "commands_file": "ip/ipntable.c",
+      "commands": [
+        {
+          "word": "change",
+          "exact": false,
+          "line": 688
+        },
+        {
+          "word": "chg",
+          "exact": false,
+          "line": 689
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 693
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 694
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 695
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 697
+        }
+      ]
+    },
+    {
+      "name": "link",
+      "handler": "do_iplink",
+      "dispatch": 97,
+      "source": "ip/iplink.c",
+      "line": 1814,
+      "commands_file": "ip/iplink.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1819
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 1823
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 1824
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 1827
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1831
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1834
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1835
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1836
+        },
+        {
+          "word": "xstats",
+          "exact": false,
+          "line": 1839
+        },
+        {
+          "word": "afstats",
+          "exact": false,
+          "line": 1842
+        },
+        {
+          "word": "property",
+          "exact": false,
+          "line": 1847
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1850
+        }
+      ]
+    },
+    {
+      "name": "l2tp",
+      "handler": "do_ipl2tp",
+      "dispatch": 98,
+      "source": "ip/ipl2tp.c",
+      "line": 824,
+      "commands_file": "ip/ipl2tp.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 826
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 832
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 834
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 836
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 837
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 838
+        }
+      ]
+    },
+    {
+      "name": "fou",
+      "handler": "do_ipfou",
+      "dispatch": 99,
+      "source": "ip/ipfou.c",
+      "line": 329,
+      "commands_file": "ip/ipfou.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 334
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 340
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 342
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 344
+        }
+      ]
+    },
+    {
+      "name": "ila",
+      "handler": "do_ipila",
+      "dispatch": 100,
+      "source": "ip/ipila.c",
+      "line": 288,
+      "commands_file": "ip/ipila.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 293
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 299
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 301
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 303
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 304
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 305
+        }
+      ]
+    },
+    {
+      "name": "macsec",
+      "handler": "do_ipmacsec",
+      "dispatch": 101,
+      "source": "ip/ipmacsec.c",
+      "line": 1188,
+      "commands_file": "ip/ipmacsec.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1193
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1199
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1202
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 1204
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1206
+        },
+        {
+          "word": "offload",
+          "exact": false,
+          "line": 1208
+        }
+      ]
+    },
+    {
+      "name": "tunnel",
+      "handler": "do_iptunnel",
+      "dispatch": 102,
+      "source": "ip/iptunnel.c",
+      "line": 551,
+      "commands_file": "ip/iptunnel.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 581
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 583
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 585
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 587
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 588
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 589
+        },
+        {
+          "word": "prl",
+          "exact": false,
+          "line": 591
+        },
+        {
+          "word": "6rd",
+          "exact": false,
+          "line": 593
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 595
+        }
+      ]
+    },
+    {
+      "name": "tunl",
+      "handler": "do_iptunnel",
+      "dispatch": 103,
+      "source": "ip/iptunnel.c",
+      "line": 551,
+      "commands_file": "ip/iptunnel.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 581
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 583
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 585
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 587
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 588
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 589
+        },
+        {
+          "word": "prl",
+          "exact": false,
+          "line": 591
+        },
+        {
+          "word": "6rd",
+          "exact": false,
+          "line": 593
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 595
+        }
+      ]
+    },
+    {
+      "name": "tuntap",
+      "handler": "do_iptuntap",
+      "dispatch": 104,
+      "source": "ip/iptuntap.c",
+      "line": 451,
+      "commands_file": "ip/iptuntap.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 454
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 456
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 458
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 459
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 460
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 462
+        }
+      ]
+    },
+    {
+      "name": "tap",
+      "handler": "do_iptuntap",
+      "dispatch": 105,
+      "source": "ip/iptuntap.c",
+      "line": 451,
+      "commands_file": "ip/iptuntap.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 454
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 456
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 458
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 459
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 460
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 462
+        }
+      ]
+    },
+    {
+      "name": "token",
+      "handler": "do_iptoken",
+      "dispatch": 106,
+      "source": "ip/iptoken.c",
+      "line": 180,
+      "commands_file": "ip/iptoken.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 186
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 187
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 188
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 190
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 191
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 193
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 195
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 197
+        }
+      ]
+    },
+    {
+      "name": "tcpmetrics",
+      "handler": "do_tcp_metrics",
+      "dispatch": 107,
+      "source": "ip/tcp_metrics.c",
+      "line": 521,
+      "commands_file": "ip/tcp_metrics.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 53
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 54
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 55
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 56
+        },
+        {
+          "word": "remove",
+          "exact": false,
+          "line": 57
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 58
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 531
+        }
+      ]
+    },
+    {
+      "name": "tcp_metrics",
+      "handler": "do_tcp_metrics",
+      "dispatch": 108,
+      "source": "ip/tcp_metrics.c",
+      "line": 521,
+      "commands_file": "ip/tcp_metrics.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 53
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 54
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 55
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 56
+        },
+        {
+          "word": "remove",
+          "exact": false,
+          "line": 57
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 58
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 531
+        }
+      ]
+    },
+    {
+      "name": "monitor",
+      "handler": "do_ipmonitor",
+      "dispatch": 109,
+      "source": "ip/ipmonitor.c",
+      "line": 194,
+      "commands_file": "ip/ipmonitor.c",
+      "commands": [
+        {
+          "word": "file",
+          "exact": false,
+          "line": 206
+        },
+        {
+          "word": "label",
+          "exact": false,
+          "line": 209
+        },
+        {
+          "word": "link",
+          "exact": false,
+          "line": 211
+        },
+        {
+          "word": "address",
+          "exact": false,
+          "line": 213
+        },
+        {
+          "word": "maddress",
+          "exact": false,
+          "line": 215
+        },
+        {
+          "word": "acaddress",
+          "exact": true,
+          "line": 217
+        },
+        {
+          "word": "route",
+          "exact": false,
+          "line": 219
+        },
+        {
+          "word": "mroute",
+          "exact": false,
+          "line": 221
+        },
+        {
+          "word": "prefix",
+          "exact": false,
+          "line": 223
+        },
+        {
+          "word": "neigh",
+          "exact": false,
+          "line": 225
+        },
+        {
+          "word": "netconf",
+          "exact": false,
+          "line": 227
+        },
+        {
+          "word": "rule",
+          "exact": false,
+          "line": 229
+        },
+        {
+          "word": "nsid",
+          "exact": false,
+          "line": 231
+        },
+        {
+          "word": "nexthop",
+          "exact": false,
+          "line": 233
+        },
+        {
+          "word": "stats",
+          "exact": true,
+          "line": 235
+        },
+        {
+          "word": "all",
+          "exact": true,
+          "line": 237
+        },
+        {
+          "word": "all-nsid",
+          "exact": false,
+          "line": 239
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 241
+        },
+        {
+          "word": "dev",
+          "exact": true,
+          "line": 243
+        }
+      ]
+    },
+    {
+      "name": "xfrm",
+      "handler": "do_xfrm",
+      "dispatch": 110,
+      "source": "ip/ipxfrm.c",
+      "line": 1554,
+      "commands_file": "ip/ipxfrm.c",
+      "commands": [
+        {
+          "word": "state",
+          "exact": false,
+          "line": 1561
+        },
+        {
+          "word": "sa",
+          "exact": false,
+          "line": 1562
+        },
+        {
+          "word": "policy",
+          "exact": false,
+          "line": 1564
+        },
+        {
+          "word": "monitor",
+          "exact": false,
+          "line": 1566
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1568
+        }
+      ]
+    },
+    {
+      "name": "mroute",
+      "handler": "do_multiroute",
+      "dispatch": 111,
+      "source": "ip/ipmroute.c",
+      "line": 314,
+      "commands_file": "ip/ipmroute.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 319
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 319
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 320
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 322
+        }
+      ]
+    },
+    {
+      "name": "mrule",
+      "handler": "do_multirule",
+      "dispatch": 112,
+      "source": "ip/iprule.c",
+      "line": 1262,
+      "commands_file": "ip/iprule.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1240
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1241
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1242
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 1244
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 1246
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1248
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1250
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 1252
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1254
+        }
+      ]
+    },
+    {
+      "name": "netns",
+      "handler": "do_netns",
+      "dispatch": 113,
+      "source": "ip/ipnetns.c",
+      "line": 990,
+      "commands_file": "ip/ipnetns.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1004
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1004
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1005
+        },
+        {
+          "word": "list-id",
+          "exact": false,
+          "line": 1010
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1015
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1018
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 1021
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1024
+        },
+        {
+          "word": "identify",
+          "exact": false,
+          "line": 1027
+        },
+        {
+          "word": "pids",
+          "exact": false,
+          "line": 1030
+        },
+        {
+          "word": "exec",
+          "exact": false,
+          "line": 1033
+        },
+        {
+          "word": "monitor",
+          "exact": false,
+          "line": 1036
+        },
+        {
+          "word": "attach",
+          "exact": false,
+          "line": 1039
+        }
+      ]
+    },
+    {
+      "name": "netconf",
+      "handler": "do_ipnetconf",
+      "dispatch": 114,
+      "source": "ip/ipnetconf.c",
+      "line": 233,
+      "commands_file": "ip/ipnetconf.c",
+      "commands": [
+        {
+          "word": "show",
+          "exact": false,
+          "line": 236
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 237
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 238
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 240
+        }
+      ]
+    },
+    {
+      "name": "vrf",
+      "handler": "do_ipvrf",
+      "dispatch": 115,
+      "source": "ip/ipvrf.c",
+      "line": 628,
+      "commands_file": "ip/ipvrf.c",
+      "commands": [
+        {
+          "word": "identify",
+          "exact": false,
+          "line": 633
+        },
+        {
+          "word": "pids",
+          "exact": false,
+          "line": 636
+        },
+        {
+          "word": "exec",
+          "exact": false,
+          "line": 639
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 642
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 643
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 644
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 647
+        }
+      ]
+    },
+    {
+      "name": "sr",
+      "handler": "do_seg6",
+      "dispatch": 116,
+      "source": "ip/ipseg6.c",
+      "line": 205,
+      "commands_file": "ip/ipseg6.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 207
+        },
+        {
+          "word": "hmac",
+          "exact": false,
+          "line": 212
+        },
+        {
+          "word": "tunsrc",
+          "exact": false,
+          "line": 233
+        }
+      ]
+    },
+    {
+      "name": "nexthop",
+      "handler": "do_ipnh",
+      "dispatch": 117,
+      "source": "ip/ipnexthop.c",
+      "line": 1451,
+      "commands_file": "ip/ipnexthop.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1456
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 1459
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1462
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1465
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1466
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1467
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 1470
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 1473
+        },
+        {
+          "word": "bucket",
+          "exact": false,
+          "line": 1476
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1479
+        }
+      ]
+    },
+    {
+      "name": "mptcp",
+      "handler": "do_mptcp",
+      "dispatch": 118,
+      "source": "ip/ipmptcp.c",
+      "line": 621,
+      "commands_file": "ip/ipmptcp.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 626
+        },
+        {
+          "word": "endpoint",
+          "exact": false,
+          "line": 632
+        },
+        {
+          "word": "limits",
+          "exact": false,
+          "line": 654
+        },
+        {
+          "word": "monitor",
+          "exact": false,
+          "line": 668
+        }
+      ]
+    },
+    {
+      "name": "ioam",
+      "handler": "do_ioam6",
+      "dispatch": 119,
+      "source": "ip/ipioam6.c",
+      "line": 269,
+      "commands_file": "ip/ipioam6.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": true,
+          "line": 273
+        },
+        {
+          "word": "namespace",
+          "exact": true,
+          "line": 278
+        },
+        {
+          "word": "schema",
+          "exact": true,
+          "line": 347
+        },
+        {
+          "word": "schema",
+          "exact": true,
+          "line": 368
+        },
+        {
+          "word": "monitor",
+          "exact": true,
+          "line": 400
+        }
+      ]
+    },
+    {
+      "name": "help",
+      "handler": "do_help",
+      "dispatch": 120,
+      "source": "ip/ip.c",
+      "line": 78,
+      "commands_file": "ip/ip.c",
+      "commands": []
+    },
+    {
+      "name": "stats",
+      "handler": "do_ipstats",
+      "dispatch": 121,
+      "source": "ip/ipstats.c",
+      "line": 1315,
+      "commands_file": "ip/ipstats.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": true,
+          "line": 1321
+        },
+        {
+          "word": "show",
+          "exact": true,
+          "line": 1324
+        },
+        {
+          "word": "set",
+          "exact": true,
+          "line": 1330
+        }
+      ]
+    }
+  ],
+  "options": [
+    {
+      "word": "--",
+      "exact": true,
+      "line": 192
+    },
+    {
+      "word": "-loops",
+      "exact": false,
+      "line": 200
+    },
+    {
+      "word": "-family",
+      "exact": false,
+      "line": 206
+    },
+    {
+      "word": "-4",
+      "exact": true,
+      "line": 217
+    },
+    {
+      "word": "-6",
+      "exact": true,
+      "line": 219
+    },
+    {
+      "word": "-0",
+      "exact": true,
+      "line": 221
+    },
+    {
+      "word": "-M",
+      "exact": true,
+      "line": 223
+    },
+    {
+      "word": "-B",
+      "exact": true,
+      "line": 225
+    },
+    {
+      "word": "-human-readable",
+      "exact": false,
+      "line": 227
+    },
+    {
+      "word": "-iec",
+      "exact": false,
+      "line": 229
+    },
+    {
+      "word": "-stats",
+      "exact": false,
+      "line": 231
+    },
+    {
+      "word": "-statistics",
+      "exact": false,
+      "line": 232
+    },
+    {
+      "word": "-details",
+      "exact": false,
+      "line": 234
+    },
+    {
+      "word": "-resolve",
+      "exact": false,
+      "line": 236
+    },
+    {
+      "word": "-oneline",
+      "exact": false,
+      "line": 238
+    },
+    {
+      "word": "-timestamp",
+      "exact": false,
+      "line": 240
+    },
+    {
+      "word": "-tshort",
+      "exact": false,
+      "line": 242
+    },
+    {
+      "word": "-Version",
+      "exact": false,
+      "line": 245
+    },
+    {
+      "word": "-force",
+      "exact": false,
+      "line": 252
+    },
+    {
+      "word": "-batch",
+      "exact": false,
+      "line": 254
+    },
+    {
+      "word": "-brief",
+      "exact": false,
+      "line": 260
+    },
+    {
+      "word": "-json",
+      "exact": false,
+      "line": 262
+    },
+    {
+      "word": "-pretty",
+      "exact": false,
+      "line": 264
+    },
+    {
+      "word": "-rcvbuf",
+      "exact": false,
+      "line": 266
+    },
+    {
+      "word": "-color",
+      "exact": false,
+      "line": 279
+    },
+    {
+      "word": "-help",
+      "exact": false,
+      "line": 280
+    },
+    {
+      "word": "-netns",
+      "exact": false,
+      "line": 282
+    },
+    {
+      "word": "-Numeric",
+      "exact": false,
+      "line": 286
+    },
+    {
+      "word": "-all",
+      "exact": false,
+      "line": 288
+    },
+    {
+      "word": "-echo",
+      "exact": true,
+      "line": 290
+    }
+  ]
+}

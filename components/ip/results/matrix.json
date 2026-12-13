@@ -1,0 +1,2522 @@
+{
+  "negative": [
+    "object",
+    "prefix",
+    "byte",
+    "number",
+    "status",
+    "invented",
+    "forbidden"
+  ],
+  "sha256": "e7d3e601dc536158cdcd3032b37c6b8b974f4d0667cb6b5b2a16f6b40a531958",
+  "objects": [
+    {
+      "name": "address",
+      "handler": "do_ipaddr",
+      "dispatch": 88,
+      "source": "ip/ipaddress.c",
+      "line": 2675,
+      "commands_file": "ip/ipaddress.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 2679
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 2681
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 2682
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 2684
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 2686
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 2688
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 2688
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 2689
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 2691
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 2693
+        },
+        {
+          "word": "showdump",
+          "exact": false,
+          "line": 2695
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 2697
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 2699
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "address",
+      "darwin": "partial",
+      "scenarios": [
+        "address",
+        "address add",
+        "address change",
+        "address chg",
+        "address replace",
+        "address delete",
+        "address list",
+        "address show",
+        "address lst",
+        "address flush",
+        "address save",
+        "address showdump",
+        "address restore",
+        "address help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        7,
+        9,
+        10
+      ],
+      "reads": 4,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:88",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "addrlabel",
+      "handler": "do_ipaddrlabel",
+      "dispatch": 89,
+      "source": "ip/ipaddrlabel.c",
+      "line": 244,
+      "commands_file": "ip/ipaddrlabel.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 248
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 249
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 250
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 252
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 254
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 256
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 258
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "addrlabel",
+      "darwin": "unavailable",
+      "scenarios": [
+        "addrlabel",
+        "addrlabel list",
+        "addrlabel lst",
+        "addrlabel show",
+        "addrlabel add",
+        "addrlabel delete",
+        "addrlabel flush",
+        "addrlabel help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        26
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:89",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "maddress",
+      "handler": "do_multiaddr",
+      "dispatch": 90,
+      "source": "ip/ipmaddr.c",
+      "line": 475,
+      "commands_file": "ip/ipmaddr.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 479
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 481
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 483
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 483
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 484
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 486
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "maddress",
+      "darwin": "partial",
+      "scenarios": [
+        "maddress",
+        "maddress add",
+        "maddress delete",
+        "maddress list",
+        "maddress show",
+        "maddress lst",
+        "maddress help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        21
+      ],
+      "reads": 4,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:90",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "route",
+      "handler": "do_iproute",
+      "dispatch": 91,
+      "source": "ip/iproute.c",
+      "line": 2418,
+      "commands_file": "ip/iproute.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 2423
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 2426
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 2426
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 2429
+        },
+        {
+          "word": "prepend",
+          "exact": false,
+          "line": 2432
+        },
+        {
+          "word": "append",
+          "exact": false,
+          "line": 2435
+        },
+        {
+          "word": "test",
+          "exact": false,
+          "line": 2438
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 2441
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 2444
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 2444
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 2445
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 2447
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 2449
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 2451
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 2453
+        },
+        {
+          "word": "showdump",
+          "exact": false,
+          "line": 2455
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 2457
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "route",
+      "darwin": "partial",
+      "scenarios": [
+        "route",
+        "route add",
+        "route change",
+        "route chg",
+        "route replace",
+        "route prepend",
+        "route append",
+        "route test",
+        "route delete",
+        "route list",
+        "route show",
+        "route lst",
+        "route get",
+        "route flush",
+        "route save",
+        "route restore",
+        "route showdump",
+        "route help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        12,
+        13,
+        15,
+        16
+      ],
+      "reads": 4,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:91",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "rule",
+      "handler": "do_iprule",
+      "dispatch": 92,
+      "source": "ip/iprule.c",
+      "line": 1236,
+      "commands_file": "ip/iprule.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1240
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1241
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1242
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 1244
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 1246
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1248
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1250
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 1252
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1254
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "rule",
+      "darwin": "unavailable",
+      "scenarios": [
+        "rule",
+        "rule list",
+        "rule lst",
+        "rule show",
+        "rule save",
+        "rule restore",
+        "rule add",
+        "rule delete",
+        "rule flush",
+        "rule help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        22
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:92",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "neighbor",
+      "handler": "do_ipneigh",
+      "dispatch": 93,
+      "source": "ip/ipneigh.c",
+      "line": 744,
+      "commands_file": "ip/ipneigh.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 747
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 749
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 750
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 752
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 754
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 756
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 758
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 759
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 760
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 762
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 764
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "neighbor",
+      "darwin": "partial",
+      "scenarios": [
+        "neighbor",
+        "neighbor add",
+        "neighbor change",
+        "neighbor chg",
+        "neighbor replace",
+        "neighbor delete",
+        "neighbor get",
+        "neighbor show",
+        "neighbor lst",
+        "neighbor list",
+        "neighbor flush",
+        "neighbor help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        17,
+        18,
+        20
+      ],
+      "reads": 4,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:93",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "neighbour",
+      "handler": "do_ipneigh",
+      "dispatch": 94,
+      "source": "ip/ipneigh.c",
+      "line": 744,
+      "commands_file": "ip/ipneigh.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 747
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 749
+        },
+        {
+          "word": "chg",
+          "exact": true,
+          "line": 750
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 752
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 754
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 756
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 758
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 759
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 760
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 762
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 764
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "neighbor",
+      "darwin": "partial",
+      "scenarios": [
+        "neighbour",
+        "neighbour add",
+        "neighbour change",
+        "neighbour chg",
+        "neighbour replace",
+        "neighbour delete",
+        "neighbour get",
+        "neighbour show",
+        "neighbour lst",
+        "neighbour list",
+        "neighbour flush",
+        "neighbour help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        17,
+        18,
+        20
+      ],
+      "reads": 4,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:94",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "ntable",
+      "handler": "do_ipntable",
+      "dispatch": 95,
+      "source": "ip/ipntable.c",
+      "line": 683,
+      "commands_file": "ip/ipntable.c",
+      "commands": [
+        {
+          "word": "change",
+          "exact": false,
+          "line": 688
+        },
+        {
+          "word": "chg",
+          "exact": false,
+          "line": 689
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 693
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 694
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 695
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 697
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "ntable",
+      "darwin": "unavailable",
+      "scenarios": [
+        "ntable",
+        "ntable change",
+        "ntable chg",
+        "ntable show",
+        "ntable lst",
+        "ntable list",
+        "ntable help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        27
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:95",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "ntbl",
+      "handler": "do_ipntable",
+      "dispatch": 96,
+      "source": "ip/ipntable.c",
+      "line": 683,
+      "commands_file": "ip/ipntable.c",
+      "commands": [
+        {
+          "word": "change",
+          "exact": false,
+          "line": 688
+        },
+        {
+          "word": "chg",
+          "exact": false,
+          "line": 689
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 693
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 694
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 695
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 697
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "ntable",
+      "darwin": "unavailable",
+      "scenarios": [
+        "ntbl",
+        "ntbl change",
+        "ntbl chg",
+        "ntbl show",
+        "ntbl lst",
+        "ntbl list",
+        "ntbl help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        27
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:96",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "link",
+      "handler": "do_iplink",
+      "dispatch": 97,
+      "source": "ip/iplink.c",
+      "line": 1814,
+      "commands_file": "ip/iplink.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1819
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 1823
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 1824
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 1827
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1831
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1834
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1835
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1836
+        },
+        {
+          "word": "xstats",
+          "exact": false,
+          "line": 1839
+        },
+        {
+          "word": "afstats",
+          "exact": false,
+          "line": 1842
+        },
+        {
+          "word": "property",
+          "exact": false,
+          "line": 1847
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1850
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "link",
+      "darwin": "partial",
+      "scenarios": [
+        "link",
+        "link add",
+        "link set",
+        "link change",
+        "link replace",
+        "link delete",
+        "link show",
+        "link lst",
+        "link list",
+        "link xstats",
+        "link afstats",
+        "link property",
+        "link help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        0,
+        2,
+        4,
+        51,
+        52,
+        53,
+        55,
+        57
+      ],
+      "reads": 4,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:97",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "l2tp",
+      "handler": "do_ipl2tp",
+      "dispatch": 98,
+      "source": "ip/ipl2tp.c",
+      "line": 824,
+      "commands_file": "ip/ipl2tp.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 826
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 832
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 834
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 836
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 837
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 838
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "l2tp",
+      "darwin": "unavailable",
+      "scenarios": [
+        "l2tp",
+        "l2tp help",
+        "l2tp add",
+        "l2tp delete",
+        "l2tp show",
+        "l2tp lst",
+        "l2tp list",
+        "l2tp show tunnel"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        36
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:98",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "fou",
+      "handler": "do_ipfou",
+      "dispatch": 99,
+      "source": "ip/ipfou.c",
+      "line": 329,
+      "commands_file": "ip/ipfou.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 334
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 340
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 342
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 344
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "fou",
+      "darwin": "unavailable",
+      "scenarios": [
+        "fou",
+        "fou help",
+        "fou add",
+        "fou delete",
+        "fou show"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        31,
+        32
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:99",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "ila",
+      "handler": "do_ipila",
+      "dispatch": 100,
+      "source": "ip/ipila.c",
+      "line": 288,
+      "commands_file": "ip/ipila.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 293
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 299
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 301
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 303
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 304
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 305
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "ila",
+      "darwin": "unavailable",
+      "scenarios": [
+        "ila",
+        "ila help",
+        "ila add",
+        "ila delete",
+        "ila show",
+        "ila lst",
+        "ila list"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        33
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:100",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "macsec",
+      "handler": "do_ipmacsec",
+      "dispatch": 101,
+      "source": "ip/ipmacsec.c",
+      "line": 1188,
+      "commands_file": "ip/ipmacsec.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1193
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1199
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1202
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 1204
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1206
+        },
+        {
+          "word": "offload",
+          "exact": false,
+          "line": 1208
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "macsec",
+      "darwin": "unavailable",
+      "scenarios": [
+        "macsec",
+        "macsec help",
+        "macsec show",
+        "macsec add",
+        "macsec set",
+        "macsec delete",
+        "macsec offload"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        41,
+        42,
+        43
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:101",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "tunnel",
+      "handler": "do_iptunnel",
+      "dispatch": 102,
+      "source": "ip/iptunnel.c",
+      "line": 551,
+      "commands_file": "ip/iptunnel.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 581
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 583
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 585
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 587
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 588
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 589
+        },
+        {
+          "word": "prl",
+          "exact": false,
+          "line": 591
+        },
+        {
+          "word": "6rd",
+          "exact": false,
+          "line": 593
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 595
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "tunnel",
+      "darwin": "unavailable",
+      "scenarios": [
+        "tunnel",
+        "tunnel add",
+        "tunnel change",
+        "tunnel delete",
+        "tunnel show",
+        "tunnel lst",
+        "tunnel list",
+        "tunnel prl",
+        "tunnel 6rd",
+        "tunnel help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        34
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:102",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "tunl",
+      "handler": "do_iptunnel",
+      "dispatch": 103,
+      "source": "ip/iptunnel.c",
+      "line": 551,
+      "commands_file": "ip/iptunnel.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 581
+        },
+        {
+          "word": "change",
+          "exact": false,
+          "line": 583
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 585
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 587
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 588
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 589
+        },
+        {
+          "word": "prl",
+          "exact": false,
+          "line": 591
+        },
+        {
+          "word": "6rd",
+          "exact": false,
+          "line": 593
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 595
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "tunnel",
+      "darwin": "unavailable",
+      "scenarios": [
+        "tunl",
+        "tunl add",
+        "tunl change",
+        "tunl delete",
+        "tunl show",
+        "tunl lst",
+        "tunl list",
+        "tunl prl",
+        "tunl 6rd",
+        "tunl help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        34
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:103",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "tuntap",
+      "handler": "do_iptuntap",
+      "dispatch": 104,
+      "source": "ip/iptuntap.c",
+      "line": 451,
+      "commands_file": "ip/iptuntap.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 454
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 456
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 458
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 459
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 460
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 462
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "tuntap",
+      "darwin": "unavailable",
+      "scenarios": [
+        "tuntap",
+        "tuntap add",
+        "tuntap delete",
+        "tuntap show",
+        "tuntap lst",
+        "tuntap list",
+        "tuntap help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        35
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:104",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "tap",
+      "handler": "do_iptuntap",
+      "dispatch": 105,
+      "source": "ip/iptuntap.c",
+      "line": 451,
+      "commands_file": "ip/iptuntap.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 454
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 456
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 458
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 459
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 460
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 462
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "tuntap",
+      "darwin": "unavailable",
+      "scenarios": [
+        "tap",
+        "tap add",
+        "tap delete",
+        "tap show",
+        "tap lst",
+        "tap list",
+        "tap help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        35
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:105",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "token",
+      "handler": "do_iptoken",
+      "dispatch": 106,
+      "source": "ip/iptoken.c",
+      "line": 180,
+      "commands_file": "ip/iptoken.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 186
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 187
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 188
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 190
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 191
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 193
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 195
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 197
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "token",
+      "darwin": "unavailable",
+      "scenarios": [
+        "token",
+        "token list",
+        "token lst",
+        "token show",
+        "token set",
+        "token add",
+        "token delete",
+        "token get",
+        "token help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        25
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:106",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "tcpmetrics",
+      "handler": "do_tcp_metrics",
+      "dispatch": 107,
+      "source": "ip/tcp_metrics.c",
+      "line": 521,
+      "commands_file": "ip/tcp_metrics.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 53
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 54
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 55
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 56
+        },
+        {
+          "word": "remove",
+          "exact": false,
+          "line": 57
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 58
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 531
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "tcpmetrics",
+      "darwin": "unavailable",
+      "scenarios": [
+        "tcpmetrics",
+        "tcpmetrics list",
+        "tcpmetrics lst",
+        "tcpmetrics show",
+        "tcpmetrics delete",
+        "tcpmetrics remove",
+        "tcpmetrics flush",
+        "tcpmetrics help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        40
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:107",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "tcp_metrics",
+      "handler": "do_tcp_metrics",
+      "dispatch": 108,
+      "source": "ip/tcp_metrics.c",
+      "line": 521,
+      "commands_file": "ip/tcp_metrics.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 53
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 54
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 55
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 56
+        },
+        {
+          "word": "remove",
+          "exact": false,
+          "line": 57
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 58
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 531
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "tcpmetrics",
+      "darwin": "unavailable",
+      "scenarios": [
+        "tcp_metrics",
+        "tcp_metrics list",
+        "tcp_metrics lst",
+        "tcp_metrics show",
+        "tcp_metrics delete",
+        "tcp_metrics remove",
+        "tcp_metrics flush",
+        "tcp_metrics help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        40
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:108",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "monitor",
+      "handler": "do_ipmonitor",
+      "dispatch": 109,
+      "source": "ip/ipmonitor.c",
+      "line": 194,
+      "commands_file": "ip/ipmonitor.c",
+      "commands": [
+        {
+          "word": "file",
+          "exact": false,
+          "line": 206
+        },
+        {
+          "word": "label",
+          "exact": false,
+          "line": 209
+        },
+        {
+          "word": "link",
+          "exact": false,
+          "line": 211
+        },
+        {
+          "word": "address",
+          "exact": false,
+          "line": 213
+        },
+        {
+          "word": "maddress",
+          "exact": false,
+          "line": 215
+        },
+        {
+          "word": "acaddress",
+          "exact": true,
+          "line": 217
+        },
+        {
+          "word": "route",
+          "exact": false,
+          "line": 219
+        },
+        {
+          "word": "mroute",
+          "exact": false,
+          "line": 221
+        },
+        {
+          "word": "prefix",
+          "exact": false,
+          "line": 223
+        },
+        {
+          "word": "neigh",
+          "exact": false,
+          "line": 225
+        },
+        {
+          "word": "netconf",
+          "exact": false,
+          "line": 227
+        },
+        {
+          "word": "rule",
+          "exact": false,
+          "line": 229
+        },
+        {
+          "word": "nsid",
+          "exact": false,
+          "line": 231
+        },
+        {
+          "word": "nexthop",
+          "exact": false,
+          "line": 233
+        },
+        {
+          "word": "stats",
+          "exact": true,
+          "line": 235
+        },
+        {
+          "word": "all",
+          "exact": true,
+          "line": 237
+        },
+        {
+          "word": "all-nsid",
+          "exact": false,
+          "line": 239
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 241
+        },
+        {
+          "word": "dev",
+          "exact": true,
+          "line": 243
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "monitor",
+      "darwin": "unavailable",
+      "scenarios": [
+        "monitor",
+        "monitor file",
+        "monitor label",
+        "monitor link",
+        "monitor address",
+        "monitor maddress",
+        "monitor acaddress",
+        "monitor route",
+        "monitor mroute",
+        "monitor prefix",
+        "monitor neigh",
+        "monitor netconf",
+        "monitor rule",
+        "monitor nsid",
+        "monitor nexthop",
+        "monitor stats",
+        "monitor all",
+        "monitor all-nsid",
+        "monitor help",
+        "monitor dev"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:109",
+      "specification": "upstream/evidence.jsonl",
+      "views": [
+        "bounded synthetic events"
+      ]
+    },
+    {
+      "name": "xfrm",
+      "handler": "do_xfrm",
+      "dispatch": 110,
+      "source": "ip/ipxfrm.c",
+      "line": 1554,
+      "commands_file": "ip/ipxfrm.c",
+      "commands": [
+        {
+          "word": "state",
+          "exact": false,
+          "line": 1561
+        },
+        {
+          "word": "sa",
+          "exact": false,
+          "line": 1562
+        },
+        {
+          "word": "policy",
+          "exact": false,
+          "line": 1564
+        },
+        {
+          "word": "monitor",
+          "exact": false,
+          "line": 1566
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1568
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "xfrm",
+      "darwin": "unavailable",
+      "scenarios": [
+        "xfrm",
+        "xfrm state",
+        "xfrm sa",
+        "xfrm policy",
+        "xfrm monitor",
+        "xfrm help",
+        "xfrm policy list"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        45,
+        46
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:110",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "mroute",
+      "handler": "do_multiroute",
+      "dispatch": 111,
+      "source": "ip/ipmroute.c",
+      "line": 314,
+      "commands_file": "ip/ipmroute.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 319
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 319
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 320
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 322
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "mroute",
+      "darwin": "unavailable",
+      "scenarios": [
+        "mroute",
+        "mroute list",
+        "mroute show",
+        "mroute lst",
+        "mroute help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:111",
+      "specification": "upstream/evidence.jsonl",
+      "views": [
+        "mroute show dev mock0"
+      ]
+    },
+    {
+      "name": "mrule",
+      "handler": "do_multirule",
+      "dispatch": 112,
+      "source": "ip/iprule.c",
+      "line": 1262,
+      "commands_file": "ip/iprule.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1240
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1241
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1242
+        },
+        {
+          "word": "save",
+          "exact": false,
+          "line": 1244
+        },
+        {
+          "word": "restore",
+          "exact": false,
+          "line": 1246
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1248
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1250
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 1252
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1254
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "mrule",
+      "darwin": "unavailable",
+      "scenarios": [
+        "mrule",
+        "mrule list",
+        "mrule lst",
+        "mrule show",
+        "mrule save",
+        "mrule restore",
+        "mrule add",
+        "mrule delete",
+        "mrule flush",
+        "mrule help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        23
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:112",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "netns",
+      "handler": "do_netns",
+      "dispatch": 113,
+      "source": "ip/ipnetns.c",
+      "line": 990,
+      "commands_file": "ip/ipnetns.c",
+      "commands": [
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1004
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1004
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1005
+        },
+        {
+          "word": "list-id",
+          "exact": false,
+          "line": 1010
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1015
+        },
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1018
+        },
+        {
+          "word": "set",
+          "exact": false,
+          "line": 1021
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1024
+        },
+        {
+          "word": "identify",
+          "exact": false,
+          "line": 1027
+        },
+        {
+          "word": "pids",
+          "exact": false,
+          "line": 1030
+        },
+        {
+          "word": "exec",
+          "exact": false,
+          "line": 1033
+        },
+        {
+          "word": "monitor",
+          "exact": false,
+          "line": 1036
+        },
+        {
+          "word": "attach",
+          "exact": false,
+          "line": 1039
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "netns",
+      "darwin": "unavailable",
+      "scenarios": [
+        "netns",
+        "netns list",
+        "netns show",
+        "netns lst",
+        "netns list-id",
+        "netns help",
+        "netns add",
+        "netns set",
+        "netns delete",
+        "netns identify",
+        "netns pids",
+        "netns exec",
+        "netns monitor",
+        "netns attach"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        29,
+        30
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:113",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "netconf",
+      "handler": "do_ipnetconf",
+      "dispatch": 114,
+      "source": "ip/ipnetconf.c",
+      "line": 233,
+      "commands_file": "ip/ipnetconf.c",
+      "commands": [
+        {
+          "word": "show",
+          "exact": false,
+          "line": 236
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 237
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 238
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 240
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "netconf",
+      "darwin": "unavailable",
+      "scenarios": [
+        "netconf",
+        "netconf show",
+        "netconf lst",
+        "netconf list",
+        "netconf help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:114",
+      "specification": "upstream/evidence.jsonl",
+      "views": [
+        "netconf show dev mock0"
+      ]
+    },
+    {
+      "name": "vrf",
+      "handler": "do_ipvrf",
+      "dispatch": 115,
+      "source": "ip/ipvrf.c",
+      "line": 628,
+      "commands_file": "ip/ipvrf.c",
+      "commands": [
+        {
+          "word": "identify",
+          "exact": false,
+          "line": 633
+        },
+        {
+          "word": "pids",
+          "exact": false,
+          "line": 636
+        },
+        {
+          "word": "exec",
+          "exact": false,
+          "line": 639
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 642
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 643
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 644
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 647
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "vrf",
+      "darwin": "unavailable",
+      "scenarios": [
+        "vrf",
+        "vrf identify",
+        "vrf pids",
+        "vrf exec",
+        "vrf show",
+        "vrf lst",
+        "vrf list",
+        "vrf help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:115",
+      "specification": "upstream/evidence.jsonl",
+      "views": [
+        "vrf show"
+      ]
+    },
+    {
+      "name": "sr",
+      "handler": "do_seg6",
+      "dispatch": 116,
+      "source": "ip/ipseg6.c",
+      "line": 205,
+      "commands_file": "ip/ipseg6.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 207
+        },
+        {
+          "word": "hmac",
+          "exact": false,
+          "line": 212
+        },
+        {
+          "word": "tunsrc",
+          "exact": false,
+          "line": 233
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "sr",
+      "darwin": "unavailable",
+      "scenarios": [
+        "sr",
+        "sr help",
+        "sr hmac",
+        "sr tunsrc",
+        "sr tunsrc show"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        39
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:116",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "nexthop",
+      "handler": "do_ipnh",
+      "dispatch": 117,
+      "source": "ip/ipnexthop.c",
+      "line": 1451,
+      "commands_file": "ip/ipnexthop.c",
+      "commands": [
+        {
+          "word": "add",
+          "exact": false,
+          "line": 1456
+        },
+        {
+          "word": "replace",
+          "exact": false,
+          "line": 1459
+        },
+        {
+          "word": "delete",
+          "exact": false,
+          "line": 1462
+        },
+        {
+          "word": "list",
+          "exact": false,
+          "line": 1465
+        },
+        {
+          "word": "show",
+          "exact": false,
+          "line": 1466
+        },
+        {
+          "word": "lst",
+          "exact": false,
+          "line": 1467
+        },
+        {
+          "word": "get",
+          "exact": false,
+          "line": 1470
+        },
+        {
+          "word": "flush",
+          "exact": false,
+          "line": 1473
+        },
+        {
+          "word": "bucket",
+          "exact": false,
+          "line": 1476
+        },
+        {
+          "word": "help",
+          "exact": false,
+          "line": 1479
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "nexthop",
+      "darwin": "unavailable",
+      "scenarios": [
+        "nexthop",
+        "nexthop add",
+        "nexthop replace",
+        "nexthop delete",
+        "nexthop list",
+        "nexthop show",
+        "nexthop lst",
+        "nexthop get",
+        "nexthop flush",
+        "nexthop bucket",
+        "nexthop help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        24
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:117",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "mptcp",
+      "handler": "do_mptcp",
+      "dispatch": 118,
+      "source": "ip/ipmptcp.c",
+      "line": 621,
+      "commands_file": "ip/ipmptcp.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": false,
+          "line": 626
+        },
+        {
+          "word": "endpoint",
+          "exact": false,
+          "line": 632
+        },
+        {
+          "word": "limits",
+          "exact": false,
+          "line": 654
+        },
+        {
+          "word": "monitor",
+          "exact": false,
+          "line": 668
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "mptcp",
+      "darwin": "unavailable",
+      "scenarios": [
+        "mptcp",
+        "mptcp help",
+        "mptcp endpoint",
+        "mptcp limits",
+        "mptcp monitor",
+        "mptcp endpoint show"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        37
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:118",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "ioam",
+      "handler": "do_ioam6",
+      "dispatch": 119,
+      "source": "ip/ipioam6.c",
+      "line": 269,
+      "commands_file": "ip/ipioam6.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": true,
+          "line": 273
+        },
+        {
+          "word": "namespace",
+          "exact": true,
+          "line": 278
+        },
+        {
+          "word": "schema",
+          "exact": true,
+          "line": 347
+        },
+        {
+          "word": "schema",
+          "exact": true,
+          "line": 368
+        },
+        {
+          "word": "monitor",
+          "exact": true,
+          "line": 400
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "ioam",
+      "darwin": "unavailable",
+      "scenarios": [
+        "ioam",
+        "ioam help",
+        "ioam namespace",
+        "ioam schema",
+        "ioam monitor",
+        "ioam namespace show"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        38
+      ],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:119",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "help",
+      "handler": "do_help",
+      "dispatch": 120,
+      "source": "ip/ip.c",
+      "line": 78,
+      "commands_file": "ip/ip.c",
+      "commands": [],
+      "profile": "Darwin arm64",
+      "canonical": "help",
+      "darwin": "usage",
+      "scenarios": [
+        "help"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [],
+      "reads": 0,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:120",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    },
+    {
+      "name": "stats",
+      "handler": "do_ipstats",
+      "dispatch": 121,
+      "source": "ip/ipstats.c",
+      "line": 1315,
+      "commands_file": "ip/ipstats.c",
+      "commands": [
+        {
+          "word": "help",
+          "exact": true,
+          "line": 1321
+        },
+        {
+          "word": "show",
+          "exact": true,
+          "line": 1324
+        },
+        {
+          "word": "set",
+          "exact": true,
+          "line": 1330
+        }
+      ],
+      "profile": "Darwin arm64",
+      "canonical": "stats",
+      "darwin": "partial",
+      "scenarios": [
+        "stats",
+        "stats help",
+        "stats show",
+        "stats set"
+      ],
+      "strict_linux": "blocked",
+      "simulation": [
+        28
+      ],
+      "reads": 2,
+      "unverified": "nested parameters, Linux effects and output",
+      "reference": "ip/ip.c:121",
+      "specification": "upstream/evidence.jsonl",
+      "views": []
+    }
+  ],
+  "local": {
+    "NC": 1585,
+    "I": 381,
+    "D": 80
+  },
+  "linux_pairs_blocked": 744,
+  "differing_cases": [
+    "-V",
+    "-Version",
+    "--Version",
+    "-n",
+    "-r",
+    "-a",
+    "-echo",
+    "-M",
+    "-B",
+    "-t",
+    "-ts",
+    "-rc 5",
+    "-loops 3",
+    "--M",
+    "--B",
+    "--r",
+    "-re",
+    "--re",
+    "-res",
+    "--res",
+    "-reso",
+    "--reso",
+    "-resol",
+    "--resol",
+    "-resolv",
+    "--resolv",
+    "-resolve",
+    "--resolve",
+    "--t",
+    "-ti",
+    "--ti",
+    "-tim",
+    "--tim",
+    "-time",
+    "--time",
+    "-times",
+    "--times",
+    "-timest",
+    "--timest",
+    "-timesta",
+    "--timesta",
+    "-timestam",
+    "--timestam",
+    "-timestamp",
+    "--timestamp",
+    "--ts",
+    "-tsh",
+    "--tsh",
+    "-tsho",
+    "--tsho",
+    "-tshor",
+    "--tshor",
+    "-tshort",
+    "--tshort",
+    "--V",
+    "-Ve",
+    "--Ve",
+    "-Ver",
+    "--Ver",
+    "-Vers",
+    "--Vers",
+    "-Versi",
+    "--Versi",
+    "-Versio",
+    "--Versio",
+    "--n",
+    "-ne",
+    "--ne",
+    "-net",
+    "--net",
+    "-netn",
+    "--netn",
+    "-netns",
+    "--netns",
+    "--a",
+    "-al",
+    "--al",
+    "-all",
+    "--all",
+    "--echo"
+  ]
+}
