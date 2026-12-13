@@ -31,8 +31,8 @@ form	kind	source	planned	same	diff	variable	cases	upstream_mentions
 -xdev	OPTION	find/parser.c:221	4	4	0	0	p0148,p0159,p0200,p0201	tests/find/mount-vs-xdev-bind.sh,tests/find/mount-vs-xdev-other-fs.sh,tests/find/mount-vs-xdev.sh
 -help	OPTION	find/parser.c:223	5	5	0	0	i0003,i0008,i0013,i0018,i0023	-
 --help	OPTION	find/parser.c:224	5	5	0	0	i0001,i0006,i0011,i0016,i0021	-
--version	OPTION	find/parser.c:225	5	5	0	0	i0004,i0009,i0014,i0019,i0024	-
---version	OPTION	find/parser.c:226	5	5	0	0	i0002,i0007,i0012,i0017,i0022	find/testsuite/config/unix.exp,tests/find/mount-vs-xdev.sh
+-version	OPTION	find/parser.c:225	5	0	5	0	i0004,i0009,i0014,i0019,i0024	-
+--version	OPTION	find/parser.c:226	5	0	5	0	i0002,i0007,i0012,i0017,i0022	find/testsuite/config/unix.exp,tests/find/mount-vs-xdev.sh
 -daystart	POSITIONAL_OPTION	find/parser.c:229	8	8	0	0	p0151,p0162,c1173,c1174,c1175,c1176,c1177,c1178	-
 -follow	POSITIONAL_OPTION	find/parser.c:230	3	3	0	0	p0152,p0163,p0228	find/testsuite/find.gnu/follow-basic.exp
 -nowarn	POSITIONAL_OPTION	find/parser.c:231	11	11	0	0	p0155,p0156,p0157,p0158,p0159,p0160,p0161,p0162,p0163,p0164,p0165	tests/find/name-slash.sh
