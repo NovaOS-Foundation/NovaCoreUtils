@@ -1,0 +1,1340 @@
+[
+  {
+    "argument": false,
+    "forms": [
+      "-h"
+    ],
+    "function": "help/status 2",
+    "source": "ping/ping.c",
+    "lines": [
+      393
+    ],
+    "help_lines": [
+      65
+    ],
+    "manual_lines": [
+      27,
+      278
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "h",
+    "cases": [
+      "opt-104"
+    ],
+    "scope": "help"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-?"
+    ],
+    "function": "help/status 2",
+    "source": "ping/ping.c",
+    "lines": [
+      393
+    ],
+    "help_lines": [],
+    "manual_lines": [],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "?",
+    "cases": [
+      "opt-63"
+    ],
+    "scope": "help"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-4"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      396
+    ],
+    "help_lines": [
+      88
+    ],
+    "manual_lines": [
+      27,
+      116,
+      140
+    ],
+    "test_lines": [
+      36,
+      42
+    ],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [
+      "only one -4 or -6 option may be specified"
+    ],
+    "option": "4",
+    "cases": [
+      "opt-52"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-b"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      404
+    ],
+    "help_lines": [
+      89
+    ],
+    "manual_lines": [
+      27,
+      178
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "b",
+    "cases": [
+      "opt-98"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-R"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      411
+    ],
+    "help_lines": [
+      90
+    ],
+    "manual_lines": [
+      27,
+      634,
+      655
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [
+      "only one of -T or -R may be used"
+    ],
+    "option": "R",
+    "cases": [
+      "opt-82"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-TVALUE",
+      "-T VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      416
+    ],
+    "help_lines": [
+      91
+    ],
+    "manual_lines": [
+      94,
+      655,
+      684
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [
+      "tsonly",
+      "tsandaddr",
+      "tsprespec"
+    ],
+    "rejects": [
+      "only one of -T or -R may be used",
+      "invalid timestamp type: %s"
+    ],
+    "option": "T",
+    "cases": [
+      "opt-84-missing",
+      "opt-84-0",
+      "opt-84-1",
+      "opt-84-2",
+      "opt-84-3",
+      "opt-84-joined"
+    ],
+    "scope": "partial"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-6"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      430
+    ],
+    "help_lines": [
+      93
+    ],
+    "manual_lines": [
+      27,
+      117,
+      148
+    ],
+    "test_lines": [
+      9,
+      12,
+      42
+    ],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [
+      "only one -4 or -6 option may be specified"
+    ],
+    "option": "6",
+    "cases": [
+      "opt-54"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-FVALUE",
+      "-F VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      435
+    ],
+    "help_lines": [
+      94
+    ],
+    "manual_lines": [
+      38,
+      267
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "F",
+    "cases": [
+      "opt-70-missing",
+      "opt-70-0",
+      "opt-70-1",
+      "opt-70-2",
+      "opt-70-3",
+      "opt-70-4",
+      "opt-70-5",
+      "opt-70-joined"
+    ],
+    "scope": "refusal"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-NVALUE",
+      "-N VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      439
+    ],
+    "help_lines": [
+      95
+    ],
+    "manual_lines": [
+      62,
+      401,
+      1058
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "N",
+    "cases": [
+      "opt-78-missing",
+      "opt-78-0",
+      "opt-78-1",
+      "opt-78-joined",
+      "ni-0",
+      "ni-1",
+      "ni-2",
+      "ni-3",
+      "ni-4",
+      "ni-5",
+      "ni-6",
+      "ni-7",
+      "ni-8",
+      "ni-9",
+      "ni-10",
+      "ni-11",
+      "ni-12",
+      "ni-13"
+    ],
+    "scope": "refusal"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-3"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      401
+    ],
+    "help_lines": [
+      53
+    ],
+    "manual_lines": [
+      27,
+      132
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "3",
+    "cases": [
+      "opt-51"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-a"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      445
+    ],
+    "help_lines": [
+      54
+    ],
+    "manual_lines": [
+      27,
+      156
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "a",
+    "cases": [
+      "opt-97"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-A"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      448
+    ],
+    "help_lines": [
+      55
+    ],
+    "manual_lines": [
+      27,
+      164
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "A",
+    "cases": [
+      "opt-65"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-B"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      451
+    ],
+    "help_lines": [
+      56
+    ],
+    "manual_lines": [
+      27,
+      186
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "B",
+    "cases": [
+      "opt-66"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-cVALUE",
+      "-c VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      454
+    ],
+    "help_lines": [
+      57
+    ],
+    "manual_lines": [
+      30,
+      197
+    ],
+    "test_lines": [
+      37,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      71,
+      86
+    ],
+    "limits": [
+      "1, LONG_MAX"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "c",
+    "cases": [
+      "opt-99-missing",
+      "opt-99-0",
+      "opt-99-1",
+      "opt-99-2",
+      "opt-99-3",
+      "opt-99-4",
+      "opt-99-5",
+      "opt-99-6",
+      "opt-99-7",
+      "opt-99-8",
+      "opt-99-9",
+      "opt-99-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-C"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      457
+    ],
+    "help_lines": [
+      58
+    ],
+    "manual_lines": [
+      27,
+      212
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "C",
+    "cases": [
+      "opt-67"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-d"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      460
+    ],
+    "help_lines": [
+      60
+    ],
+    "manual_lines": [
+      27,
+      220
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "d",
+    "cases": [
+      "opt-100"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-D"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      463
+    ],
+    "help_lines": [
+      59
+    ],
+    "manual_lines": [
+      27,
+      230,
+      570
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "D",
+    "cases": [
+      "opt-68"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-eVALUE",
+      "-e VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      407
+    ],
+    "help_lines": [
+      61
+    ],
+    "manual_lines": [
+      34,
+      239,
+      1059
+    ],
+    "test_lines": [],
+    "limits": [
+      "0, IDENTIFIER_MAX"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "e",
+    "cases": [
+      "opt-101-missing",
+      "opt-101-0",
+      "opt-101-1",
+      "opt-101-2",
+      "opt-101-3",
+      "opt-101-4",
+      "opt-101-5",
+      "opt-101-joined"
+    ],
+    "scope": "partial"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-f"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      537
+    ],
+    "help_lines": [
+      64
+    ],
+    "manual_lines": [
+      27,
+      252,
+      290,
+      556
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "f",
+    "cases": [
+      "opt-102"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-H"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      466
+    ],
+    "help_lines": [
+      66
+    ],
+    "manual_lines": [
+      27,
+      286,
+      557,
+      795
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "H",
+    "cases": [
+      "opt-72"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-iVALUE",
+      "-i VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      469
+    ],
+    "help_lines": [
+      69
+    ],
+    "manual_lines": [
+      42,
+      171,
+      300
+    ],
+    "test_lines": [
+      55,
+      86
+    ],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [
+      "bad timing interval: %s"
+    ],
+    "option": "i",
+    "cases": [
+      "opt-105-missing",
+      "opt-105-0",
+      "opt-105-1",
+      "opt-105-2",
+      "opt-105-3",
+      "opt-105-4",
+      "opt-105-5",
+      "opt-105-6",
+      "opt-105-7",
+      "opt-105-8",
+      "opt-105-9",
+      "opt-105-10",
+      "opt-105-11",
+      "opt-105-12",
+      "opt-105-13",
+      "opt-105-14",
+      "opt-105-15",
+      "opt-105-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-IVALUE",
+      "-I VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      480
+    ],
+    "help_lines": [
+      68
+    ],
+    "manual_lines": [
+      46,
+      317,
+      330,
+      629
+    ],
+    "test_lines": [
+      56,
+      72
+    ],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [
+      "cannot copy: %s",
+      "invalid source address: %s"
+    ],
+    "option": "I",
+    "cases": [
+      "opt-73-missing",
+      "opt-73-0",
+      "opt-73-1",
+      "opt-73-2",
+      "opt-73-3",
+      "opt-73-4",
+      "opt-73-5",
+      "opt-73-6",
+      "opt-73-joined"
+    ],
+    "scope": "partial"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-lVALUE",
+      "-l VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      506
+    ],
+    "help_lines": [
+      71
+    ],
+    "manual_lines": [
+      50,
+      340
+    ],
+    "test_lines": [],
+    "limits": [
+      "1, MAX_DUP_CHK"
+    ],
+    "alternatives": [],
+    "rejects": [
+      "cannot set preload to value greater than 3: %d"
+    ],
+    "option": "l",
+    "cases": [
+      "opt-108-missing",
+      "opt-108-0",
+      "opt-108-1",
+      "opt-108-2",
+      "opt-108-3",
+      "opt-108-4",
+      "opt-108-5",
+      "opt-108-joined"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-L"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      511
+    ],
+    "help_lines": [
+      70
+    ],
+    "manual_lines": [
+      27,
+      353
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "L",
+    "cases": [
+      "opt-76"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-mVALUE",
+      "-m VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      514
+    ],
+    "help_lines": [
+      72
+    ],
+    "manual_lines": [
+      54,
+      363
+    ],
+    "test_lines": [],
+    "limits": [
+      "0, UINT_MAX"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "m",
+    "cases": [
+      "opt-109-missing",
+      "opt-109-0",
+      "opt-109-1",
+      "opt-109-2",
+      "opt-109-3",
+      "opt-109-4",
+      "opt-109-joined"
+    ],
+    "scope": "refusal"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-MVALUE",
+      "-M VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      518
+    ],
+    "help_lines": [
+      73
+    ],
+    "manual_lines": [
+      58,
+      381
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [
+      "do",
+      "dont",
+      "want",
+      "probe"
+    ],
+    "rejects": [
+      "invalid -M argument: %s"
+    ],
+    "option": "M",
+    "cases": [
+      "opt-77-missing",
+      "opt-77-0",
+      "opt-77-1",
+      "opt-77-2",
+      "opt-77-3",
+      "opt-77-4",
+      "opt-77-joined"
+    ],
+    "scope": "partial"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-n"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      530
+    ],
+    "help_lines": [
+      74
+    ],
+    "manual_lines": [
+      27,
+      292,
+      551,
+      795
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "n",
+    "cases": [
+      "opt-110"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-O"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      534
+    ],
+    "help_lines": [
+      75
+    ],
+    "manual_lines": [
+      27,
+      565
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "O",
+    "cases": [
+      "opt-79"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-pVALUE",
+      "-p VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      543
+    ],
+    "help_lines": [
+      76
+    ],
+    "manual_lines": [
+      74,
+      576,
+      938
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "p",
+    "cases": [
+      "opt-112-missing",
+      "opt-112-0",
+      "opt-112-1",
+      "opt-112-2",
+      "opt-112-3",
+      "opt-112-4",
+      "opt-112-5",
+      "opt-112-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-q"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      547
+    ],
+    "help_lines": [
+      77
+    ],
+    "manual_lines": [
+      27,
+      589
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "q",
+    "cases": [
+      "opt-113"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-QVALUE",
+      "-Q VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      550
+    ],
+    "help_lines": [
+      78
+    ],
+    "manual_lines": [
+      78,
+      598
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "Q",
+    "cases": [
+      "opt-81-missing",
+      "opt-81-0",
+      "opt-81-1",
+      "opt-81-2",
+      "opt-81-3",
+      "opt-81-4",
+      "opt-81-5",
+      "opt-81-6",
+      "opt-81-7",
+      "opt-81-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-r"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      554
+    ],
+    "help_lines": [],
+    "manual_lines": [
+      27,
+      620
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "r",
+    "cases": [
+      "opt-114"
+    ],
+    "scope": "offline"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-sVALUE",
+      "-s VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      557
+    ],
+    "help_lines": [
+      79
+    ],
+    "manual_lines": [
+      82,
+      647
+    ],
+    "test_lines": [],
+    "limits": [
+      "0, INT_MAX"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "s",
+    "cases": [
+      "opt-115-missing",
+      "opt-115-0",
+      "opt-115-1",
+      "opt-115-2",
+      "opt-115-3",
+      "opt-115-4",
+      "opt-115-5",
+      "opt-115-6",
+      "opt-115-7",
+      "opt-115-8",
+      "opt-115-9",
+      "opt-115-10",
+      "opt-115-11",
+      "opt-115-12",
+      "opt-115-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-SVALUE",
+      "-S VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      561
+    ],
+    "help_lines": [
+      80
+    ],
+    "manual_lines": [
+      86,
+      663
+    ],
+    "test_lines": [],
+    "limits": [
+      "1, INT_MAX"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "S",
+    "cases": [
+      "opt-83-missing",
+      "opt-83-0",
+      "opt-83-1",
+      "opt-83-2",
+      "opt-83-3",
+      "opt-83-4",
+      "opt-83-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-tVALUE",
+      "-t VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      564
+    ],
+    "help_lines": [
+      81
+    ],
+    "manual_lines": [
+      90,
+      673
+    ],
+    "test_lines": [],
+    "limits": [
+      "0, 255"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "t",
+    "cases": [
+      "opt-116-missing",
+      "opt-116-0",
+      "opt-116-1",
+      "opt-116-2",
+      "opt-116-3",
+      "opt-116-4",
+      "opt-116-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-U"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      568
+    ],
+    "help_lines": [
+      82
+    ],
+    "manual_lines": [
+      27,
+      700
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "U",
+    "cases": [
+      "opt-85"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-v"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      571
+    ],
+    "help_lines": [
+      83
+    ],
+    "manual_lines": [
+      27,
+      246,
+      711
+    ],
+    "test_lines": [],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "v",
+    "cases": [
+      "opt-118"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": false,
+    "forms": [
+      "-V"
+    ],
+    "function": "version",
+    "source": "ping/ping.c",
+    "lines": [
+      574
+    ],
+    "help_lines": [
+      84
+    ],
+    "manual_lines": [
+      27,
+      720
+    ],
+    "test_lines": [
+      30
+    ],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [],
+    "option": "V",
+    "cases": [
+      "opt-86"
+    ],
+    "scope": "version"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-wVALUE",
+      "-w VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      578
+    ],
+    "help_lines": [
+      85
+    ],
+    "manual_lines": [
+      66,
+      728
+    ],
+    "test_lines": [
+      57,
+      73,
+      74
+    ],
+    "limits": [
+      "0, INT_MAX"
+    ],
+    "alternatives": [],
+    "rejects": [],
+    "option": "w",
+    "cases": [
+      "opt-119-missing",
+      "opt-119-0",
+      "opt-119-1",
+      "opt-119-2",
+      "opt-119-3",
+      "opt-119-4",
+      "opt-119-5",
+      "opt-119-6",
+      "opt-119-joined"
+    ],
+    "scope": "local"
+  },
+  {
+    "argument": true,
+    "forms": [
+      "-WVALUE",
+      "-W VALUE"
+    ],
+    "function": "option",
+    "source": "ping/ping.c",
+    "lines": [
+      581
+    ],
+    "help_lines": [
+      86
+    ],
+    "manual_lines": [
+      70,
+      745
+    ],
+    "test_lines": [
+      58,
+      59
+    ],
+    "limits": [],
+    "alternatives": [],
+    "rejects": [
+      "bad linger time: %s"
+    ],
+    "option": "W",
+    "cases": [
+      "opt-87-missing",
+      "opt-87-0",
+      "opt-87-1",
+      "opt-87-2",
+      "opt-87-3",
+      "opt-87-4",
+      "opt-87-5",
+      "opt-87-6",
+      "opt-87-7",
+      "opt-87-8",
+      "opt-87-9",
+      "opt-87-10",
+      "opt-87-joined"
+    ],
+    "scope": "local"
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "binary": "a01183a34459441436aa026dcaeb9fe979f8191a0a135e4e968347100033a009",
+  "families": {
+    "Invocation": {
+      "planned": 41,
+      "executed": 41,
+      "identical": 33,
+      "linux_blocked": 41,
+      "different": 4,
+      "incomparable": 4
+    },
+    "Total": {
+      "planned": 1142,
+      "executed": 1130,
+      "identical": 1024,
+      "linux_blocked": 1130,
+      "different": 26,
+      "incomparable": 80,
+      "not_run": 12,
+      "linux_not_run": 12
+    },
+    "Adresses": {
+      "planned": 32,
+      "executed": 32,
+      "identical": 12,
+      "linux_blocked": 32,
+      "different": 1,
+      "incomparable": 19
+    },
+    "Système": {
+      "planned": 109,
+      "executed": 97,
+      "identical": 56,
+      "linux_blocked": 97,
+      "different": 8,
+      "incomparable": 33,
+      "not_run": 12,
+      "linux_not_run": 12
+    },
+    "Présentation": {
+      "planned": 50,
+      "executed": 50,
+      "identical": 46,
+      "linux_blocked": 50,
+      "incomparable": 4
+    },
+    "Délais": {
+      "planned": 82,
+      "executed": 82,
+      "identical": 62,
+      "linux_blocked": 82,
+      "different": 10,
+      "incomparable": 10
+    },
+    "Messages": {
+      "planned": 42,
+      "executed": 42,
+      "different": 3,
+      "linux_blocked": 42,
+      "identical": 35,
+      "incomparable": 4
+    },
+    "Paires": {
+      "planned": 780,
+      "executed": 780,
+      "identical": 780,
+      "linux_blocked": 780
+    },
+    "Fin": {
+      "planned": 6,
+      "executed": 6,
+      "incomparable": 6,
+      "linux_blocked": 6
+    }
+  },
+  "fields": {
+    "status": 1050,
+    "signal": 1050,
+    "stdout": 1050,
+    "stderr": 1024,
+    "sent": 1050,
+    "timeout": 1050,
+    "comparisons": 1050
+  },
+  "network": {
+    "planned": 41,
+    "passed": 38,
+    "replies": 46,
+    "refused": 3
+  },
+  "statuses": {
+    "2": 965,
+    "0": 129,
+    "1": 34,
+    "-13": 2
+  },
+  "options": 40,
+  "pairs": 780,
+  "linux_pairs": 0
+}
