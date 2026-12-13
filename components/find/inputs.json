@@ -1,0 +1,10 @@
+{
+  "source": "https://ftp.gnu.org/gnu/findutils/findutils-4.11.0.tar.xz",
+  "archive": "bfd19cb06cc71f3352d567e90284d8cdac02ac89774bbeadf0b533b0c11432fd",
+  "signature": "532caaa3173e1bd500db929cd7bc1c9a8769e4607d97a754d57c274fc00f7c5c",
+  "keyring": "https://ftp.gnu.org/gnu/gnu-keyring.gpg",
+  "signer": "0CF4E8D871593224842832B888DD9E08C5DDACB9",
+  "reference": "341c60fcf26de436113d1a068ddf5b64bda09c7e1ad7d088f644a5211b18f22c",
+  "recipe": "6da001528fe5dfe0704aaaaa08888aa6768de30798415e7a66a76eeb68c36b2f",
+  "coreutils": "7567578be3fe83a901bb76f8bc2b4da7ae563436"
+}

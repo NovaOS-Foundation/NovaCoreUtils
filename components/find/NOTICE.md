@@ -1,0 +1,9 @@
+# GNU Findutils 4.11.0 · macOS ARM64
+
+[Licence GPL](COPYING) · [Auteurs](AUTHORS) · [Entrées vérifiées](inputs.json)
+
+Le programme find est celui de GNU Findutils 4.11.0, Copyright © 1990–2026 Free Software Foundation, Inc. Les sources GNU sont inchangées. Elles restent sous GPL-3.0-or-later avec leurs avis propres, y compris les modules de gnulib. Le corpus de tests adapté suit la même licence. Le reste du dépôt et les outils d'accompagnement originaux marqués MIT conservent la [licence MIT](../../LICENSE).
+
+La [source correspondante](https://ftp.gnu.org/gnu/findutils/findutils-4.11.0.tar.xz), la [signature](https://ftp.gnu.org/gnu/findutils/findutils-4.11.0.tar.xz.sig), la formule Homebrew employée et la configuration effective sont conservées dans le lot privé. Les scripts build.py, lot.py et package.rb accompagnent la reconstruction. Conserver ces éléments, les avis, les licences et le code correspondant avec tout transfert autorisé. La recette Homebrew locale est exécutée par Homebrew dans un préfixe isolé. Le résultat est une compilation locale. Aucun binaire de la distribution Homebrew n'est inclus.
+
+The program is GNU Findutils 4.11.0 find, Copyright © 1990–2026 Free Software Foundation, Inc. The unmodified GNU sources retain GPL-3.0-or-later and the individual notices, including gnulib notices. The adapted test corpus is under GPL-3.0-or-later. Existing MIT components and original MIT tooling retain the repository's MIT license. The private evidence lot contains the corresponding source archive, signature, Homebrew formula and effective configuration. Keep these, the notices, licenses, corresponding code and build scripts together for any authorized transfer. Homebrew runs its local formula with a private prefix. This is a local build and includes no Homebrew-distributed executable.
