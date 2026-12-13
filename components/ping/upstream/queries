@@ -1,0 +1,15 @@
+name
+fqdn
+ipv6
+ipv6-all
+ipv6-compatible
+ipv6-linklocal
+ipv6-sitelocal
+ipv6-global
+ipv4
+ipv4-all
+subject-ipv6=
+subject-ipv4=
+subject-name=
+subject-fqdn=
+help
