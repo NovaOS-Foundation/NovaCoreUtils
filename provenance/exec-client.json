@@ -1,0 +1,43 @@
+{
+  "adaptations": {
+    "components/exec-client/Cargo.lock": "Ajout du paquet local nova-system 0.2.0, dépendance de nova-cli au point d'assemblage e13e5137. Aucune crate externe ajoutée."
+  },
+  "bridge": {
+    "components/exec-client/Cargo.lock": "82b972f843b24d7f26c38232c13bf561e24f48a59a889edd05f75b339ce58582",
+    "components/exec-client/Cargo.toml": "be034ef8999fe3d45ed5a70fb408c773f604e9ad09cb9f74c2b1918bad0c471e",
+    "components/exec-client/README.md": "2a750dee5c1b170fbd64da1a06ed239e46fd540e1d85b6232e663e1630d23fc6",
+    "components/exec-client/src/bin/cat.rs": "ac182b004d144cdfa9a2bd6fccc44bc153e0938b253a66992bd80c942051f306",
+    "components/exec-client/src/bin/prefixe-temoin.rs": "ab82747e86e23f7e4c2f69b0b6fef1e1fc742a50b40a4d78ba547282ef8e016b",
+    "components/exec-client/src/bin/temoin.rs": "12728e6c3cac9822f3ec13c052af467ffe78accb191dd97aa9d521ae7b0a044c",
+    "components/exec-client/src/io.rs": "9f4c24297b76ea4b1e8eff26748136bef8e0441e178917c7591ffc839313a38e",
+    "components/exec-client/src/lib.rs": "8319380f397d17d1cebd0613b4ae0ad2a59d8189c6121315797b7a4fd264447d"
+  },
+  "local": {
+    "components/exec-client/Cargo.lock": "e315800ad8ac448e8fa692d88404b518a6f9051a58ad52f5264902d91f7493c5",
+    "components/exec-client/Cargo.toml": "fd44e6da87d76a9c181c094712499e7e0e5aacf5ee9143da605d78955114a4d8",
+    "components/exec-client/README.md": "911b0994dc7b17886c72bae25f30f8611a2e805663ee0906bca092215af77edf",
+    "components/exec-client/src/admin.rs": "e64ce6cb6c20abccea702b06c26b8fc26ab2788ceb79e05f4fd3266f80b39a54",
+    "components/exec-client/src/admin_cli.rs": "9187cd39848c632ecf8b8564f7bdb6122db987c30bdf2c39cacdd5a4c4a7d82f",
+    "components/exec-client/src/admin_command.rs": "ff861ea2996e28eef7d66e5998d21a721e8df5a107894a81965e08e8419410f7",
+    "components/exec-client/src/admin_wire.rs": "4a56dc7b7e352ca4ccda0ae60c40665eb0cb25a4532b6d3e7dc1d66eab173393",
+    "components/exec-client/src/bin/admin-sonde.rs": "4d54e160866ca67ded5ac2bd540abc33b17130f6cbb339eb92bb6b07ff94807e",
+    "components/exec-client/src/bin/cat.rs": "ac182b004d144cdfa9a2bd6fccc44bc153e0938b253a66992bd80c942051f306",
+    "components/exec-client/src/bin/groupadd.rs": "a22e962b341d3b3e70e1308d61dd3f4b0c1dc15ef5efdce98b42d684445c8d05",
+    "components/exec-client/src/bin/groups.rs": "1daa2b5b06dbe18a31e13088dcd79316f58081fcb94054a39cecf7c1bd1c7888",
+    "components/exec-client/src/bin/id.rs": "a14fd33d2fe084f0718ad93ed15012975ae065ebc33c33a95eb6ac7d09003f67",
+    "components/exec-client/src/bin/prefixe-temoin.rs": "ab82747e86e23f7e4c2f69b0b6fef1e1fc742a50b40a4d78ba547282ef8e016b",
+    "components/exec-client/src/bin/temoin.rs": "12728e6c3cac9822f3ec13c052af467ffe78accb191dd97aa9d521ae7b0a044c",
+    "components/exec-client/src/bin/useradd.rs": "c108572884b5a3147cfc2a003b23c51a4b911ab1254b380238ff2c5aea056285",
+    "components/exec-client/src/bin/usermod.rs": "7ca9f747716d16ba4356ab1208d8ebf9b22c53255eafa13f74d1c797f5d38c8d",
+    "components/exec-client/src/bin/whoami.rs": "973c77e82f611b8bbaeee15615cea0e70c215eccd7426b21049f5c040dc317f4",
+    "components/exec-client/src/io.rs": "9f4c24297b76ea4b1e8eff26748136bef8e0441e178917c7591ffc839313a38e",
+    "components/exec-client/src/lib.rs": "2ee02f7dbf01993994ce7d98be3d891ca26c032c17e49b9b39d4441cbd6fe804"
+  },
+  "source": {
+    "base": "5c7f1bfa313a3859ccc0830660438e76d598acb1",
+    "branch": "codex/novaauth-administration-0240-phase1",
+    "bridge_pin": "e13e51375bcefc0087fc3c4ce2d5f9cb3c6596d9",
+    "commit": "72279a07bf5fdd8076cb4f80e356ef5e2e24b500",
+    "repository": "https://github.com/NaviStorm/NovaOS"
+  }
+}

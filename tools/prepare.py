@@ -47,7 +47,27 @@ def main():
             shutil.copyfile(local, out / name)
     for name in ('Cargo.toml', 'Cargo.lock'):
         shutil.copyfile(HERE / name, out / name)
+    exec_client(bridge)
     print(out)
+
+
+def exec_client(bridge):
+    """Remplacer le client EXEC figé par le portage R2. Replace the pinned EXEC client with the R2 port."""
+    record = json.loads((HERE / 'provenance/exec-client.json').read_text())
+    folder = bridge / 'components/exec-client'
+    found = {p.relative_to(bridge).as_posix() for p in folder.rglob('*') if p.is_file() or p.is_symlink()}
+    if found != record['bridge'].keys():
+        raise SystemExit('Source mismatch: components/exec-client')
+    for name, expected in record['bridge'].items():
+        path = bridge / name
+        if path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+            raise SystemExit(f'Source mismatch: {name}')
+    for name, expected in record['local'].items():
+        local, target = HERE / name, bridge / name
+        if local.is_symlink() or hashlib.sha256(local.read_bytes()).hexdigest() != expected:
+            raise SystemExit(f'Source mismatch: {name}')
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(local, target)
 
 
 if __name__ == '__main__':
