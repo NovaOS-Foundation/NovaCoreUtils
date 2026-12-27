@@ -105,6 +105,14 @@ fn rights(a: &w::Frame) -> rt::Result<Rights> {
         text.pop();
         text.push('t');
     }
+    // Chiffré, surprotégé et fermé, surprotégé et ouvert.
+    text.push(match a[p + 67] & !w::SEALED_COPY {
+        w::PLAIN => ' ',
+        w::ENCRYPTED => 'c',
+        w::SEALED_CLOSED => 'S',
+        w::SEALED_OPEN => 's',
+        _ => return Err(rt::REFUSED),
+    });
     let name = |b: &[u8]| {
         let n = b.iter().position(|&b| b == 0).unwrap_or(b.len());
         core::str::from_utf8(&b[..n]).map(String::from).map_err(|_| rt::REFUSED)
@@ -145,7 +153,7 @@ fn display_rows(rows: &[Entry], access: &[Rights], o: &Options) -> rt::Result<()
     };
     for (i, entry) in rows.iter().enumerate() {
         let access = access.get(i).map_or(String::new(), |(mode, owner, group)| {
-            format!("{mode}  {owner:<owner_width$}  {group:<group_width$}  ")
+            format!("{mode} {owner:<owner_width$}  {group:<group_width$}  ")
         });
         show(entry, &access, o, size_width, date_width, columns)?;
     }
