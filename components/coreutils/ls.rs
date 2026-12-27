@@ -95,8 +95,40 @@ fn compare(a: &Entry, b: &Entry, o: &Options) -> core::cmp::Ordering {
     }
 }
 
-fn display_rows(rows: &[Entry], o: &Options) -> rt::Result<()> {
+/// Mode, propriétaire et groupe, sur un volume qui en garde. Rien ailleurs.
+type Rights = (String, String, String);
+fn rights(a: &w::Frame) -> rt::Result<Rights> {
+    let p = w::PAYLOAD;
+    let mode = u16::from_le_bytes([a[p + 64], a[p + 65]]);
+    let mut text: String = (0..9).map(|i| if mode & (0o400 >> i) == 0 { '-' } else { ['r', 'w', 'x'][i % 3] }).collect();
+    if mode & 0o1000 != 0 {
+        text.pop();
+        text.push('t');
+    }
+    let name = |b: &[u8]| {
+        let n = b.iter().position(|&b| b == 0).unwrap_or(b.len());
+        core::str::from_utf8(&b[..n]).map(String::from).map_err(|_| rt::REFUSED)
+    };
+    Ok((text, name(&a[p..p + 32])?, name(&a[p + 32..p + 64])?))
+}
+/// Une ligne par entrée, dans l'ordre d'affichage. Vide si le volume n'a pas de droits.
+fn all_rights(rows: &[Entry], o: &Options, mut ask: impl FnMut(&Entry) -> rt::Result<w::Frame>) -> rt::Result<Vec<Rights>> {
+    let mut all = Vec::new();
+    if o.has(b'l') {
+        for e in rows {
+            match ask(e) {
+                Err(w::UNSUPPORTED) => break,
+                a => all.push(rights(&a?)?),
+            }
+        }
+    }
+    Ok(all)
+}
+
+fn display_rows(rows: &[Entry], access: &[Rights], o: &Options) -> rt::Result<()> {
     let mut size_width = 0;
+    let owner_width = access.iter().map(|a| a.1.len()).max().unwrap_or(0);
+    let group_width = access.iter().map(|a| a.2.len()).max().unwrap_or(0);
     let mut date_width = 0;
     if o.has(b'l') {
         for e in rows {
@@ -111,8 +143,11 @@ fn display_rows(rows: &[Entry], o: &Options) -> rt::Result<()> {
             .parse()
             .map_err(|_| rt::BAD_ARGUMENT)?,
     };
-    for entry in rows {
-        show(entry, o, size_width, date_width, columns)?;
+    for (i, entry) in rows.iter().enumerate() {
+        let access = access.get(i).map_or(String::new(), |(mode, owner, group)| {
+            format!("{mode}  {owner:<owner_width$}  {group:<group_width$}  ")
+        });
+        show(entry, &access, o, size_width, date_width, columns)?;
     }
     Ok(())
 }
@@ -127,6 +162,7 @@ fn character_width(c: char) -> usize {
 
 fn show(
     e: &Entry,
+    access: &str,
     o: &Options,
     size_width: usize,
     date_width: usize,
@@ -138,7 +174,7 @@ fn show(
     let mut used = 0;
     if o.has(b'l') && p9 {
         let prefix = format!(
-            "{kind:<10}  {:>size_width$}  {:<date_width$}  ",
+            "{kind:<10}  {access}{:>size_width$}  {:<date_width$}  ",
             size(w::word(&e.stat, w::PAYLOAD + 16), o.has(b'h')),
             date(modified(&e.stat))
         );
@@ -211,7 +247,10 @@ fn walk(
             });
         }
         rows.sort_unstable_by(|a, b| compare(a, b, o));
-        display_rows(&rows, o)?;
+        let access = all_rights(&rows, o, |e| {
+            if e.name == "." { c.simple(w::ACCESS, dir) } else { c.at(w::ACCESS, dir, e.name.as_bytes(), 0) }
+        })?;
+        display_rows(&rows, &access, o)?;
         Ok(rows)
     })?;
     if o.has(b'R') {
@@ -251,14 +290,17 @@ fn list(c: &mut Client, op: Operand) -> rt::Result<()> {
             stat: st,
         };
         if o.has(b'd') || st[w::PAYLOAD + 24] != 2 {
-            files.push(entry);
+            files.push((h, entry));
         } else {
             dirs.push((h, entry));
         }
     }
-    files.sort_unstable_by(|a, b| compare(a, b, &o));
+    files.sort_unstable_by(|(_, a), (_, b)| compare(a, b, &o));
+    let (handles, files): (Vec<_>, Vec<_>) = files.into_iter().unzip();
+    let mut handles = handles.into_iter();
+    let access = all_rights(&files, &o, |_| c.simple(w::ACCESS, handles.next().ok_or(rt::REFUSED)?))?;
     dirs.sort_unstable_by(|(_, a), (_, b)| compare(a, b, &o));
-    display_rows(&files, &o)?;
+    display_rows(&files, &access, &o)?;
     for (dir, entry) in dirs {
         let name = entry.name.as_str();
         if paths.len() > 1 || o.has(b'R') {
